@@ -183,7 +183,7 @@ def footer():
             f'<div><h4>Services</h4><ul>{svc}<li><a href="/faq/">FAQ</a></li></ul></div>'
             f'<div><h4>Industries</h4><ul class="two">{ind}</ul></div>'
             f'<div><h4>Regions</h4><ul>{reg}</ul></div>'
-            '</div><div class="base"><span>© 2026 TBC Twin · AI Consultation Boutique</span>'
+            '</div><div class="base"><span>© 2026 TBC Twin · AI Consultation Boutique · <a href="/sitemap/">Site map</a></span>'
             '<span>Claude Partner Network · AWS Partner · NVIDIA Partner</span></div></div></footer>')
 
 
@@ -194,7 +194,7 @@ def home_footer():
             '<div><h4>Services</h4><ul><li><a href="#services">Transform</a></li><li><a href="#services">Build</a></li>'
             '<li><a href="#services">Comply</a></li><li><a href="#services">Deploy</a></li></ul></div>'
             f'<div><h4>Contact</h4><ul><li><a href="#contact">Request a call</a></li><li>{EMAIL}</li></ul></div>'
-            '</div><div class="base"><span>© 2026 TBC Twin · AI Consultation Boutique</span>'
+            '</div><div class="base"><span>© 2026 TBC Twin · AI Consultation Boutique · <a href="/sitemap/">Site map</a></span>'
             '<span>Claude Partner Network · AWS Partner · NVIDIA Partner</span></div></div></footer>')
 
 
@@ -340,6 +340,26 @@ def hub(kind, slug, title, desc, h1, lead, items):
     return page_shell(title, desc, f"/{slug}/", body, [cr_ld, lst], kind)
 
 
+def sitemap_page():
+    cr_html, cr_ld = crumbs([("Home", "/"), ("Site map", None)])
+
+    def group(h, items):
+        li = "".join(f'<li><a href="/{p["slug"]}/">{E(p["h1"])}</a></li>' for p in items)
+        return f'<div class="smg"><h2>{h}</h2><ul>{li}</ul></div>'
+    body = (f'<section class="phero"><div class="wrap">{cr_html}<p class="kicker">TBC Twin</p><h1>Site map</h1>'
+            '<p class="plead">Every page on tbctwin.com: our AI Transformation services, the industries and teams we work with, '
+            'and the regions we serve.</p></div></section>'
+            '<section><div class="wrap smap">'
+            + group("AI Transformation services", SERVICES + [BY["faq"]])
+            + group("AI Transformation by industry", DOMAINS)
+            + group("AI Transformation by region", REGIONS)
+            + '<div class="smg"><h2>More</h2><ul><li><a href="/">Home</a></li><li><a href="/industries/">All industries</a></li>'
+              '<li><a href="/regions/">All regions</a></li><li><a href="/#contact">Request a call</a></li></ul></div>'
+            + "</div></section>" + cta())
+    return page_shell("Site Map | TBC Twin", "Every page on tbctwin.com: AI Transformation services, 21 industries and teams, and the regions TBC Twin serves worldwide.",
+                      "/sitemap/", body, [cr_ld])
+
+
 def write(rel, text):
     out = ROOT / rel
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -377,13 +397,14 @@ def main():
         "AI Transformation, wherever your teams are.",
         "TBC Twin serves enterprises across the United States, Europe, the Gulf, Egypt and Asia Pacific. Our Forward Deployed Engineers work inside your teams, and our method travels: same certainty, local rules.",
         REGIONS))
+    write("sitemap/index.html", sitemap_page())
     # site css, favicon, logo
     (ROOT / "assets" / "site.css").write_text((ROOT / "_build" / "site.css").read_text())
     write("assets/tbctwin-logo.svg", wordmark(tag=True, ink="#0B2E5E", cls="wm").replace('class="wm" ', ""))
     write("assets/favicon.svg", '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><rect width="128" height="128" rx="24" fill="#fff"/>'
           f'<g transform="translate(22 14) scale(1)"><path fill="#22B455" fill-rule="evenodd" d="{GL["B"][1][0][1]}"/><path fill="#0B2E5E" d="{GL["B"][1][1][1]}"/></g></svg>')
     # sitemap and llms.txt
-    urls = ["/", "/industries/", "/regions/"] + [f'/{p["slug"]}/' for p in pages]
+    urls = ["/", "/industries/", "/regions/", "/sitemap/"] + [f'/{p["slug"]}/' for p in pages]
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls) + "</urlset>\n")
     lines = ["# TBC Twin", "",
