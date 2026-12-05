@@ -2,756 +2,608 @@
 <!-- served-from: detumble/tbctwin-site -->
 <html lang="en">
 <head>
-<!--HEAD-ONLY-START-->
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>TBC Twin — AI with certainty</title>
-<meta name="description" content="TBC Twin helps companies Transform how teams work with AI, Build the agents and harnesses that do real work, and Comply with AI standards, with the value proven use by use. Cairo, Egypt.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>TBC Twin — AI Transformation, with certainty</title>
+<meta name="description" content="TBC Twin is the AI consultation boutique for enterprise AI Transformation: Transform, Build, Comply and Deploy. 16 mega clients, 80,000 employees, 300+ AI use cases. Claude, AWS and NVIDIA partner.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tbctwin.com/">
-<meta property="og:title" content="TBC Twin — AI with certainty">
-<meta property="og:description" content="Transform · Build · Comply. AI transformation, agents and harnesses, ISO/IEC 42001 readiness, and Forward Deployed Engineers.">
+<meta property="og:title" content="TBC Twin — AI Transformation, with certainty">
+<meta property="og:description" content="Your AI Transformation partner. Transform · Build · Comply · Deploy. 16 mega clients, 80,000 employees, 300+ AI use cases.">
 <meta property="og:image" content="https://tbctwin.com/assets/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" href="assets/favicon.ico">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="canonical" href="https://tbctwin.com/">
-<!--HEAD-ONLY-END-->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
 <style>
-/* Layout: a big-firm editorial page. Serif statements, thin rules, square controls, white paper,
-   one deep-navy field per screen. Transform = gold, Build = blue, Comply = green, always with the word. */
+/* VOICE the original TBC Twin page: big-firm editorial, serif statements, thin rules, square controls, said with certainty
+   IDEA the logo is the show: a cinematic white stage where the wordmark assembles, the B closes, and the hidden "AI" lights up
+   PICTURE the giant animated wordmark over slow drifting light orbs, like a product reveal
+   COLOUR OG: white paper, ink #0A1F3C, navy #0B2E5E, band #0A2E73, gold / blue / green / orange per service; logo green #22B455 only for A and I
+   TYPE OG: Source Serif 4 statements and numbers + Inter text
+   LAYOUT partner strip, header, hero stage (wordmark, headline + ask, four figures); services as four rich cards; results as navy number tiles */
 :root{
-  --ink:#0A1F3C; --navy:#0B2E5E; --band:#0A2E73; --blue:#1F4F8F; --blue-2:#2F64AE;
-  --gold:#D6A03A; --gold-ink:#8A6420; --green:#2E7D4F; --green-ink:#24693F; --orange:#F08A1C; --orange-ink:#A85400;
-  --muted:#4A5B75; --line:#D9DFE7; --line-2:#B9C4D3; --stone:#F4F6F9; --paper:#FFFFFF;
-  --on-dark:#E3EAF5; --on-dark-2:#AFC1DC; --dk-gold:#E7BE6A; --dk-blue:#9DB8E0; --dk-green:#7FCB9C;
-  --serif:"Source Serif 4","Source Serif Pro",Georgia,Cambria,"Times New Roman",serif;
-  --sans:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-  --max:1200px;
-  --gut-l:max(16px,env(safe-area-inset-left,0px)); --gut-r:max(16px,env(safe-area-inset-right,0px));
-  color-scheme:light;
-}
-*{box-sizing:border-box}
-[hidden]{display:none!important}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto} *,*::before,*::after{transition:none!important;animation:none!important}}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--paper)}
-img,svg{max-width:100%}
-a{color:var(--blue)}
-:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+  --ink:#0A1F3C;--navy:#0B2E5E;--band:#0A2E73;--blue:#1F4F8F;
+  --gold:#D6A03A;--gold-ink:#8A6420;--green:#2E7D4F;--green-ink:#24693F;--orange:#F08A1C;--orange-ink:#A85400;
+  --logo:#22B455;--muted:#4A5B75;--line:#D9DFE7;--line-2:#B9C4D3;--stone:#F4F6F9;--paper:#FFFFFF;
+  --on:#E3EAF5;--on2:#AFC1DC;--dk-gold:#E7BE6A;
+  --serif:"Source Serif 4",Georgia,Cambria,"Times New Roman",serif;
+  --sans:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --max:1200px;--gl:max(16px,env(safe-area-inset-left,0px));--gr:max(16px,env(safe-area-inset-right,0px));
+  color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:clip}
 h1,h2,h3{margin:0;color:var(--navy);text-wrap:balance}
 h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.015em}
 h2{font-size:clamp(32px,3.9vw,52px);line-height:1.08}
-h3{font-family:var(--serif);font-weight:600;font-size:23px;line-height:1.2;letter-spacing:-.005em}
+h3{font-family:var(--serif);font-weight:600;font-size:23px;line-height:1.2}
 p{margin:0}
-.wrap{max-width:var(--max);margin:0 auto;padding-left:var(--gut-l);padding-right:var(--gut-r)}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding-left:var(--gl);padding-right:var(--gr)}
 section{padding-block:96px}
-@media (max-width:700px){section{padding-block:64px}}
-.eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+@media(max-width:700px){section{padding-block:64px}}
 .lead{font-size:19px;color:var(--muted);max-width:60ch}
-.sec-head{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:24px 64px;align-items:end;margin-bottom:48px}
-.sec-head .t{display:grid;gap:16px}
-@media (max-width:900px){.sec-head{grid-template-columns:1fr;margin-bottom:36px}}
-.lbl{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--c-ink,var(--navy))}
-.c-gold{--c:var(--gold);--c-ink:var(--gold-ink)} .c-blue{--c:var(--blue);--c-ink:var(--blue)}
-.c-green{--c:var(--green);--c-ink:var(--green-ink)} .c-orange{--c:var(--orange);--c-ink:var(--orange-ink)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:600 15.5px/1 var(--sans);padding:16px 24px;border-radius:0;border:1px solid var(--navy);background:var(--navy);color:var(--paper);text-decoration:none;cursor:pointer;transition:background .15s ease,color .15s ease}
+.head{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:20px 64px;align-items:end;margin-bottom:48px}
+@media(max-width:900px){.head{grid-template-columns:1fr;margin-bottom:36px}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;font:600 15.5px/1 var(--sans);border:1px solid var(--navy);background:var(--navy);color:#fff;text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
 .btn:hover{background:var(--band);border-color:var(--band)}
 .btn.ghost{background:transparent;color:var(--navy)}
-.btn.ghost:hover{background:var(--navy);color:var(--paper)}
-.btn.small{padding:12px 18px;font-size:14.5px}
-.btn.light{background:var(--paper);color:var(--navy);border-color:var(--paper)}
-.btn.light:hover{background:transparent;color:var(--paper)}
-.more{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15.5px;color:var(--navy);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px}
-.more:hover{color:var(--blue)}
-.more.dk{color:var(--paper)}
-.arrow::after{content:"→";display:inline-block;transition:transform .15s ease}
-a:hover .arrow::after,.more:hover.arrow::after{transform:translateX(3px)}
-details.x>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15.5px;color:var(--navy);border-bottom:1px solid currentColor;padding-bottom:2px}
-details.x>summary::-webkit-details-marker{display:none}
-details.x>summary::after{content:"→";transition:transform .15s ease}
-details.x[open]>summary::after{transform:rotate(90deg)}
-details.x .xbody{margin-top:16px;color:var(--ink);font-size:15.5px;display:grid;gap:10px}
-details.x .xbody ul{margin:0;padding-left:18px;display:grid;gap:6px}
-.num{font-variant-numeric:tabular-nums}
+.btn.ghost:hover{background:var(--navy);color:#fff}
+.btn.sm{min-height:44px;padding:0 18px;font-size:14.5px}
+.wm{display:block;width:100%;height:auto;overflow:visible}
+.wm .k{fill:currentColor}.wm .g{fill:var(--logo)}
 
-/* utility bar + header */
-.util{background:var(--stone);border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}
-.util .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:36px}
-.util a{color:var(--navy);text-decoration:none;font-weight:500}
+/* partner strip + header */
+.util{background:var(--stone);border-bottom:1px solid var(--line);font-size:13.5px;color:var(--muted)}
+.util .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 18px;min-height:48px;padding-block:6px}
+.plist{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px}
+.plist>span{font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--navy)}
+.lg{display:inline-flex;align-items:center}
+.lg svg{display:block;width:auto;height:17px}
+.plist .lg.aws svg{height:22px}.plist .lg.nvidia svg{height:17px}
+.plist .lg+.lg{padding-left:22px;border-left:1px solid var(--line-2)}
+.util a{color:var(--navy);font-weight:600;text-decoration:none;white-space:nowrap}
 .util a:hover{text-decoration:underline}
-.util .r{display:flex;gap:22px;align-items:center}
-@media (max-width:640px){.util .l{display:none}.util .wrap{justify-content:flex-end}.util .r{gap:14px}}
-.site-head{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--paper);border-bottom:1px solid var(--line)}
-.site-head .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:76px;position:relative}
-.brand img{display:block;height:52px;width:auto}
-.nav{display:flex;align-items:center;gap:28px}
-.nav a.nl{color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;padding-block:6px;border-bottom:2px solid transparent}
-.nav a.nl:hover{border-bottom-color:var(--navy)}
-.menu{display:none}
-.menu>summary{list-style:none;cursor:pointer;font-weight:600;font-size:15px;color:var(--navy);padding:12px 4px}
-.menu>summary::-webkit-details-marker{display:none}
-.menu .drop{position:absolute;left:0;right:0;top:100%;background:var(--paper);border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(10,31,60,.08);display:grid;padding:8px var(--gut-r) 16px var(--gut-l)}
-.menu .drop a{color:var(--ink);text-decoration:none;font-weight:500;padding:12px 0;border-bottom:1px solid var(--line)}
-@media (max-width:1080px){.nav a.nl{display:none}.menu{display:block}}
-@media (max-width:420px){.brand img{height:36px}.nav{gap:10px}.nav .btn{padding:11px 14px}}
+.site{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.88);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid var(--line)}
+.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:72px}
+.brand{display:flex;align-items:center;gap:16px;color:var(--navy);text-decoration:none}
+.brand .wm{width:176px}
+.brand small{font:italic 15px var(--serif);color:var(--muted);padding-left:16px;border-left:1px solid var(--line);white-space:nowrap}
+nav{display:flex;align-items:center;gap:28px}
+nav a.n{color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;padding-block:6px;border-bottom:2px solid transparent}
+nav a.n:hover{border-bottom-color:var(--navy)}
+@media(max-width:1040px){nav a.n,.brand small{display:none}}
+@media(max-width:600px){.util .plist>span{display:none}}
+@media(max-width:420px){.brand .wm{width:140px}}
 
-/* hero */
-.hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);border-bottom:1px solid var(--line)}
-.hero-copy{padding-block:96px 104px;padding-left:max(var(--gut-l),calc((100vw - var(--max))/2 + 16px));padding-right:56px;display:flex;flex-direction:column;justify-content:center;gap:26px}
-.hero h1{font-size:clamp(46px,6.6vw,86px);line-height:1;letter-spacing:-.02em}
+/* hero stage */
+.hero{position:relative;overflow:hidden;padding-block:clamp(56px,8vw,112px) 0;border-bottom:1px solid var(--line)}
+.orbs{position:absolute;inset:0;pointer-events:none}
+.orb{position:absolute;border-radius:50%;opacity:.55;animation:drift 22s ease-in-out infinite alternate}
+.orb.a{width:62vw;height:62vw;left:-18vw;top:-30vw;background:radial-gradient(closest-side,rgba(47,100,174,.20),rgba(47,100,174,0))}
+.orb.b{width:48vw;height:48vw;right:-14vw;top:-6vw;background:radial-gradient(closest-side,rgba(214,160,58,.18),rgba(214,160,58,0));animation-duration:28s}
+.orb.c{width:40vw;height:40vw;left:38vw;top:12vw;background:radial-gradient(closest-side,rgba(34,180,85,.14),rgba(34,180,85,0));animation-duration:18s}
+@keyframes drift{to{transform:translate3d(4vw,3vw,0) scale(1.08)}}
+.stage{position:relative;max-width:1120px;margin:0 auto;color:var(--navy);will-change:transform}
+.L{transform-box:fill-box;animation:rise 1.1s cubic-bezier(.16,.84,.24,1) both;animation-delay:calc(var(--i)*85ms + 150ms)}
+@keyframes rise{from{opacity:0;transform:translateY(34%)}}
+.bar{transform-box:fill-box;transform-origin:left center;animation:close .7s cubic-bezier(.65,0,.25,1) 1.15s both}
+@keyframes close{from{transform:scaleX(0)}}
+.dim{animation:dim 10s ease-in-out 3.2s infinite}
+@keyframes dim{0%,26%,100%{opacity:1}36%,76%{opacity:.09}}
+.glow{opacity:0;animation:glow 10s ease-in-out 3.2s infinite}
+@keyframes glow{0%,26%,100%{opacity:0}36%,76%{opacity:1}}
+.shine{animation:shine 10s cubic-bezier(.45,0,.2,1) 1.9s infinite}
+@keyframes shine{0%{transform:translateX(-260px)}14%,100%{transform:translateX(900px)}}
+.tagl{opacity:0;animation:fade 1s ease 1.6s both}
+@keyframes fade{from{opacity:0;letter-spacing:.2em}to{opacity:1}}
+.copy{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px 64px;align-items:end;margin-top:clamp(48px,6vw,80px)}
+.hero h1{font-size:clamp(44px,6vw,80px);line-height:1;letter-spacing:-.02em}
 .hero h1 em{font-style:italic;color:var(--blue)}
-.hero .sub{font-size:clamp(18px,1.6vw,21px);color:var(--muted);max-width:52ch}
-.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
-.hero-field{background:var(--band);color:var(--on-dark);position:relative;display:grid;place-items:center;padding:48px 40px 72px;overflow:hidden;min-width:0}
-.hero-field svg{display:block;width:min(100%,560px);height:auto}
-.hero-field .cap{position:absolute;left:40px;right:40px;bottom:26px;font-size:13.5px;color:var(--on-dark-2);border-top:1px solid rgba(255,255,255,.18);padding-top:12px}
-@media (max-width:900px){
-  .hero{grid-template-columns:1fr}
-  .hero-copy{padding:56px var(--gut-r) 48px var(--gut-l)}
-  .hero-field{padding:28px var(--gut-r) 64px var(--gut-l)}
-  .hero-field svg{width:min(100%,420px)}
-  .hero-field .cap{left:var(--gut-l);right:var(--gut-r)}
-}
+.copy .r{display:grid;gap:24px}
+.copy .r p{font-size:clamp(17px,1.5vw,20px);color:var(--muted)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.figs{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(48px,6vw,72px);border-top:1px solid var(--ink)}
+.figs div{padding:26px 24px 36px 0;display:grid;gap:8px}
+.figs div+div{padding-left:24px;border-left:1px solid var(--line)}
+.figs b{font:400 clamp(40px,4.6vw,60px)/1 var(--serif);color:var(--navy);letter-spacing:-.02em;font-variant-numeric:lining-nums tabular-nums;white-space:nowrap}
+.figs span{font-size:15px;color:var(--muted)}
+@media(max-width:900px){.copy{grid-template-columns:1fr}.figs{grid-template-columns:1fr 1fr}.figs div:nth-child(3){padding-left:0;border-left:0}.figs div:nth-child(n+3){border-top:1px solid var(--line)}}
 
-/* what we do */
-.caps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink)}
-.cap{padding:32px 28px 8px;display:grid;gap:14px;align-content:start;min-width:0;position:relative}
-.cap:first-child{padding-left:0}
-.cap+.cap{border-left:1px solid var(--line)}
-.cap::before{content:"";position:absolute;top:-1px;left:0;width:56px;height:4px;background:var(--c)}
-.cap+.cap::before{left:28px}
-.cap p{color:var(--muted);font-size:16px}
-@media (max-width:1040px){
-  .caps{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .cap{padding:32px 24px 28px}
-  .cap:nth-child(odd){padding-left:0;border-left:0}
-  .cap:nth-child(odd)::before{left:0}.cap:nth-child(even)::before{left:24px}
-  .cap:nth-child(n+3){border-top:1px solid var(--line)}
-}
-@media (max-width:620px){
-  .caps{grid-template-columns:1fr}
-  .cap,.cap:nth-child(even){padding:28px 0;border-left:0}
-  .cap::before,.cap:nth-child(even)::before{left:0}
-  .cap+.cap{border-top:1px solid var(--line)}
-}
+/* partner band */
+.partners{padding-block:44px;border-bottom:1px solid var(--line)}
+.partners .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,2.15fr);gap:24px 56px;align-items:center}
+.partners h2{font-size:clamp(24px,2.2vw,30px);line-height:1.2}
+.plogos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-left:1px solid var(--line)}
+.pl{display:grid;justify-items:center;align-content:center;gap:16px;padding:12px 20px;border-right:1px solid var(--line);min-height:120px}
+.pl .lg svg{height:38px;max-width:100%}.pl .lg.aws svg{height:54px}.pl .lg.nvidia svg{height:36px}
+.pl span{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:center}
+@media(max-width:900px){.partners .wrap{grid-template-columns:1fr}}
+@media(max-width:560px){.plogos{grid-template-columns:1fr;border-left:0}.pl{border-right:0;border-bottom:1px solid var(--line);min-height:96px}}
 
-/* statement band */
-.statement{background:var(--band);color:var(--on-dark);padding-block:104px}
+/* brush art: faded painted strokes behind every block */
+.art{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.svc,.ind,.statement{position:relative;overflow:hidden}
+.svc>:not(.art),.tile>:not(.art),.ind>:not(.art),.statement>.wrap{position:relative;z-index:1}
+.svc .art{color:var(--c);opacity:.34}
+.tile .art{opacity:.5}
+.ind .art{opacity:.2;transition:opacity .3s}
+.ind:hover .art{opacity:.55}
+.statement .art{opacity:.42}
+
+/* services */
+.svcs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.svc{--c:var(--navy);background:var(--stone);border-top:4px solid var(--c);padding:34px 28px 30px;display:grid;grid-template-rows:auto auto 1fr auto;gap:18px;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s,background .35s}
+.svc:hover{transform:translateY(-6px);background:#fff;box-shadow:0 24px 48px -20px rgba(10,31,60,.28)}
+.svc h3{font-weight:400;font-size:clamp(32px,2.8vw,40px);line-height:1;letter-spacing:-.02em}
+.svc .pr{font:600 18px/1.35 var(--serif);color:var(--ink)}
+.svc ul{list-style:none;margin:0;padding:0;display:grid;align-content:start;border-top:1px solid var(--line-2)}
+.svc li{padding:13px 0 13px 20px;border-bottom:1px solid var(--line);position:relative;display:grid;gap:2px}
+.svc li::before{content:"";position:absolute;left:0;top:21px;width:8px;height:8px;background:var(--c)}
+.svc li b{font-size:15.5px;font-weight:600}
+.svc li span{font-size:14.5px;color:var(--muted)}
+.svc .get{font-size:15px;color:var(--ink)}
+.svc .get b{color:var(--ci,var(--navy))}
+.t-gold{--c:var(--gold);--ci:var(--gold-ink)}.t-blue{--c:var(--blue);--ci:var(--blue)}.t-green{--c:var(--green);--ci:var(--green-ink)}.t-orange{--c:var(--orange);--ci:var(--orange-ink)}
+@media(max-width:1100px){.svcs{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.svcs{grid-template-columns:1fr}}
+
+/* results tiles */
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.tile{position:relative;overflow:hidden;background:linear-gradient(155deg,#0E3A73 0%,#0B2E5E 45%,#0A1F3C 100%);color:var(--on);padding:32px 30px 30px;min-height:250px;display:grid;align-content:space-between;gap:24px;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.tile:hover{transform:translateY(-4px)}
+.tile .k{position:relative;font-size:14px;font-weight:700;letter-spacing:.02em;color:var(--dk-gold)}
+.tile b{position:relative;display:block;font:400 clamp(56px,6.2vw,88px)/.95 var(--serif);color:#fff;letter-spacing:-.03em;font-variant-numeric:lining-nums tabular-nums;white-space:nowrap}
+.tile b.mid{font-size:clamp(44px,4.4vw,64px)}
+.tile b small{font-size:.55em;letter-spacing:-.01em}
+.tile p{position:relative;font-size:16px;color:var(--on2);border-top:1px solid rgba(255,255,255,.16);padding-top:14px}
+@media(max-width:980px){.tiles{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.tiles{grid-template-columns:1fr}.tile{min-height:0}}
+
+/* domains */
+.domains{background:var(--stone);overflow:hidden}
+.rows{display:grid;gap:14px}
+.row{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.track{display:flex;gap:12px;width:max-content}
+.on .track{animation:mq 75s linear infinite}
+.on .row.rev .track{animation-direction:reverse;animation-duration:85s}
+.row:hover .track{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(calc(-50% - 6px))}}
+.chip{flex:none;display:inline-flex;align-items:center;gap:12px;min-height:58px;padding:0 26px;background:#fff;border:1px solid var(--line);color:var(--navy);font:400 clamp(19px,1.8vw,24px)/1 var(--serif);white-space:nowrap;cursor:pointer;transition:background .2s,color .2s}
+.chip::before{content:"";width:8px;height:8px;background:var(--logo)}
+.chip:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
+.dnote{margin-top:24px;font-size:15px;color:var(--muted)}
+
+/* statement */
+.statement{background:var(--band);color:var(--on);padding-block:104px}
 .statement .wrap{display:grid;gap:28px}
 .statement .rule{width:72px;height:4px;background:var(--gold)}
-.statement blockquote{margin:0;font-family:var(--serif);font-weight:400;font-size:clamp(34px,4.6vw,64px);line-height:1.1;color:var(--paper);max-width:20ch;letter-spacing:-.015em}
-.statement .means{font-size:clamp(18px,1.7vw,22px);color:var(--on-dark);max-width:60ch}
-.statement .means b{font-weight:700}
-.statement .means .g{color:var(--dk-gold)} .statement .means .b{color:var(--dk-blue)} .statement .means .gr{color:var(--dk-green)}
+.statement blockquote{margin:0;font:400 clamp(34px,4.6vw,64px)/1.1 var(--serif);color:#fff;max-width:20ch;letter-spacing:-.015em}
+.statement p{font-size:clamp(18px,1.7vw,22px);max-width:60ch}
 
-/* method */
-.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-top:1px solid var(--ink)}
-.steps li{padding:24px 20px 0 0;display:grid;gap:8px;align-content:start;min-width:0}
-.steps li+li{border-left:1px solid var(--line);padding-left:20px}
-.steps .n{font-family:var(--serif);font-size:34px;line-height:1;color:var(--navy)}
-.steps b{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
-.steps span{font-size:15px;color:var(--muted)}
-@media (max-width:1040px){.steps{grid-template-columns:repeat(3,minmax(0,1fr))}.steps li:nth-child(4){border-left:0;padding-left:0}.steps li:nth-child(n+4){padding-top:28px;margin-top:20px;border-top:1px solid var(--line)}}
-@media (max-width:560px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.steps li:nth-child(4){border-left:1px solid var(--line);padding-left:20px}.steps li:nth-child(odd){border-left:0;padding-left:0}.steps li:nth-child(n+3){padding-top:24px;margin-top:20px;border-top:1px solid var(--line)}}
-.method .quote{font-family:var(--serif);font-style:italic;font-size:21px;color:var(--navy-2,#1F497D)}
-
-/* results */
-.results{background:var(--stone)}
-.measures{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink)}
-.m{padding:28px 24px 30px 0;border-bottom:1px solid var(--line);display:grid;gap:10px;align-content:start;min-width:0}
-.m:not(:nth-child(4n+1)){border-left:1px solid var(--line);padding-left:24px}
-.m .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
-.m .k{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ink)}
-.m .st{font-size:12.5px;font-weight:600;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
-.m .st::before{content:"";width:8px;height:8px;display:inline-block}
-.m .st.res{color:var(--green-ink)} .m .st.res::before{background:var(--green)}
-.m .st.tgt{color:var(--orange-ink)} .m .st.tgt::before{border:2px solid var(--orange-ink);width:5px;height:5px}
-.m .st.how{color:var(--muted)} .m .st.how::before{border:1.5px solid var(--muted);width:6px;height:6px;border-radius:50%}
-.m b{font-family:var(--serif);font-weight:400;font-size:clamp(38px,4.4vw,56px);line-height:1;color:var(--navy);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.m p{font-size:15px;color:var(--muted)}
-@media (max-width:1040px){.measures{grid-template-columns:repeat(2,minmax(0,1fr))}.m:not(:nth-child(4n+1)){border-left:0;padding-left:0}.m:nth-child(even){border-left:1px solid var(--line);padding-left:24px}}
-@media (max-width:520px){.measures{grid-template-columns:1fr}.m:nth-child(even){border-left:0;padding-left:0}}
-.howcount{margin-top:36px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 64px;align-items:start}
-.howcount p{font-size:16px;color:var(--ink);max-width:62ch}
-.howcount p b{color:var(--navy)}
-.howcount .fn{font-size:13.5px;color:var(--muted)}
-@media (max-width:900px){.howcount{grid-template-columns:1fr}}
-
-/* insights */
-.ins-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
-@media (max-width:1000px){.ins-grid{grid-template-columns:1fr 1fr}}
-@media (max-width:660px){.ins-grid{grid-template-columns:1fr}}
-.ins{display:grid;gap:16px;align-content:start;min-width:0;border-bottom:1px solid var(--line);padding-bottom:24px}
-.ins .art{aspect-ratio:16/10;max-width:100%;overflow:hidden;background:var(--band)}
-.ins .art svg{display:block;width:100%;height:100%}
-.ins h3{font-size:26px}
-.ins p{color:var(--muted);font-size:16px}
-.formula{font-family:var(--serif);font-size:19px;color:var(--navy);border-left:3px solid var(--c,var(--navy));padding:4px 0 4px 14px}
-
-/* industries */
+/* clients */
 .inds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
-@media (max-width:900px){.inds{grid-template-columns:1fr 1fr}}
-@media (max-width:560px){.inds{grid-template-columns:1fr}}
-.ind{background:var(--paper);padding:30px 28px 28px;display:grid;gap:12px;align-content:start;text-decoration:none;color:var(--ink);min-width:0;transition:background .18s ease,color .18s ease}
-.ind h3{font-size:24px;transition:color .18s ease}
-.ind p{color:var(--muted);font-size:15.5px;transition:color .18s ease}
+.ind{background:#fff;padding:32px 28px 28px;display:grid;gap:12px;align-content:start;text-decoration:none;color:var(--ink);transition:background .2s}
+.ind h3{font-size:24px;transition:color .2s}
+.ind p{color:var(--muted);font-size:15.5px;transition:color .2s}
 .ind .go{font-weight:600;font-size:15px;color:var(--navy);margin-top:6px}
-.ind .bgnote{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 .ind:hover{background:var(--navy)}
-.ind:hover h3,.ind:hover .go{color:var(--paper)} .ind:hover p,.ind:hover .bgnote{color:var(--on-dark-2)}
+.ind:hover h3,.ind:hover .go{color:#fff}.ind:hover p{color:var(--on2)}
+@media(max-width:900px){.inds{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.inds{grid-template-columns:1fr}}
 
-/* products */
-.prods{display:grid;grid-template-columns:1fr 1fr;gap:0}
-@media (max-width:900px){.prods{grid-template-columns:1fr}}
-.prod{padding:56px 48px;display:grid;gap:18px;align-content:start;min-width:0}
-.prod.dark{background:var(--band);color:var(--on-dark)}
-.prod.light{background:var(--stone);color:var(--ink)}
-.prod .meta{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
-.prod .meta .live{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding-left:18px;border-left:1px solid currentColor}
-.prod.dark .lbl{color:var(--dk-gold)} .prod.dark .live{color:var(--on-dark)}
-.prod.light .live{color:var(--green-ink)}
-.prod .pname{font-family:var(--serif);font-size:clamp(40px,4.4vw,58px);line-height:1;letter-spacing:-.02em}
-.prod.dark .pname{color:var(--paper)} .prod.light .pname{color:var(--navy)}
-.prod p{font-size:17px;max-width:46ch}
-.prod.dark p,.prod.dark li{color:var(--on-dark)} .prod.light p{color:var(--muted)}
-.prod ul{margin:0;padding-left:18px;display:grid;gap:6px;font-size:15.5px}
-.prod .ctas{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;margin-top:8px}
-@media (max-width:560px){.prod{padding:40px var(--gut-r) 40px var(--gut-l)}}
-.prods-wrap{max-width:var(--max);margin:0 auto}
-@media (max-width:1232px){.prods-wrap{margin:0}}
-
-/* offers */
-.offers{border-top:1px solid var(--ink)}
-.offer{display:grid;grid-template-columns:150px minmax(0,1fr) 230px;gap:16px 32px;padding:28px 0;border-bottom:1px solid var(--line);align-items:start}
-.offer h3{font-size:24px}
-.offer .d{display:grid;gap:8px}
-.offer .d p{color:var(--muted);font-size:16px}
-.offer .inc{font-size:14.5px;color:var(--ink)}
-.offer .inc b{font-weight:600;color:var(--muted)}
-.offer .meta{display:grid;gap:14px;justify-items:start}
-.offer .meta span{font-size:14px;color:var(--muted)}
-@media (max-width:900px){.offer{grid-template-columns:1fr;gap:10px}.offer .meta{margin-top:6px}}
-
-/* stacks */
-.stacks{padding-top:0}
-.stack-row{display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1.4fr);gap:16px 64px;border-top:1px solid var(--line);padding-top:28px;align-items:baseline}
-.stack-row ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 0;font-size:17px;color:var(--navy);font-weight:500}
-.stack-row li:not(:last-child)::after{content:"/";color:var(--line-2);margin:0 14px}
-@media (max-width:900px){.stack-row{grid-template-columns:1fr}}
-
-/* about */
-.people{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--ink)}
-.person{padding:32px 28px 8px;display:grid;gap:10px;align-content:start;min-width:0}
-.person:first-child{padding-left:0}
-.person+.person{border-left:1px solid var(--line)}
-.mono{width:60px;height:60px;display:grid;place-items:center;background:var(--navy);color:var(--paper);font-family:var(--serif);font-size:24px;margin-bottom:8px}
-.mono.g{background:var(--gold);color:var(--navy)}
-.person .role{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.person p{color:var(--muted);font-size:15.5px}
-@media (max-width:900px){.people{grid-template-columns:1fr}.person,.person:first-child{padding:28px 0}.person+.person{border-left:0;border-top:1px solid var(--line)}}
-
-/* contact + form */
+/* contact */
 .contact{background:var(--stone)}
-.contact .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px 72px;align-items:start}
-@media (max-width:980px){.contact .wrap{grid-template-columns:1fr}}
-.contact-info{display:grid;gap:18px}
-.contact-info .lines{display:grid;border-top:1px solid var(--line);margin-top:8px}
-.contact-info .line{display:grid;gap:2px;padding:14px 0;border-bottom:1px solid var(--line)}
-.contact-info .line span{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.14em;font-weight:700}
-.contact-info .line b,.contact-info .line a{font-size:17px;color:var(--navy);font-weight:600;user-select:all;overflow-wrap:anywhere}
-form{display:grid;grid-template-columns:1fr 1fr;gap:18px;background:var(--paper);border:1px solid var(--line);padding:36px;position:relative}
-@media (max-width:620px){form{grid-template-columns:1fr;padding:24px 18px}}
-.field{display:grid;gap:6px;min-width:0}
-.field.full{grid-column:1/-1}
-label,legend{font-weight:600;font-size:14px;color:var(--ink)}
-label .req{color:var(--orange-ink)}
-input[type=text],input[type=email],select,textarea{width:100%;font:16px var(--sans);color:var(--ink);background:var(--paper);border:1px solid var(--line-2);border-radius:2px;padding:13px 12px}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:48px 72px;align-items:start}
+@media(max-width:980px){.contact .wrap{grid-template-columns:1fr}}
+.contact h2 em{font-style:italic;color:var(--blue)}
+.lines{display:grid;border-top:1px solid var(--line);margin-top:28px}
+.line{display:grid;gap:2px;padding:14px 0;border-bottom:1px solid var(--line)}
+.line span{font-size:13px;color:var(--muted);font-weight:600}
+.line b{font-size:19px;color:var(--navy);font-weight:600;user-select:all;overflow-wrap:anywhere}
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px;background:#fff;border:1px solid var(--line);padding:36px}
+@media(max-width:620px){form{grid-template-columns:1fr;padding:24px 18px}}
+.f{display:grid;gap:6px}
+.f.full{grid-column:1/-1}
+label,legend{font-weight:600;font-size:14px}
+label i{color:var(--orange-ink);font-style:normal}
+input[type=text],input[type=email],select,textarea{width:100%;font:16px var(--sans);color:var(--ink);background:#fff;border:1px solid var(--line-2);border-radius:2px;padding:13px 12px}
 input:hover,select:hover,textarea:hover{border-color:var(--navy)}
-textarea{min-height:130px;resize:vertical}
-fieldset{border:1px solid var(--line-2);border-radius:2px;padding:12px 14px 16px;margin:0;min-width:0}
-.checks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 14px;margin-top:6px}
-@media (max-width:620px){.checks{grid-template-columns:1fr 1fr}}
-.checks label{font-weight:500;display:flex;gap:8px;align-items:center}
+textarea{min-height:120px;resize:vertical}
+fieldset{border:1px solid var(--line-2);border-radius:2px;padding:12px 14px 16px;margin:0}
+.checks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:6px}
+@media(max-width:620px){.checks{grid-template-columns:1fr 1fr}}
+.checks label{display:flex;gap:8px;align-items:center;font-weight:500;min-height:32px}
 .checks input{width:18px;height:18px;accent-color:var(--navy);flex:none}
 .err{color:#B3261E;font-size:13.5px}
-.field.invalid input,.field.invalid select{border-color:#B3261E}
-.hp{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.form-actions{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
-.form-actions small{color:var(--muted)}
+.acts{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.acts small{color:var(--muted)}
 .done{grid-column:1/-1;border:1px solid var(--green);border-left:4px solid var(--green);background:#EEF6F1;padding:18px;display:grid;gap:10px}
-.done b{color:var(--green-ink);font-size:18px}
-.done textarea{min-height:160px;font-size:14px}
-.done .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.done textarea{min-height:150px;font-size:14px}
+.hp{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 
 /* footer */
-.site-foot{background:var(--ink);color:var(--on-dark-2);padding-block:64px 32px;font-size:15px}
-.site-foot .cols{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(4,minmax(0,1fr));gap:32px}
-@media (max-width:1000px){.site-foot .cols{grid-template-columns:1fr 1fr}.site-foot .brandcol{grid-column:1/-1}}
-@media (max-width:480px){.site-foot .cols{grid-template-columns:1fr}}
-.site-foot img{height:56px;width:auto}
-.site-foot .brandcol p{margin-top:16px;max-width:38ch}
-.site-foot h4{margin:0 0 14px;color:var(--paper);font-size:12.5px;letter-spacing:.16em;text-transform:uppercase}
-.site-foot ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
-.site-foot a{color:var(--on-dark);text-decoration:none}
-.site-foot a:hover{color:var(--paper);text-decoration:underline}
-.site-foot .base{margin-top:48px;border-top:1px solid rgba(255,255,255,.16);padding-top:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13.5px}
+footer{background:var(--ink);color:var(--on2);padding-block:64px 30px;font-size:15px}
+footer .cols{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:32px}
+footer .wm{width:min(300px,100%);color:#fff}
+footer h4{margin:0 0 14px;color:#fff;font-size:15px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+footer a{color:var(--on);text-decoration:none}
+footer a:hover{color:#fff;text-decoration:underline}
+footer .base{margin-top:48px;border-top:1px solid rgba(255,255,255,.16);padding-top:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px}
+@media(max-width:760px){footer .cols{grid-template-columns:1fr}}
+
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .orb,.L,.bar,.dim,.glow,.shine,.tagl,.on .track{animation:none}
+  .tagl{opacity:1}.shine{display:none}
+  .track{flex-wrap:wrap;width:auto}.row{-webkit-mask-image:none;mask-image:none}
+  .svc,.tile{transition:none}
+}
 </style>
 </head>
 <body>
+
 <div class="util">
   <div class="wrap">
-    <span class="l">Transform · Build · Comply</span>
-    <span class="r"><a href="#contact" data-offer="">Contact us</a><a href="https://tbctwin.com">tbctwin.com</a><span>Cairo, Egypt</span></span>
+    <div class="plist"><span>Official partner</span><i class="lg" data-logo="claude" role="img" aria-label="Claude Partner Network"></i><i class="lg aws" data-logo="aws" role="img" aria-label="AWS Partner"></i><i class="lg nvidia" data-logo="nvidia" role="img" aria-label="NVIDIA Partner"></i></div>
+    <a href="#contact">Request a call &rarr;</a>
   </div>
 </div>
-<header class="site-head">
+
+<header class="site">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="TBC Twin home"><img src="assets/tbctwin_logo_horizontal.svg" alt="TBC Twin — Transform, Build, Comply" width="300" height="76"></a>
-    <nav class="nav" aria-label="Main">
-      <a class="nl" href="#services">What we do</a>
-      <a class="nl" href="#results">Results</a>
-      <a class="nl" href="#insights">Insights</a>
-      <a class="nl" href="#industries">Industries</a>
-      <a class="nl" href="#products">Products</a>
-      <a class="nl" href="#offers">Offers</a>
-      <a class="nl" href="#about">About</a>
-      <details class="menu"><summary>Menu</summary>
-        <div class="drop">
-          <a href="#services">What we do</a><a href="#results">Results</a><a href="#insights">Insights</a><a href="#industries">Industries</a>
-          <a href="#products">Products</a><a href="#offers">Offers</a><a href="#about">About</a><a href="#contact" data-offer="">Contact us</a>
-        </div>
-      </details>
-      <a class="btn small" href="#contact" data-offer="">Contact us</a>
+    <a class="brand" href="#top" aria-label="TBC Twin home"><span data-wm="plain"></span><small>AI with certainty</small></a>
+    <nav aria-label="Main">
+      <a class="n" href="#services">Services</a>
+      <a class="n" href="#results">Results</a>
+      <a class="n" href="#teams">Teams</a>
+      <a class="n" href="#clients">Clients</a>
+      <a class="btn sm" href="#contact">Request a call</a>
     </nav>
   </div>
 </header>
 
 <main id="top">
-<section class="hero" style="padding-block:0">
-  <div class="hero-copy">
-    <div class="eyebrow">Transform · Build · Comply</div>
-    <h1>AI with <em>certainty.</em></h1>
-    <p class="sub">We help companies transform how their teams work with AI, build the agents that do the work, and comply with AI standards. Then we prove the value, use by use.</p>
-    <div class="ctas">
-      <a class="btn" href="#contact" data-offer="">Request a proposal</a>
-      <a class="btn ghost" href="assets/TBC-Twin-Brochure.pdf" data-brochure target="_blank" rel="noopener">Download the brochure</a>
+<section class="hero">
+  <div class="orbs" aria-hidden="true"><span class="orb a"></span><span class="orb b"></span><span class="orb c"></span></div>
+  <div class="wrap">
+    <div class="stage" id="stage" data-wm="hero" role="img" aria-label="TBC Twin, AI Consultation Boutique"></div>
+    <div class="copy">
+      <h1>AI Transformation, <em>with certainty.</em></h1>
+      <div class="r">
+        <p>TBC Twin is the AI consultation boutique that transforms how enterprises work. We set up your AI Center of Excellence, build the agents, govern them, and put our engineers beside your teams until AI runs in every team’s week.</p>
+        <div class="ctas"><a class="btn" href="#contact">Request a call</a><a class="btn ghost" href="#services">Our services</a></div>
+      </div>
+    </div>
+    <div class="figs">
+      <div><b data-n="16">16</b><span>mega clients transformed</span></div>
+      <div><b data-n="80000">80,000</b><span>employees working with our AI</span></div>
+      <div><b data-n="300" data-s="+">300+</b><span>AI use cases delivered</span></div>
+      <div><b data-n="90" data-s="%+">90%+</b><span>adoption across client teams</span></div>
     </div>
   </div>
-  <div class="hero-field">
-    <svg viewBox="0 0 560 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The Twin: Build at the core, Transform and Comply in orbit"><defs><linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3C78C6"/><stop offset="1" stop-color="#1F4F8F"/></linearGradient><radialGradient id="hl"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".16"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient></defs><ellipse cx="280" cy="280" rx="272" ry="104" transform="rotate(-24 280 280)" fill="none" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1"/><ellipse cx="280" cy="280" rx="250" ry="80" transform="rotate(-24 280 280)" fill="none" stroke="#FFFFFF" stroke-opacity="0" stroke-width="1"/><ellipse cx="280" cy="280" rx="214" ry="62" transform="rotate(-24 280 280)" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/><ellipse cx="280" cy="280" rx="300" ry="130" transform="rotate(-24 280 280)" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/><path d="M30,280 A250,80 0 0,1 530,280" fill="none" stroke="#D6A03A" stroke-opacity="0.5" stroke-width="9" stroke-linecap="round" transform="rotate(-24 280 280)"/><circle cx="280" cy="280" r="132" fill="url(#core)"/><circle cx="246" cy="240" r="78" fill="url(#hl)"/><path d="M30,280 A250,80 0 0,0 530,280" fill="none" stroke="#D6A03A" stroke-opacity="1" stroke-width="9" stroke-linecap="round" transform="rotate(-24 280 280)"/><circle cx="485.7" cy="238.6" r="21" fill="#D6A03A" stroke="#FFFFFF" stroke-width="4"/><circle cx="74.3" cy="321.4" r="21" fill="#2E7D4F" stroke="#FFFFFF" stroke-width="4"/><path d="M499.7,222.6 L521.7,176.6 L546,176.6" fill="none" stroke="#E7BE6A" stroke-width="1.5"/><text x="546" y="166.6" text-anchor="end" font-family="Inter, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#E7BE6A">TRANSFORM</text><path d="M62.3,304.4 L44.3,255.4 L14,255.4" fill="none" stroke="#7FCB9C" stroke-width="1.5"/><text x="14" y="245.4" text-anchor="start" font-family="Inter, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#7FCB9C">COMPLY</text><text x="280" y="286" text-anchor="middle" font-family="Inter, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#FFFFFF">BUILD</text></svg>
-    <p class="cap">The Twin: your business at the core, with Transform and Comply in orbit around what we Build.</p>
+</section>
+
+<section class="partners" aria-label="Partners">
+  <div class="wrap">
+    <h2>Official partner of the platforms enterprise AI runs on.</h2>
+    <div class="plogos">
+      <div class="pl"><i class="lg" data-logo="claude" role="img" aria-label="Claude"></i><span>Claude Partner Network</span></div>
+      <div class="pl"><i class="lg aws" data-logo="aws" role="img" aria-label="AWS"></i><span>AWS Partner</span></div>
+      <div class="pl"><i class="lg nvidia" data-logo="nvidia" role="img" aria-label="NVIDIA"></i><span>NVIDIA Partner</span></div>
+    </div>
   </div>
 </section>
 
 <section id="services">
   <div class="wrap">
-    <div class="sec-head">
-      <div class="t"><div class="eyebrow">What we do</div><h2>Four ways we make AI work for your business.</h2></div>
-      <p class="lead">One team that advises and builds. We start with your people and your numbers, and we stay until the AI is used every week.</p>
+    <div class="head">
+      <h2>Our AI Transformation services.</h2>
+      <p class="lead">Four practices under one roof. Start with one, or hand us your whole AI Transformation and we run it end to end.</p>
     </div>
-    <div class="caps">
-      <article class="cap c-gold">
-        <span class="lbl">Transform</span>
-        <h3>AI transformation &amp; adoption</h3>
-        <p>We set up your AI Center of Excellence and get every team using AI, measured week by week.</p>
-        <details class="x"><summary>Learn more</summary><div class="xbody"><ul>
-          <li>Team Digital Twin: every activity, weighted by time</li>
-          <li>Use cases ranked by Pain × Gain × AI fit</li>
-          <li>Adoption measured weekly: one tap = one use</li>
-          <li>AI Transformers: champions inside each team</li>
-          <li>Education, certification and an ROI engine</li>
-        </ul></div></details>
+    <div class="svcs">
+      <article class="svc t-gold">
+        <h3>Transform</h3>
+        <p class="pr">Make AI the way your enterprise works.</p>
+        <ul>
+          <li><b>AI Center of Excellence</b><span>Your AI operating model, set up and run with you</span></li>
+          <li><b>AI adoption &amp; transformation</b><span>Focused, steady, governed rollout to every team</span></li>
+          <li><b>Capability building</b><span>Trained, certified, AI-enabled people</span></li>
+          <li><b>ROI engine</b><span>Every use case tied to a measurable gain</span></li>
+        </ul>
+        <p class="get"><b>You get</b> an AI Center of Excellence that runs, and teams that use AI every week.</p>
       </article>
-      <article class="cap c-blue">
-        <span class="lbl">Build</span>
-        <h3>Agents, harnesses &amp; plugins</h3>
-        <p>We build the AI that does real work, from first proof to production, with a human check where it matters.</p>
-        <details class="x"><summary>Learn more</summary><div class="xbody"><ul>
-          <li>AI agents, harnesses and plugins</li>
-          <li>Trusted search on your own documents and IP</li>
-          <li>Workflow automation: AI + RPA + human check</li>
-          <li>Cloud (AWS, Azure) or on-premise GPU (NVIDIA)</li>
-        </ul></div></details>
+      <article class="svc t-blue">
+        <h3>Build</h3>
+        <p class="pr">Production AI that does real work.</p>
+        <ul>
+          <li><b>AI agents &amp; LLMOps</b><span>Production-grade agents, harnesses and plugins</span></li>
+          <li><b>Trusted RAG &amp; tuning</b><span>Enterprise memory built on your own IP</span></li>
+          <li><b>Workflow automation</b><span>AI embedded in daily processes</span></li>
+          <li><b>Cloud, data &amp; DevOps</b><span>Scalable AI infrastructure, cloud or on-premise</span></li>
+        </ul>
+        <p class="get"><b>You get</b> agents in production, on your data, under your control.</p>
       </article>
-      <article class="cap c-green">
-        <span class="lbl">Comply</span>
-        <h3>AI standards &amp; governance</h3>
-        <p>We make your AI auditable and ready for ISO/IEC 42001, without slowing your teams down.</p>
-        <details class="x"><summary>Learn more</summary><div class="xbody"><ul>
-          <li>ISO/IEC 42001-ready AI management system</li>
-          <li>31 base practices and 9 lifecycle gates</li>
-          <li>One governance passport per use case</li>
-          <li>AI risk control, audit trail and policies</li>
-        </ul></div></details>
+      <article class="svc t-green">
+        <h3>Comply</h3>
+        <p class="pr">AI your auditors and your board trust.</p>
+        <ul>
+          <li><b>ISO/IEC 42001 readiness</b><span>An AI management system auditors recognise</span></li>
+          <li><b>AI portfolio management</b><span>Quick wins first, every use case prioritised</span></li>
+          <li><b>Enterprise-wide AI services</b><span>Engineering, Legal, HR, Design and beyond</span></li>
+          <li><b>Strategy &amp; prioritisation</b><span>15 strategy pillars to scale without pitfalls</span></li>
+        </ul>
+        <p class="get"><b>You get</b> governed AI across the enterprise, ready for ISO/IEC 42001.</p>
       </article>
-      <article class="cap c-orange">
-        <span class="lbl">Deploy</span>
-        <h3>Forward Deployed Engineers</h3>
-        <p>Our engineers and AI Solution Architects join your team, ship with your people and leave the skills behind.</p>
-        <details class="x"><summary>Learn more</summary><div class="xbody"><ul>
-          <li>Engineers embedded in your team</li>
-          <li>AI Solution Architects for your hardest problems</li>
-          <li>Package price per outcome, not per hour</li>
-        </ul></div></details>
+      <article class="svc t-orange">
+        <h3>Deploy</h3>
+        <p class="pr">Our engineers inside your teams.</p>
+        <ul>
+          <li><b>Forward Deployed Engineers</b><span>Builders who ship with your people</span></li>
+          <li><b>AI Solution Architects</b><span>Senior design for your hardest problems</span></li>
+          <li><b>Outcome packages</b><span>Priced per outcome, not per hour</span></li>
+          <li><b>Hand-over built in</b><span>The skills stay when we leave</span></li>
+        </ul>
+        <p class="get"><b>You get</b> AI shipped with your people, and the skills left behind.</p>
       </article>
     </div>
   </div>
 </section>
 
-<div class="statement" role="region" aria-label="Our promise">
+<section id="results" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <h2>What AI Transformation with TBC Twin delivers.</h2>
+      <p class="lead">The same results, team after team. We have done this before.</p>
+    </div>
+    <div class="tiles">
+      <article class="tile"><span class="k">ROI</span><b data-n="5" data-s="×">5×</b><p>return on what you invest</p></article>
+      <article class="tile"><span class="k">Adoption</span><b data-n="90" data-s="%+">90%+</b><p>of people using AI every week</p></article>
+      <article class="tile"><span class="k">Coverage</span><b data-n="80" data-s="%+">80%+</b><p>of each team’s work covered by AI</p></article>
+      <article class="tile"><span class="k">Savings</span><b class="mid">25 · 50 · 70<small>%</small></b><p>time saved, rising with every autonomy level</p></article>
+      <article class="tile"><span class="k">Speed</span><b>2–5×</b><p>faster on core work</p></article>
+      <article class="tile"><span class="k">Autonomy</span><b class="mid">A1 → A5</b><p>from AI that assists to AI that runs the routine</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="teams" class="domains">
+  <div class="wrap">
+    <div class="head">
+      <h2>AI Transformation for every team you have.</h2>
+      <p class="lead">Find your team. We have already put AI to work there. Tap it and tell us where to start.</p>
+    </div>
+  </div>
+  <div class="rows" id="rows">
+    <div class="row"><div class="track">
+      <button class="chip" type="button">Software</button><button class="chip" type="button">Embedded Systems</button><button class="chip" type="button">Automotive</button><button class="chip" type="button">Semiconductor</button><button class="chip" type="button">Hardware</button><button class="chip" type="button">Robotics &amp; Physical AI</button><button class="chip" type="button">R&amp;D</button><button class="chip" type="button">Product Design</button><button class="chip" type="button">Quality</button><button class="chip" type="button">Project Management</button><button class="chip" type="button">Construction</button>
+    </div></div>
+    <div class="row rev"><div class="track">
+      <button class="chip" type="button">FMCG</button><button class="chip" type="button">F&amp;B</button><button class="chip" type="button">Legal</button><button class="chip" type="button">Consultations</button><button class="chip" type="button">Investment</button><button class="chip" type="button">Media</button><button class="chip" type="button">Digital</button><button class="chip" type="button">Marketing</button><button class="chip" type="button">Sales</button><button class="chip" type="button">Governmental</button>
+    </div></div>
+  </div>
+  <div class="wrap"><p class="dnote">21 domains, and counting.</p></div>
+</section>
+
+<div class="statement" role="region" aria-label="Our track record">
   <div class="wrap">
     <div class="rule" aria-hidden="true"></div>
-    <blockquote>TBC no longer means “to be confirmed”.</blockquote>
-    <p class="means">It means <b class="g">Transform</b> · <b class="b">Build</b> · <b class="gr">Comply</b>: AI your teams use every week, and numbers your board can trust.</p>
+    <blockquote>We have done this sixteen times. Yours is next.</blockquote>
+    <p>Every AI Transformation we run builds on our own proven method, sharpened across 16 enterprises, 80,000 people and 300+ use cases. That is why we promise the outcome: AI your teams use every week, and savings your board can count.</p>
   </div>
 </div>
 
-<section id="method" class="method">
+<section id="clients">
   <div class="wrap">
-    <div class="sec-head">
-      <div class="t"><div class="eyebrow">How we work</div><h2>Six steps from first audit to reusable AI.</h2></div>
-      <p class="quote">If you cannot measure it, you cannot control it.</p>
-    </div>
-    <ol class="steps">
-      <li><span class="n">01</span><b>Audit</b><span>Process gaps and AI fit</span></li>
-      <li><span class="n">02</span><b>Build</b><span>Proof-of-concept to production</span></li>
-      <li><span class="n">03</span><b>Govern &amp; scale</b><span>Governed adoption</span></li>
-      <li><span class="n">04</span><b>ROI engine</b><span>Efficiency and leverage</span></li>
-      <li><span class="n">05</span><b>Assetize</b><span>Scale, sell or stop</span></li>
-      <li><span class="n">06</span><b>Tech stack</b><span>Reusable AI modules</span></li>
-    </ol>
-  </div>
-</section>
-
-<section id="results" class="results">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="t"><div class="eyebrow">Results</div><h2>One scorecard. Every number counted, use by use.</h2></div>
-      <p class="lead">We track the same eight measures in every program, so leaders see real progress, not slides.</p>
-    </div>
-    <div class="measures">
-      <article class="m"><div class="top"><span class="k">Adoption</span><span class="st res">Result</span></div><b>82%</b><p>of people using AI each week by quarter end</p></article>
-      <article class="m"><div class="top"><span class="k">Savings</span><span class="st res">Result</span></div><b>36K+ h</b><p>AI time savings logged in one quarter (≈ 900 person-weeks)</p></article>
-      <article class="m"><div class="top"><span class="k">Use cases</span><span class="st res">Result</span></div><b>311</b><p>live AI use cases, ranked by Pain × Gain × AI fit</p></article>
-      <article class="m"><div class="top"><span class="k">Twin coverage</span><span class="st res">Result</span></div><b>up to 86%</b><p>of a team’s weighted work covered by AI it really uses</p></article>
-      <article class="m"><div class="top"><span class="k">Speed</span><span class="st res">Result</span></div><b>2–5×</b><p>faster on core engineering tasks, team-reported</p></article>
-      <article class="m"><div class="top"><span class="k">Autonomy</span><span class="st how">How we grade</span></div><b>A0 → A4</b><p>each use case graded from chat help to an agent that owns the routine</p></article>
-      <article class="m"><div class="top"><span class="k">ROI</span><span class="st tgt">Target</span></div><b>3×</b><p>return on build cost, tracked weekly as Savings ÷ Investment</p></article>
-      <article class="m"><div class="top"><span class="k">Products</span><span class="st res">Result</span></div><b>2 live</b><p>AI products we own and run: Qarina.ai and detumble.ai</p></article>
-    </div>
-    <div class="howcount">
-      <p><b>How we count.</b> One tap in our adoption tool = one AI use. The hours per use are set once per use case by an AI committee, so numbers add up the same way in every team. Guards catch back-dating, double counting and over-reporting.</p>
-      <p class="fn">From our 2026 programs · team-reported, logged per use · client names withheld.</p>
-    </div>
-  </div>
-</section>
-
-<section id="insights">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="t"><div class="eyebrow">Insights</div><h2>The ideas behind the numbers.</h2></div>
-      <p class="lead">Three tools we use in every program. Open any card to see how it works.</p>
-    </div>
-    <div class="ins-grid">
-      <article class="ins">
-        <div class="art" aria-hidden="true"><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="200" fill="#0A2E73"/><rect x="34" y="138" width="20" height="38" fill="#FFFFFF" fill-opacity="0.10"/><rect x="68" y="124" width="20" height="52" fill="#FFFFFF" fill-opacity="0.15"/><rect x="102" y="115" width="20" height="61" fill="#FFFFFF" fill-opacity="0.19"/><rect x="136" y="102" width="20" height="74" fill="#FFFFFF" fill-opacity="0.24"/><rect x="170" y="88" width="20" height="88" fill="#FFFFFF" fill-opacity="0.28"/><rect x="204" y="75" width="20" height="101" fill="#FFFFFF" fill-opacity="0.32"/><rect x="238" y="58" width="20" height="118" fill="#FFFFFF" fill-opacity="0.37"/><rect x="272" y="40" width="20" height="136" fill="#FFFFFF" fill-opacity="0.42"/><line x1="24" y1="176" x2="300" y2="176" stroke="#FFFFFF" stroke-opacity=".35"/><polyline points="44,128 78,114 112,105 146,92 180,78 214,65 248,48 282,30" fill="none" stroke="#D6A03A" stroke-width="3"/><circle cx="44" cy="128" r="4" fill="#D6A03A"/><circle cx="78" cy="114" r="4" fill="#D6A03A"/><circle cx="112" cy="105" r="4" fill="#D6A03A"/><circle cx="146" cy="92" r="4" fill="#D6A03A"/><circle cx="180" cy="78" r="4" fill="#D6A03A"/><circle cx="214" cy="65" r="4" fill="#D6A03A"/><circle cx="248" cy="48" r="4" fill="#D6A03A"/><circle cx="282" cy="30" r="4" fill="#D6A03A"/></svg></div>
-        <span class="lbl c-gold">Value measurement</span>
-        <h3>How we measure AI value</h3>
-        <p>Every AI use is counted once, with the hours fixed per use case. So savings and ROI add up the same way in every team.</p>
-        <details class="x"><summary>Read more</summary><div class="xbody">
-          <div class="formula c-gold">Savings = hours per use × uses</div>
-          <div class="formula c-gold">ROI = Savings ÷ Investment</div>
-          <p>An AI committee sets the hours per use once. Users only tap. Guards catch back-dating, double counting and over-reporting, and every number can be traced to the use that made it.</p>
-        </div></details>
-      </article>
-      <article class="ins">
-        <div class="art" aria-hidden="true"><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="200" fill="#1F4F8F"/><rect x="42" y="36" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="59" y="36" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="76" y="36" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="93" y="36" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="110" y="36" width="13" height="13" fill="#FFFFFF" fill-opacity="0.55"/><rect x="127" y="36" width="13" height="13" fill="#FFFFFF" fill-opacity="0.55"/><rect x="144" y="36" width="13" height="13" fill="#FFFFFF" fill-opacity="0.55"/><rect x="161" y="36" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="178" y="36" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="195" y="36" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="212" y="36" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="229" y="36" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="246" y="36" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="263" y="36" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="42" y="53" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="59" y="53" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="76" y="53" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="93" y="53" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="110" y="53" width="13" height="13" fill="#FFFFFF" fill-opacity="0.55"/><rect x="127" y="53" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="144" y="53" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="161" y="53" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="178" y="53" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="195" y="53" width="13" height="13" fill="#FFFFFF" fill-opacity="0.55"/><rect x="212" y="53" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="229" y="53" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="246" y="53" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="263" y="53" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="42" y="70" width="13" height="13" fill="#FFFFFF" fill-opacity="0.55"/><rect x="59" y="70" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="76" y="70" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="93" y="70" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="110" y="70" width="13" height="13" fill="#FFFFFF" fill-opacity="0.55"/><rect x="127" y="70" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="144" y="70" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="161" y="70" width="13" height="13" fill="#FFFFFF" fill-opacity="0.55"/><rect x="178" y="70" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="195" y="70" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="212" y="70" width="13" height="13" fill="#FFFFFF" fill-opacity="0.55"/><rect x="229" y="70" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="246" y="70" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="263" y="70" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="42" y="87" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="59" y="87" width="13" height="13" fill="#FFFFFF" fill-opacity="0.55"/><rect x="76" y="87" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="93" y="87" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="110" y="87" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="127" y="87" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="144" y="87" width="13" height="13" fill="#FFFFFF" fill-opacity="0.55"/><rect x="161" y="87" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="178" y="87" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="195" y="87" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="212" y="87" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="229" y="87" width="13" height="13" fill="#FFFFFF" fill-opacity="0.55"/><rect x="246" y="87" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="263" y="87" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="42" y="104" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="59" y="104" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="76" y="104" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="93" y="104" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="110" y="104" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="127" y="104" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="144" y="104" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="161" y="104" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="178" y="104" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="195" y="104" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="212" y="104" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="229" y="104" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="246" y="104" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="263" y="104" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="42" y="121" width="13" height="13" fill="#FFFFFF" fill-opacity="0.55"/><rect x="59" y="121" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="76" y="121" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="93" y="121" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="110" y="121" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="127" y="121" width="13" height="13" fill="#FFFFFF" fill-opacity="0.55"/><rect x="144" y="121" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="161" y="121" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="178" y="121" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="195" y="121" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="212" y="121" width="13" height="13" fill="#FFFFFF" fill-opacity="0.55"/><rect x="229" y="121" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="246" y="121" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="263" y="121" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="42" y="138" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="59" y="138" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="76" y="138" width="13" height="13" fill="#FFFFFF" fill-opacity="0.55"/><rect x="93" y="138" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="110" y="138" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="127" y="138" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="144" y="138" width="13" height="13" fill="#FFFFFF" fill-opacity="0.55"/><rect x="161" y="138" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="178" y="138" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="195" y="138" width="13" height="13" fill="#FFFFFF" fill-opacity="0.55"/><rect x="212" y="138" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/><rect x="229" y="138" width="13" height="13" fill="#FFFFFF" fill-opacity="0.14"/><rect x="246" y="138" width="13" height="13" fill="#FFFFFF" fill-opacity="0.55"/><rect x="263" y="138" width="13" height="13" fill="#D6A03A" fill-opacity="0.95"/></svg></div>
-        <span class="lbl c-blue">Method</span>
-        <h3>The Team Digital Twin</h3>
-        <p>A map of every activity a team does, weighted by its share of the week. It shows where AI helps today, and where it should help next.</p>
-        <details class="x"><summary>Read more</summary><div class="xbody">
-          <div class="formula c-blue">Team Digital Twin = Σ linked use cases</div>
-          <div class="formula c-blue">Use case = Pain × Gain × AI fit</div>
-          <p>Twin coverage is the share of a team’s weighted work that AI really covers. We refresh each Twin every six months, so the plan follows how the work changes.</p>
-        </div></details>
-      </article>
-      <article class="ins">
-        <div class="art" aria-hidden="true"><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="200" fill="#1E5C3A"/><rect x="52" y="30" width="16" height="16" fill="#FFFFFF" fill-opacity=".42"/><rect x="80" y="30" width="16" height="16" fill="#FFFFFF" fill-opacity=".42"/><rect x="108" y="30" width="16" height="16" fill="#FFFFFF" fill-opacity=".42"/><rect x="136" y="30" width="16" height="16" fill="#FFFFFF" fill-opacity=".42"/><rect x="164" y="30" width="16" height="16" fill="#FFFFFF" fill-opacity=".42"/><rect x="192" y="30" width="16" height="16" fill="#FFFFFF" fill-opacity=".42"/><rect x="220" y="30" width="16" height="16" fill="#FFFFFF" fill-opacity=".42"/><rect x="248" y="30" width="16" height="16" fill="#FFFFFF" fill-opacity=".42"/><rect x="52" y="54" width="16" height="16" fill="#FFFFFF" fill-opacity=".42"/><rect x="80" y="54" width="16" height="16" fill="#FFFFFF" fill-opacity=".42"/><rect x="108" y="54" width="16" height="16" fill="#FFFFFF" fill-opacity=".42"/><rect x="136" y="54" width="16" height="16" fill="#FFFFFF" fill-opacity=".42"/><rect x="164" y="54" width="16" height="16" fill="#FFFFFF" fill-opacity=".42"/><rect x="192" y="54" width="16" height="16" fill="#FFFFFF" fill-opacity=".42"/><rect x="220" y="54" width="16" height="16" fill="#FFFFFF" fill-opacity=".42"/><rect x="248" y="54" width="16" height="16" fill="#FFFFFF" fill-opacity=".42"/><rect x="52" y="78" width="16" height="16" fill="#FFFFFF" fill-opacity=".42"/><rect x="80" y="78" width="16" height="16" fill="#FFFFFF" fill-opacity=".42"/><rect x="108" y="78" width="16" height="16" fill="#FFFFFF" fill-opacity=".42"/><rect x="136" y="78" width="16" height="16" fill="#FFFFFF" fill-opacity=".42"/><rect x="164" y="78" width="16" height="16" fill="#FFFFFF" fill-opacity=".42"/><rect x="192" y="78" width="16" height="16" fill="#FFFFFF" fill-opacity=".42"/><rect x="220" y="78" width="16" height="16" fill="#FFFFFF" fill-opacity=".42"/><rect x="248" y="78" width="16" height="16" fill="#FFFFFF" fill-opacity=".42"/><rect x="52" y="102" width="16" height="16" fill="#FFFFFF" fill-opacity=".42"/><rect x="80" y="102" width="16" height="16" fill="#FFFFFF" fill-opacity=".42"/><rect x="108" y="102" width="16" height="16" fill="#FFFFFF" fill-opacity=".42"/><rect x="136" y="102" width="16" height="16" fill="#FFFFFF" fill-opacity=".42"/><rect x="164" y="102" width="16" height="16" fill="#FFFFFF" fill-opacity=".42"/><rect x="192" y="102" width="16" height="16" fill="#FFFFFF" fill-opacity=".42"/><rect x="220" y="102" width="16" height="16" fill="#FFFFFF" fill-opacity=".42"/><line x1="34" y1="160" x2="290" y2="160" stroke="#FFFFFF" stroke-opacity=".5" stroke-width="2"/><rect x="29" y="150" width="10" height="20" fill="#D6A03A"/><rect x="61" y="150" width="10" height="20" fill="#D6A03A"/><rect x="93" y="150" width="10" height="20" fill="#D6A03A"/><rect x="125" y="150" width="10" height="20" fill="#D6A03A"/><rect x="157" y="150" width="10" height="20" fill="#D6A03A"/><rect x="189" y="150" width="10" height="20" fill="#D6A03A"/><rect x="221" y="150" width="10" height="20" fill="#D6A03A"/><rect x="253" y="150" width="10" height="20" fill="#D6A03A"/><rect x="285" y="150" width="10" height="20" fill="#D6A03A"/></svg></div>
-        <span class="lbl c-green">Governance</span>
-        <h3>ISO/IEC 42001 readiness</h3>
-        <p>An AI management system that auditors recognise, built into the way your teams already work.</p>
-        <details class="x"><summary>Read more</summary><div class="xbody">
-          <ul><li>31 base practices across the AI lifecycle</li><li>9 lifecycle gates, from idea to retirement</li><li>One governance passport per use case</li><li>Risk control, audit trail and clear owners</li></ul>
-        </div></details>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="industries" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="t"><div class="eyebrow">Industries</div><h2>Where our AI already works.</h2></div>
-      <p class="lead">Deep work in a few industries, not shallow work in many.</p>
+    <div class="head">
+      <h2>Where our AI Transformation already works.</h2>
+      <p class="lead">Mega clients across industries trust us to transform how their people work.</p>
     </div>
     <div class="inds">
-      <a class="ind" href="#contact" data-industry="Semiconductor &amp; electronics"><h3>Semiconductor &amp; electronics</h3><p>Regression-log triage, spec and databook Q&amp;A, RTL coding, warning clean-up, place-and-route tuning, test generation.</p><span class="go arrow">Talk to us </span></a>
-      <a class="ind" href="#contact" data-industry="Construction &amp; engineering"><h3>Construction &amp; engineering</h3><p>With detumble.ai: drawings to quantities, Bill of Quantities, material take-off, 3D model from 2D drawings, tender questions.</p><span class="go arrow">Talk to us </span></a>
-      <a class="ind" href="#contact" data-industry="Legal"><h3>Legal</h3><p>With Qarina.ai: Arabic legal research with evidence, case reasoning step by step, drafting and review.</p><span class="go arrow">Talk to us </span></a>
-      <a class="ind" href="#contact" data-industry=""><h3>Enterprise functions</h3><p>HR CV screening and headhunting, finance reconciliation and reporting, security and compliance tracking, quality index, CEO reports.</p><span class="go arrow">Talk to us </span></a>
-      <a class="ind" href="#contact" data-industry="Automotive &amp; aerospace"><span class="bgnote">Team background</span><h3>Automotive &amp; aerospace software</h3><p>Safety-critical software programs and the engineering standards that come with them.</p><span class="go arrow">Talk to us </span></a>
-      <a class="ind" href="#contact" data-industry=""><span class="bgnote">Team background</span><h3>Robotics</h3><p>Research in data-driven safety verification for robots and swarms.</p><span class="go arrow">Talk to us </span></a>
-    </div>
-  </div>
-</section>
-
-<section id="products" style="padding-block:0">
-  <div class="prods">
-    <article class="prod dark">
-      <div class="meta"><span class="lbl">Legal AI</span><span class="live">Live · request access</span></div>
-      <div class="pname">Qarina.ai</div>
-      <p>Arabic legal AI. Deep legal reasoning grounded in Egyptian and Arab law and cases. Every answer is backed by evidence.</p>
-      <ul><li>Research across laws and cases, in Arabic</li><li>Reasoning that shows its steps</li><li>Drafting and review for daily legal work</li></ul>
-      <div class="ctas"><a class="btn light" href="#contact" data-need="n-qarina">Request access</a><a class="more dk arrow" href="https://qarina.ai" target="_blank" rel="noopener">Visit qarina.ai </a></div>
-    </article>
-    <article class="prod light">
-      <div class="meta"><span class="lbl c-green">Construction AI</span><span class="live">Live</span></div>
-      <div class="pname">detumble.ai</div>
-      <p>Construction AI. Drawings in; quantities, Bill of Quantities, material take-off and a 3D model out.</p>
-      <ul><li>Used on real tender drawings</li><li>Questions to the designer, with evidence</li><li>3D model and take-off from the same reading</li></ul>
-      <div class="ctas"><a class="btn" href="#contact" data-need="n-detumble">Request a demo</a><a class="more arrow" href="https://detumble.ai" target="_blank" rel="noopener">Visit detumble.ai </a></div>
-    </article>
-  </div>
-</section>
-
-<section id="offers">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="t"><div class="eyebrow">Offers</div><h2>Pick a starting point. We scope it with you in one call.</h2></div>
-      <p class="lead">Six ways to start. Each one ends with something your teams keep.</p>
-    </div>
-    <div class="offers">
-      <article class="offer"><div><span class="lbl c-gold">Transform</span></div><div class="d"><h3>AI Discovery &amp; Digital Twin</h3><p>Map every team's work, find and rank AI use cases, and get a roadmap.</p><p class="inc"><b>Includes:</b> Team Digital Twin · Ranked use-case backlog · Roadmap</p></div><div class="meta"><span>Typical: 4–6 weeks</span><a class="btn small ghost" href="#contact" data-offer="AI Discovery &amp; Digital Twin">Request this</a></div></article>
-      <article class="offer"><div><span class="lbl c-gold">Transform</span></div><div class="d"><h3>AI Transformation Program</h3><p>Your AI Center of Excellence, set up and run with you.</p><p class="inc"><b>Includes:</b> Adoption tool and dashboards · AI Transformers network · Education and certification · ROI engine</p></div><div class="meta"><span>Typical: 2 phases × 4 months</span><a class="btn small ghost" href="#contact" data-offer="AI Transformation Program">Request this</a></div></article>
-      <article class="offer"><div><span class="lbl c-blue">Build</span></div><div class="d"><h3>Agent &amp; Harness Build</h3><p>One workflow from proof-of-concept to production, with tests and human checks.</p><p class="inc"><b>Includes:</b> Working agent or harness · Tests and human checks · Run book and hand-over</p></div><div class="meta"><span>Typical: first proof in weeks</span><a class="btn small ghost" href="#contact" data-offer="Agent &amp; Harness Build">Request this</a></div></article>
-      <article class="offer"><div><span class="lbl c-green">Comply</span></div><div class="d"><h3>ISO/IEC 42001 Readiness</h3><p>Gap check against 31 base practices and 9 lifecycle gates.</p><p class="inc"><b>Includes:</b> Gap report · Governance passport per use case · Action plan</p></div><div class="meta"><span>Scoped after a first call</span><a class="btn small ghost" href="#contact" data-offer="ISO/IEC 42001 Readiness">Request this</a></div></article>
-      <article class="offer"><div><span class="lbl c-orange">Deploy</span></div><div class="d"><h3>Forward Deployed Engineers &amp; AI Architects</h3><p>Our engineers and architects embedded in your team.</p><p class="inc"><b>Includes:</b> Monthly package · Price per outcome, not per hour · Hand-over built in</p></div><div class="meta"><span>Monthly package</span><a class="btn small ghost" href="#contact" data-offer="Forward Deployed Engineers &amp; AI Architects">Request this</a></div></article>
-      <article class="offer"><div><span class="lbl c-blue">Build</span></div><div class="d"><h3>Executive AI Session</h3><p>“Mastering Harness Engineering”: a session for leaders and builders.</p><p class="inc"><b>Includes:</b> How agents, skills and harnesses work · Where AI fits your company · Next steps for your teams</p></div><div class="meta"><span>Half-day to one day</span><a class="btn small ghost" href="#contact" data-offer="Executive AI Session">Request this</a></div></article>
-    </div>
-  </div>
-</section>
-
-<section id="stacks" class="stacks">
-  <div class="wrap">
-    <div class="stack-row">
-      <div class="eyebrow">Stacks we build on</div>
-      <div style="display:grid;gap:14px">
-        <ul><li>Anthropic Claude</li><li>AWS</li><li>NVIDIA</li><li>Microsoft Azure</li><li>Google Gemini</li><li>Cursor</li><li>GitHub Copilot</li><li>MCP</li><li>RAG</li><li>RPA</li></ul>
-        <p style="color:var(--muted);font-size:15.5px">We pick the stack that fits your data, budget and rules: cloud or on-premise.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="about" style="padding-top:24px">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="t"><div class="eyebrow">Who we are</div><h2>Builders who consult. Consultants who build.</h2></div>
-      <p class="lead">A small senior team with a wide partner network, based in Cairo and working across Egypt, the Gulf and beyond.</p>
-    </div>
-    <div class="people">
-      <article class="person">
-        <div class="mono" aria-hidden="true">SA</div>
-        <h3>Samy Amin</h3>
-        <div class="role">Founder</div>
-        <p>16+ years leading AI transformation and engineering programs across automotive, aerospace, semiconductors and software. PhD candidate in data-driven safety verification for robotics. 9 publications. BSc and MSc in Aerospace Engineering, Cairo University.</p>
-      </article>
-      <article class="person">
-        <div class="mono" aria-hidden="true">LA</div>
-        <h3>Loay Amin</h3>
-        <div class="role">Partner</div>
-        <p>Builds with clients across our agents, harnesses and products.</p>
-      </article>
-      <article class="person">
-        <div class="mono g" aria-hidden="true">+</div>
-        <h3>Partner network</h3>
-        <div class="role">Forward Deployed Engineers &amp; AI Solution Architects</div>
-        <p>Specialists we embed in client teams to build, ship and hand over.</p>
-      </article>
+      <a class="ind" href="#contact" data-d="Semiconductor"><h3>Semiconductor &amp; electronics</h3><p>Regression triage, spec and databook answers, RTL coding, test generation, design-flow tuning.</p><span class="go">Transform your team &rarr;</span></a>
+      <a class="ind" href="#contact" data-d="Automotive"><h3>Automotive &amp; embedded</h3><p>Safety-critical software programs, standards work and engineering productivity at scale.</p><span class="go">Transform your team &rarr;</span></a>
+      <a class="ind" href="#contact" data-d="Construction"><h3>Construction &amp; engineering</h3><p>Drawings to quantities, bills of quantities, material take-off, 3D models and tender questions.</p><span class="go">Transform your team &rarr;</span></a>
+      <a class="ind" href="#contact" data-d="Legal"><h3>Legal</h3><p>Arabic legal research with evidence, step-by-step case reasoning, drafting and review.</p><span class="go">Transform your team &rarr;</span></a>
+      <a class="ind" href="#contact" data-d="Consultations"><h3>Enterprise functions</h3><p>HR screening and headhunting, finance reporting, compliance tracking, executive reporting.</p><span class="go">Transform your team &rarr;</span></a>
+      <a class="ind" href="#contact" data-d="Robotics &amp; Physical AI"><h3>Robotics &amp; physical AI</h3><p>Data-driven safety verification for robots and swarms, from research to deployment.</p><span class="go">Transform your team &rarr;</span></a>
     </div>
   </div>
 </section>
 
 <section id="contact" class="contact">
   <div class="wrap">
-    <div class="contact-info">
-      <div class="eyebrow">Contact</div>
-      <h2>Tell us what you need.</h2>
-      <p class="lead">Send the form and we reply within two working days with next steps.</p>
+    <div>
+      <h2>TBC Twin. Your <em>AI Transformation</em> partner.</h2>
+      <p class="lead" style="margin-top:18px">Tell us where you are. We call you back within two working days with a clear first step.</p>
       <div class="lines">
-        <div class="line"><span>Email</span><b>samy.amin@tbctwin.com</b></div>
-        <div class="line"><span>LinkedIn</span><a href="https://www.linkedin.com/in/samyamin" target="_blank" rel="noopener">linkedin.com/in/samyamin</a></div>
-        <div class="line"><span>Based in</span><b>Cairo, Egypt</b></div>
+        <div class="line"><span>Email</span><b>support@tbctwin.com</b></div>
       </div>
     </div>
     <form id="req" novalidate>
-      <div class="field"><label for="f-name">Full name <span class="req">*</span></label><input id="f-name" name="name" type="text" autocomplete="name" required><div class="err" id="e-name"></div></div>
-      <div class="field"><label for="f-email">Work email <span class="req">*</span></label><input id="f-email" name="email" type="email" autocomplete="email" required><div class="err" id="e-email"></div></div>
-      <div class="field"><label for="f-company">Company <span class="req">*</span></label><input id="f-company" name="company" type="text" autocomplete="organization" required><div class="err" id="e-company"></div></div>
-      <div class="field"><label for="f-role">Role</label><input id="f-role" name="role" type="text" autocomplete="organization-title"></div>
-      <div class="field"><label for="f-size">Company size</label>
-        <select id="f-size" name="size"><option value="">Choose…</option><option>1–49</option><option>50–249</option><option>250–999</option><option>1,000–4,999</option><option>5,000+</option></select></div>
-      <div class="field"><label for="f-industry">Industry</label>
-        <select id="f-industry" name="industry"><option value="">Choose…</option><option>Semiconductor &amp; electronics</option><option>Construction &amp; engineering</option><option>Legal</option><option>Automotive &amp; aerospace</option><option>Manufacturing</option><option>Financial services</option><option>Government</option><option>Other</option></select></div>
-      <fieldset class="field full"><legend>What do you need?</legend>
+      <div class="f"><label for="f-name">Full name <i>*</i></label><input id="f-name" type="text" autocomplete="name"><div class="err" id="e-name"></div></div>
+      <div class="f"><label for="f-email">Work email <i>*</i></label><input id="f-email" type="email" autocomplete="email"><div class="err" id="e-email"></div></div>
+      <div class="f"><label for="f-company">Company <i>*</i></label><input id="f-company" type="text" autocomplete="organization"><div class="err" id="e-company"></div></div>
+      <div class="f"><label for="f-role">Role</label><input id="f-role" type="text" autocomplete="organization-title"></div>
+      <div class="f full"><label for="f-team">Team to transform first</label><select id="f-team"><option value="">Choose a team…</option></select></div>
+      <fieldset class="f full"><legend>Services</legend>
         <div class="checks">
-          <label><input type="checkbox" id="n-transform" name="needs" value="Transform"> Transform</label>
-          <label><input type="checkbox" id="n-build" name="needs" value="Build"> Build</label>
-          <label><input type="checkbox" id="n-comply" name="needs" value="Comply"> Comply</label>
-          <label><input type="checkbox" id="n-fde" name="needs" value="Forward Deployed Engineers"> Forward Deployed Engineers</label>
-          <label><input type="checkbox" id="n-qarina" name="needs" value="Qarina.ai"> Qarina.ai</label>
-          <label><input type="checkbox" id="n-detumble" name="needs" value="detumble.ai"> detumble.ai</label>
+          <label><input type="checkbox" name="svc" value="Transform"> Transform</label>
+          <label><input type="checkbox" name="svc" value="Build"> Build</label>
+          <label><input type="checkbox" name="svc" value="Comply"> Comply</label>
+          <label><input type="checkbox" name="svc" value="Deploy"> Deploy</label>
         </div>
       </fieldset>
-      <div class="field"><label for="f-offer">Offer</label>
-        <select id="f-offer" name="offer"><option value="">Not sure yet</option><option>AI Discovery &amp; Digital Twin</option><option>AI Transformation Program</option><option>Agent &amp; Harness Build</option><option>ISO/IEC 42001 Readiness</option><option>Forward Deployed Engineers &amp; AI Architects</option><option>Executive AI Session</option></select></div>
-      <div class="field"><label for="f-timeline">Timeline</label>
-        <select id="f-timeline" name="timeline"><option value="">Choose…</option><option>This month</option><option>Next 3 months</option><option>This year</option><option>Just exploring</option></select></div>
-      <div class="field full"><label for="f-msg">Message</label><textarea id="f-msg" name="message" placeholder="What should AI change in your company?"></textarea></div>
-      <div class="hp" aria-hidden="true"><label for="f-website">Leave this empty</label><input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
-      <div class="form-actions"><button class="btn" type="submit" id="f-submit">Send request</button><small>* required</small></div>
+      <div class="f full"><label for="f-msg">What should AI change in your company?</label><textarea id="f-msg"></textarea></div>
+      <div class="hp" aria-hidden="true"><label for="f-web">Leave empty</label><input id="f-web" type="text" tabindex="-1" autocomplete="off"></div>
+      <div class="acts"><button class="btn" type="submit" id="f-submit">Request a call</button><small>* required</small></div>
       <div class="done" id="done" hidden></div>
     </form>
   </div>
 </section>
 </main>
 
-<footer class="site-foot">
+<footer>
   <div class="wrap">
     <div class="cols">
-      <div class="brandcol"><img src="assets/tbctwin_logo_horizontal_dark.svg" alt="TBC Twin" width="300" height="76"><p>AI transformation, agents and harnesses, AI standards, and Forward Deployed Engineers. Based in Cairo, Egypt.</p></div>
-      <div><h4>Services</h4><ul><li><a href="#services">Transform</a></li><li><a href="#services">Build</a></li><li><a href="#services">Comply</a></li><li><a href="#services">Forward Deployed Engineers</a></li></ul></div>
-      <div><h4>Products</h4><ul><li><a href="https://qarina.ai" target="_blank" rel="noopener">Qarina.ai</a></li><li><a href="https://detumble.ai" target="_blank" rel="noopener">detumble.ai</a></li><li><a href="assets/TBC-Twin-Brochure.pdf" data-brochure target="_blank" rel="noopener">Brochure (PDF)</a></li></ul></div>
-      <div><h4>Company</h4><ul><li><a href="#about">About</a></li><li><a href="#results">Results</a></li><li><a href="#insights">Insights</a></li><li><a href="#offers">Offers</a></li></ul></div>
-      <div><h4>Contact</h4><ul><li>samy.amin@tbctwin.com</li><li><a href="https://www.linkedin.com/in/samyamin" target="_blank" rel="noopener">LinkedIn</a></li><li>Cairo, Egypt</li></ul></div>
+      <div><div data-wm="tag" role="img" aria-label="TBC Twin, AI Consultation Boutique"></div><p style="margin-top:16px;font:italic 18px var(--serif);color:var(--on)">AI with certainty.</p></div>
+      <div><h4>Services</h4><ul><li><a href="#services">Transform</a></li><li><a href="#services">Build</a></li><li><a href="#services">Comply</a></li><li><a href="#services">Deploy</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="#contact">Request a call</a></li><li>support@tbctwin.com</li></ul></div>
     </div>
-    <div class="base"><span>© 2026 TBC Twin · tbctwin.com</span><span>Transform · Build · Comply</span></div>
+    <div class="base"><span>© 2026 TBC Twin · AI Consultation Boutique</span><span>Claude Partner Network · AWS Partner · NVIDIA Partner</span></div>
   </div>
 </footer>
 
 <script>
-// Google Apps Script web app URL — set after Workspace is live
-const FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbyCWTHDWRLNprGIImfPzzeOzJhuFjsJ4OvuAUVmZm3ASmR3DylAYvpLvlX31alYBT9jzQ/exec"; // Google Apps Script web app "TBC Twin Website Form" -> Sheet "TBC Twin Requests"
-const ARTIFACT_MODE = false;
-const TO = "samy.amin@tbctwin.com";
-(function(){
-  const form = document.getElementById("req");
-  const offerSel = document.getElementById("f-offer");
-  const done = document.getElementById("done");
-  // "Request this" buttons pre-select the offer
-  document.querySelectorAll("[data-offer]").forEach(function(a){
-    a.addEventListener("click", function(){
-      const v = a.getAttribute("data-offer");
-      if (v) { offerSel.value = v; }
-      setTimeout(function(){ document.getElementById("f-name").focus({preventScroll:true}); }, 400);
+{
+  // Logo glyphs, 100 units tall. k = ink, g = logo green. B = green "A" (both top corners cut) closed by one ink bar.
+  const GL = {
+    T:{w:80,p:[['k','M0 0H80V22H51V100H29V22H0Z']]},
+    B:{w:84,p:[['g','M22 0H62L84 22V75H62V58H22V75H0V22Z M22 22V38H62V22Z'],['k bar','M0 78H84L62 100H0Z']]},
+    C:{w:78,p:[['k','M18 0H78V22H26L22 26V74L26 78H78V100H18L0 82V18Z']]},
+    W:{w:118,p:[['k','M0 0H22V78H48V30H70V78H96V0H118V100H0Z']]},
+    I:{w:22,p:[['g','M0 0H22V100H0Z']]},
+    N:{w:82,p:[['k','M0 0H24L60 62V0H82V100H58L22 38V100H0Z']]}
+  };
+  const build = mode => {
+    const hero = mode === 'hero', tag = mode !== 'plain';
+    let x = 0, i = 0, s = '', clip = '', glow = '';
+    for (const [word, gap] of [['TBC', 40], ['TWIN', 0]]) {
+      for (const ch of word) {
+        const g = GL[ch];
+        const body = g.p.map(([c, d]) => `<path class="${c}${hero && c.startsWith('k') ? ' dim' : ''}" fill-rule="evenodd" d="${d}"/>`).join('');
+        s += `<g class="${hero ? 'L' : ''}" style="--i:${i++}" transform="translate(${x} 0)">${body}</g>`;
+        if (hero) for (const [c, d] of g.p) if (c === 'g') {
+          clip += `<path fill-rule="evenodd" transform="translate(${x} 0)" d="${d}"/>`;
+          glow += `<ellipse class="glow" cx="${x + g.w / 2}" cy="48" rx="${g.w * 1.6 + 40}" ry="92" fill="url(#gl)"/>`;
+        }
+        x += g.w + 12;
+      }
+      if (gap) x += gap - 12;
+    }
+    const W = x - 12, H = tag ? 152 : 100;
+    const defs = hero ? `<defs><radialGradient id="gl"><stop offset="0" stop-color="#22B455" stop-opacity=".30"/><stop offset="1" stop-color="#22B455" stop-opacity="0"/></radialGradient><linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><clipPath id="gc">${clip}</clipPath></defs>` : '';
+    const shine = hero ? `<g clip-path="url(#gc)"><rect class="shine" x="0" y="-10" width="140" height="120" fill="url(#sh)" transform="skewX(-18)"/></g>` : '';
+    const t = tag ? `<text class="k${hero ? ' tagl' : ''}" x="2" y="147" textLength="${W - 4}" lengthAdjust="spacing" font-family="Inter,sans-serif" font-weight="600" font-size="20">AI CONSULTATION BOUTIQUE</text>` : '';
+    return `<svg class="wm" viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">${defs}${glow}${s}${shine}${t}</svg>`;
+  };
+  for (const el of document.querySelectorAll('[data-wm]')) el.innerHTML = build(el.dataset.wm);
+
+  const LOGOS = {
+"claude": "<svg viewBox=\"75.96 223.53 689.98 148.18\" xmlns=\"http://www.w3.org/2000/svg\"><path fill=\"#D97757\" d=\"m 105.01,322.07 29.14,-16.35 0.49,-1.42 -0.49,-0.79 h -1.42 l -4.87,-0.3 -16.65,-0.45 -14.44,-0.6 -13.99,-0.75 -3.52,-0.75 -3.3,-4.35 0.34,-2.17 2.96,-1.99 4.24,0.37 9.37,0.64 14.06,0.97 10.2,0.6 15.11,1.57 h 2.4 l 0.34,-0.97 -0.82,-0.6 -0.64,-0.6 -14.55,-9.86 -15.75,-10.42 -8.25,-6 -4.46,-3.04 -2.25,-2.85 -0.97,-6.22 4.05,-4.46 5.44,0.37 1.39,0.37 5.51,4.24 11.77,9.11 15.37,11.32 2.25,1.87 0.9,-0.64 0.11,-0.45 -1.01,-1.69 -8.36,-15.11 -8.92,-15.37 -3.97,-6.37 -1.05,-3.82 c -0.37,-1.57 -0.64,-2.89 -0.64,-4.5 l 4.61,-6.26 2.55,-0.82 6.15,0.82 2.59,2.25 3.82,8.74 6.19,13.76 9.6,18.71 2.81,5.55 1.5,5.14 0.56,1.57 h 0.97 v -0.9 l 0.79,-10.54 1.46,-12.94 1.42,-16.65 0.49,-4.69 2.32,-5.62 4.61,-3.04 3.6,1.72 2.96,4.24 -0.41,2.74 -1.76,11.44 -3.45,17.92 -2.25,12 h 1.31 l 1.5,-1.5 6.07,-8.06 10.2,-12.75 4.5,-5.06 5.25,-5.59 3.37,-2.66 h 6.37 l 4.69,6.97 -2.1,7.2 -6.56,8.32 -5.44,7.05 -7.8,10.5 -4.87,8.4 0.45,0.67 1.16,-0.11 17.62,-3.75 9.52,-1.72 11.36,-1.95 5.14,2.4 0.56,2.44 -2.02,4.99 -12.15,3 -14.25,2.85 -21.22,5.02 -0.26,0.19 0.3,0.37 9.56,0.9 4.09,0.22 h 10.01 l 18.64,1.39 4.87,3.22 2.92,3.94 -0.49,3 -7.5,3.82 -10.12,-2.4 -23.62,-5.62 -8.1,-2.02 h -1.12 v 0.67 l 6.75,6.6 12.37,11.17 15.49,14.4 0.79,3.56 -1.99,2.81 -2.1,-0.3 -13.61,-10.24 -5.25,-4.61 -11.89,-10.01 h -0.79 v 1.05 l 2.74,4.01 14.47,21.75 0.75,6.67 -1.05,2.17 -3.75,1.31 -4.12,-0.75 -8.47,-11.89 -8.74,-13.39 -7.05,-12 -0.86,0.49 -4.16,44.81 -1.95,2.29 -4.5,1.72 -3.75,-2.85 -1.99,-4.61 1.99,-9.11 2.4,-11.89 1.95,-9.45 1.76,-11.74 1.05,-3.9 -0.07,-0.26 -0.86,0.11 -8.85,12.15 -13.46,18.19 -10.65,11.4 -2.55,1.01 -4.42,-2.29 0.41,-4.09 2.47,-3.64 14.74,-18.75 8.89,-11.62 5.74,-6.71 -0.04,-0.97 h -0.34 l -39.15,25.42 -6.97,0.9 -3,-2.81 0.37,-4.61 1.42,-1.5 11.77,-8.1 -0.04,0.04 z\"/><path fill=\"#141413\" d=\"m 317.73,349.33 c -18.82,0 -31.69,-10.5 -37.76,-26.66 -3.17,-8.42 -4.74,-17.36 -4.61,-26.36 0,-27.11 12.15,-45.94 39,-45.94 18.04,0 29.17,7.87 35.51,26.66 h 7.72 l -1.05,-25.91 c -10.8,-6.97 -24.3,-10.5 -40.72,-10.5 -23.14,0 -42.82,10.35 -53.77,29.02 -5.66,9.86 -8.53,21.07 -8.32,32.44 0,20.74 9.79,39.11 28.16,49.31 10.06,5.37 21.34,8.04 32.74,7.72 17.92,0 32.14,-3.41 44.74,-9.37 l 3.26,-28.57 h -7.87 c -4.72,13.05 -10.35,20.89 -19.69,25.05 -4.57,2.06 -10.35,3.11 -17.32,3.11 z m 81.18,-98.96 0.75,-12.75 h -5.32 l -23.7,7.12 v 3.86 l 10.5,4.87 v 89.17 c 0,6.07 -3.11,7.42 -11.25,8.44 v 6.52 h 40.31 v -6.52 c -8.17,-1.01 -11.25,-2.36 -11.25,-8.44 V 250.4 l -0.04,-0.04 z m 160.31,108.75 h 3.11 l 27.26,-5.17 v -6.67 l -3.82,-0.3 c -6.37,-0.6 -8.02,-1.91 -8.02,-7.12 v -47.55 l 0.75,-15.26 h -4.31 l -25.76,3.71 v 6.52 l 2.51,0.45 c 6.97,1.01 9.04,2.96 9.04,7.84 v 42.37 c -6.67,5.17 -13.05,8.44 -20.62,8.44 -8.4,0 -13.61,-4.27 -13.61,-14.25 v -39.79 l 0.75,-15.26 h -4.42 l -25.8,3.71 v 6.52 l 2.66,0.45 c 6.97,1.01 9.04,2.96 9.04,7.84 v 39.11 c 0,16.57 9.37,24.45 24.3,24.45 11.4,0 20.74,-6.07 27.75,-14.51 l -0.75,14.51 -0.04,-0.04 z M 484.3,306.36 c 0,-21.19 -11.25,-29.32 -31.57,-29.32 -17.92,0 -30.94,7.42 -30.94,19.72 0,3.67 1.31,6.49 3.97,8.44 l 13.65,-1.8 c -0.6,-4.12 -0.9,-6.64 -0.9,-7.69 0,-6.97 3.71,-10.5 11.25,-10.5 11.14,0 16.76,7.84 16.76,20.44 v 4.12 l -28.12,8.44 c -9.37,2.55 -14.7,4.76 -18.26,9.94 -1.89,3.17 -2.8,6.82 -2.62,10.5 0,12 8.25,20.47 22.35,20.47 10.2,0 19.24,-4.61 27.11,-13.35 2.81,8.74 7.12,13.35 14.81,13.35 6.22,0 11.85,-2.51 16.87,-7.42 l -1.5,-5.17 c -2.17,0.6 -4.27,0.9 -6.49,0.9 -4.31,0 -6.37,-3.41 -6.37,-10.09 v -30.97 z m -36,40.76 c -7.69,0 -12.45,-4.46 -12.45,-12.3 0,-5.32 2.51,-8.44 7.87,-10.24 l 22.8,-7.24 v 21.9 c -7.27,5.51 -11.55,7.87 -18.22,7.87 z m 237.36,6.82 v -6.67 l -3.86,-0.3 c -6.37,-0.6 -7.99,-1.91 -7.99,-7.12 v -89.47 l 0.75,-12.75 h -5.36 l -23.7,7.12 v 3.86 l 10.5,4.87 v 29.32 c -5.91,-4.05 -12.98,-6.08 -20.14,-5.77 -23.55,0 -41.92,17.92 -41.92,44.74 0,22.09 13.2,37.35 34.95,37.35 11.25,0 21.04,-5.47 27.11,-13.95 l -0.75,13.95 h 3.15 l 27.26,-5.17 v 0 z m -49.35,-68.02 c 11.25,0 19.69,6.52 19.69,18.52 v 33.75 c -5.18,5.16 -12.23,8 -19.54,7.87 -16.12,0 -24.3,-12.75 -24.3,-29.77 0,-19.12 9.34,-30.37 24.15,-30.37 z M 743.3,302.8 c -2.1,-9.9 -8.17,-15.52 -16.61,-15.52 -12.6,0 -21.34,9.49 -21.34,23.1 0,20.14 10.65,33.19 27.86,33.19 11.48,-0.12 22.04,-6.33 27.71,-16.31 l 5.02,1.35 c -2.25,17.47 -18.07,30.52 -37.5,30.52 -22.8,0 -38.51,-16.87 -38.51,-40.87 0,-24 17.06,-41.21 39.86,-41.21 17.02,0 29.02,10.24 32.89,28.01 l -59.4,18.22 v -8.02 l 40.01,-12.41 v -0.04 z\"/></svg>",
+"aws": "<svg viewBox=\"0 0 304 182\" xmlns=\"http://www.w3.org/2000/svg\"><path fill=\"#252F3E\" d=\"M86.4,66.4c0,3.7,0.4,6.7,1.1,8.9c0.8,2.2,1.8,4.6,3.2,7.2c0.5,0.8,0.7,1.6,0.7,2.3c0,1-0.6,2-1.9,3l-6.3,4.2 c-0.9,0.6-1.8,0.9-2.6,0.9c-1,0-2-0.5-3-1.4C76.2,90,75,88.4,74,86.8c-1-1.7-2-3.6-3.1-5.9c-7.8,9.2-17.6,13.8-29.4,13.8 c-8.4,0-15.1-2.4-20-7.2c-4.9-4.8-7.4-11.2-7.4-19.2c0-8.5,3-15.4,9.1-20.6c6.1-5.2,14.2-7.8,24.5-7.8c3.4,0,6.9,0.3,10.6,0.8 c3.7,0.5,7.5,1.3,11.5,2.2v-7.3c0-7.6-1.6-12.9-4.7-16c-3.2-3.1-8.6-4.6-16.3-4.6c-3.5,0-7.1,0.4-10.8,1.3c-3.7,0.9-7.3,2-10.8,3.4 c-1.6,0.7-2.8,1.1-3.5,1.3c-0.7,0.2-1.2,0.3-1.6,0.3c-1.4,0-2.1-1-2.1-3.1v-4.9c0-1.6,0.2-2.8,0.7-3.5c0.5-0.7,1.4-1.4,2.8-2.1 c3.5-1.8,7.7-3.3,12.6-4.5c4.9-1.3,10.1-1.9,15.6-1.9c11.9,0,20.6,2.7,26.2,8.1c5.5,5.4,8.3,13.6,8.3,24.6V66.4z M45.8,81.6 c3.3,0,6.7-0.6,10.3-1.8c3.6-1.2,6.8-3.4,9.5-6.4c1.6-1.9,2.8-4,3.4-6.4c0.6-2.4,1-5.3,1-8.7v-4.2c-2.9-0.7-6-1.3-9.2-1.7 c-3.2-0.4-6.3-0.6-9.4-0.6c-6.7,0-11.6,1.3-14.9,4c-3.3,2.7-4.9,6.5-4.9,11.5c0,4.7,1.2,8.2,3.7,10.6 C37.7,80.4,41.2,81.6,45.8,81.6z M126.1,92.4c-1.8,0-3-0.3-3.8-1c-0.8-0.6-1.5-2-2.1-3.9L96.7,10.2c-0.6-2-0.9-3.3-0.9-4 c0-1.6,0.8-2.5,2.4-2.5h9.8c1.9,0,3.2,0.3,3.9,1c0.8,0.6,1.4,2,2,3.9l16.8,66.2l15.6-66.2c0.5-2,1.1-3.3,1.9-3.9c0.8-0.6,2.2-1,4-1 h8c1.9,0,3.2,0.3,4,1c0.8,0.6,1.5,2,1.9,3.9l15.8,67l17.3-67c0.6-2,1.3-3.3,2-3.9c0.8-0.6,2.1-1,3.9-1h9.3c1.6,0,2.5,0.8,2.5,2.5 c0,0.5-0.1,1-0.2,1.6c-0.1,0.6-0.3,1.4-0.7,2.5l-24.1,77.3c-0.6,2-1.3,3.3-2.1,3.9c-0.8,0.6-2.1,1-3.8,1h-8.6c-1.9,0-3.2-0.3-4-1 c-0.8-0.7-1.5-2-1.9-4L156,23l-15.4,64.4c-0.5,2-1.1,3.3-1.9,4c-0.8,0.7-2.2,1-4,1H126.1z M254.6,95.1c-5.2,0-10.4-0.6-15.4-1.8 c-5-1.2-8.9-2.5-11.5-4c-1.6-0.9-2.7-1.9-3.1-2.8c-0.4-0.9-0.6-1.9-0.6-2.8v-5.1c0-2.1,0.8-3.1,2.3-3.1c0.6,0,1.2,0.1,1.8,0.3 c0.6,0.2,1.5,0.6,2.5,1c3.4,1.5,7.1,2.7,11,3.5c4,0.8,7.9,1.2,11.9,1.2c6.3,0,11.2-1.1,14.6-3.3c3.4-2.2,5.2-5.4,5.2-9.5 c0-2.8-0.9-5.1-2.7-7c-1.8-1.9-5.2-3.6-10.1-5.2L246,52c-7.3-2.3-12.7-5.7-16-10.2c-3.3-4.4-5-9.3-5-14.5c0-4.2,0.9-7.9,2.7-11.1 c1.8-3.2,4.2-6,7.2-8.2c3-2.3,6.4-4,10.4-5.2c4-1.2,8.2-1.7,12.6-1.7c2.2,0,4.5,0.1,6.7,0.4c2.3,0.3,4.4,0.7,6.5,1.1 c2,0.5,3.9,1,5.7,1.6c1.8,0.6,3.2,1.2,4.2,1.8c1.4,0.8,2.4,1.6,3,2.5c0.6,0.8,0.9,1.9,0.9,3.3v4.7c0,2.1-0.8,3.2-2.3,3.2 c-0.8,0-2.1-0.4-3.8-1.2c-5.7-2.6-12.1-3.9-19.2-3.9c-5.7,0-10.2,0.9-13.3,2.8c-3.1,1.9-4.7,4.8-4.7,8.9c0,2.8,1,5.2,3,7.1 c2,1.9,5.7,3.8,11,5.5l14.2,4.5c7.2,2.3,12.4,5.5,15.5,9.6c3.1,4.1,4.6,8.8,4.6,14c0,4.3-0.9,8.2-2.6,11.6 c-1.8,3.4-4.2,6.4-7.3,8.8c-3.1,2.5-6.8,4.3-11.1,5.6C264.4,94.4,259.7,95.1,254.6,95.1z\"/><path fill=\"#FF9900\" fill-rule=\"evenodd\" d=\"M273.5,143.7c-32.9,24.3-80.7,37.2-121.8,37.2c-57.6,0-109.5-21.3-148.7-56.7c-3.1-2.8-0.3-6.6,3.4-4.4 c42.4,24.6,94.7,39.5,148.8,39.5c36.5,0,76.6-7.6,113.5-23.2C274.2,133.6,278.9,139.7,273.5,143.7z\"/><path fill=\"#FF9900\" fill-rule=\"evenodd\" d=\"M287.2,128.1c-4.2-5.4-27.8-2.6-38.5-1.3c-3.2,0.4-3.7-2.4-0.8-4.5c18.8-13.2,49.7-9.4,53.3-5 c3.6,4.5-1,35.4-18.6,50.2c-2.7,2.3-5.3,1.1-4.1-1.9C282.5,155.7,291.4,133.4,287.2,128.1z\"/></svg>",
+"nvidia": "<svg viewBox=\"0 0 164 30\" xmlns=\"http://www.w3.org/2000/svg\" fill-rule=\"evenodd\"><path fill=\"#000\" d=\"M160.352,24.069L160.352,23.62L160.64,23.62C160.797,23.62 161.011,23.632 161.011,23.824C161.011,24.032 160.901,24.069 160.715,24.069L160.352,24.069M160.352,24.384L160.544,24.384L160.991,25.168L161.481,25.168L160.987,24.352C161.242,24.333 161.452,24.212 161.452,23.868C161.452,23.441 161.157,23.303 160.659,23.303L159.938,23.303L159.938,25.168L160.352,25.168L160.352,24.384M162.45,24.238C162.45,23.143 161.599,22.508 160.65,22.508C159.695,22.508 158.845,23.143 158.845,24.238C158.845,25.333 159.695,25.971 160.65,25.971C161.598,25.971 162.45,25.333 162.45,24.238M161.93,24.238C161.93,25.036 161.343,25.572 160.65,25.572L160.65,25.566C159.937,25.572 159.361,25.036 159.361,24.238C159.361,23.441 159.938,22.907 160.65,22.907C161.344,22.907 161.93,23.441 161.93,24.238\"/><path fill=\"#000\" d=\"M96.374,5.707L96.376,25.367L101.928,25.367L101.928,5.707L96.374,5.707ZM52.697,5.681L52.697,25.367L58.3,25.367L58.3,10.086L62.67,10.1C64.107,10.1 65.1,10.445 65.793,11.184C66.672,12.12 67.03,13.628 67.03,16.389L67.03,25.367L72.457,25.367L72.457,14.49C72.457,6.727 67.509,5.68 62.668,5.68L52.698,5.68L52.697,5.681ZM105.314,5.708L105.314,25.367L114.32,25.367C119.118,25.367 120.684,24.569 122.377,22.78C123.575,21.524 124.348,18.766 124.348,15.753C124.348,12.99 123.693,10.525 122.551,8.99C120.494,6.245 117.531,5.708 113.106,5.708L105.314,5.708ZM110.822,9.988L113.209,9.988C116.672,9.988 118.912,11.544 118.912,15.579C118.912,19.616 116.672,21.171 113.209,21.171L110.822,21.171L110.822,9.988ZM88.369,5.708L83.735,21.288L79.295,5.709L73.302,5.708L79.642,25.367L87.645,25.367L94.036,5.708L88.369,5.708ZM126.932,25.367L132.485,25.367L132.485,5.709L126.93,5.708L126.932,25.367ZM142.496,5.715L134.743,25.36L140.218,25.36L141.445,21.888L150.62,21.888L151.781,25.36L157.725,25.36L149.913,5.714L142.496,5.715ZM146.1,9.3L149.464,18.504L142.631,18.504L146.101,9.3L146.1,9.3Z\"/><path fill=\"#76B900\" d=\"M16.889,8.985L16.889,6.28C17.151,6.26 17.417,6.247 17.687,6.238C25.087,6.006 29.942,12.597 29.942,12.597C29.942,12.597 24.698,19.879 19.076,19.879C18.333,19.882 17.594,19.764 16.889,19.529L16.889,11.325C19.769,11.673 20.349,12.945 22.081,15.833L25.933,12.585C25.933,12.585 23.121,8.897 18.381,8.897C17.866,8.897 17.373,8.933 16.889,8.985ZM16.889,0.047L16.889,4.09C17.154,4.069 17.42,4.052 17.687,4.042C27.977,3.696 34.682,12.482 34.682,12.482C34.682,12.482 26.982,21.846 18.959,21.846C18.224,21.846 17.535,21.778 16.889,21.663L16.889,24.161C17.442,24.231 18.015,24.273 18.613,24.273C26.078,24.273 31.477,20.461 36.705,15.948C37.572,16.642 41.121,18.331 41.85,19.071C36.879,23.231 25.295,26.586 18.727,26.586C18.113,26.584 17.5,26.552 16.889,26.49L16.889,30L45.264,30L45.264,0.047L16.889,0.047ZM16.889,19.529L16.889,21.662C9.984,20.432 8.067,13.254 8.067,13.254C8.067,13.254 11.383,9.58 16.889,8.985L16.889,11.325L16.878,11.324C13.988,10.977 11.731,13.677 11.731,13.677C11.731,13.677 12.996,18.221 16.889,19.529ZM4.625,12.943C4.625,12.943 8.717,6.903 16.889,6.28L16.889,4.088C7.838,4.815 0,12.48 0,12.48C0,12.48 4.439,25.313 16.889,26.488L16.889,24.16C7.753,23.011 4.625,12.943 4.625,12.943Z\"/></svg>"
+};
+  for (const el of document.querySelectorAll('[data-logo]')) el.innerHTML = LOGOS[el.dataset.logo].replace('<svg ', '<svg aria-hidden="true" ');
+
+  // Brush art: a few painted strokes per block, rough bristle edges, fading out from one corner
+  const defs = document.createElement('div');
+  defs.innerHTML = `<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+    ${[3, 11, 27].map((sd, k) => `<filter id="br${k}" filterUnits="userSpaceOnUse" x="-300" y="-300" width="1000" height="900" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.003 0.11" numOctaves="3" seed="${sd}" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2.1 -.45" result="m"/>
+      <feComposite in="SourceGraphic" in2="m" operator="in" result="s"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="${sd + 5}" result="d"/>
+      <feDisplacementMap in="s" in2="d" scale="14" xChannelSelector="R" yChannelSelector="G" result="x"/>
+      <feGaussianBlur in="x" stdDeviation=".7"/></filter>`).join('')}
+    <filter id="wash" filterUnits="userSpaceOnUse" x="-300" y="-300" width="1000" height="900"><feGaussianBlur stdDeviation="22"/></filter>
+    ${[[1, 0], [1, 1], [1, .5], [0, 1]].map(([cx, cy], k) => `<radialGradient id="fg${k}" cx="${cx}" cy="${cy}" r="1"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#000"/></radialGradient><mask id="fade${k}"><rect width="400" height="300" fill="url(#fg${k})"/></mask>`).join('')}
+  </defs></svg>`;
+  document.body.prepend(defs.firstElementChild);
+  const PAL = {svc: ['currentColor', 'currentColor', '#0B2E5E'], tile: ['#E7BE6A', '#22B455', '#6F9BE0'], ind: ['#1F4F8F', '#22B455', '#D6A03A'], band: ['#E7BE6A', '#6F9BE0', '#22B455']};
+  const art = (kind, k) => {
+    let seed = k * 7919 + 101; const r = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+    const pal = PAL[kind]; let d = '';
+    const wy = 90 + r() * 140;
+    const wash = `<path filter="url(#wash)" d="M-60 ${wy.toFixed(0)}C140 ${(wy - 60).toFixed(0)} 280 ${(wy + 60).toFixed(0)} 460 ${(wy - 20).toFixed(0)}" fill="none" stroke="${pal[0]}" stroke-opacity=".45" stroke-width="170" stroke-linecap="round"/>`;
+    [[96, .7], [44, .85], [10, .8]].forEach(([w, op], j) => {
+      const y = 70 + r() * 170, y1 = y + (r() - .5) * 140;
+      d += `<path d="M-80 ${y.toFixed(0)}C120 ${(y + (r() - .5) * 180).toFixed(0)} 260 ${(y + (r() - .5) * 180).toFixed(0)} 480 ${y1.toFixed(0)}" fill="none" stroke="${pal[j]}" stroke-opacity="${op}" stroke-width="${(w * (.75 + r() * .5)).toFixed(0)}" stroke-linecap="round"/>`;
     });
-  });
-  // product "Request access / demo" links tick the matching box
-  document.querySelectorAll("[data-need]").forEach(function(a){
-    a.addEventListener("click", function(){
-      const box = document.getElementById(a.getAttribute("data-need"));
-      if (box) { box.checked = true; }
-      setTimeout(function(){ document.getElementById("f-name").focus({preventScroll:true}); }, 400);
-    });
-  });
-  function val(id){ return (document.getElementById(id).value || "").trim(); }
-  function setErr(id, msg){
-    const f = document.getElementById("f-"+id); const e = document.getElementById("e-"+id);
-    e.textContent = msg; f.closest(".field").classList.toggle("invalid", !!msg);
-    f.setAttribute("aria-invalid", msg ? "true" : "false");
+    return `<svg class="art" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g mask="url(#fade${k % 4})">${wash}<g filter="url(#br${k % 3})" transform="rotate(${((r() - .5) * 56).toFixed(0)} 200 150)">${d}</g></g></svg>`;
+  };
+  let ai = 0;
+  for (const [sel, kind] of [['.svc', 'svc'], ['.tile', 'tile'], ['.ind', 'ind'], ['.statement', 'band']])
+    for (const el of document.querySelectorAll(sel)) el.insertAdjacentHTML('afterbegin', art(kind, ai++));
+
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Hero: the stage eases back as the page scrolls
+  const stage = document.getElementById('stage'), hero = document.querySelector('.hero');
+  if (!still) {
+    let tick = false;
+    const move = () => { const p = Math.min(1, Math.max(0, scrollY / hero.offsetHeight)); stage.style.transform = `translate3d(0,${p * 60}px,0) scale(${1 - p * 0.08})`; stage.style.opacity = String(1 - p * 0.6); tick = false; };
+    addEventListener('scroll', () => { if (!tick) { tick = true; requestAnimationFrame(move); } }, {passive: true});
   }
-  function collect(){
-    const needs = Array.from(form.querySelectorAll('input[name="needs"]:checked')).map(function(c){return c.value;});
-    return { name: val("f-name"), email: val("f-email"), company: val("f-company"), role: val("f-role"),
-      size: val("f-size"), industry: val("f-industry"), needs: needs.join(", "), offer: val("f-offer"),
-      timeline: val("f-timeline"), message: val("f-msg"), page: location.href, sent_at: new Date().toISOString() };
+
+  // Numbers count up once when they come into view
+  const fmt = n => n.toLocaleString('en-US');
+  const count = el => {
+    const to = +el.dataset.n, suf = el.dataset.s || '', t0 = performance.now(), dur = 1400;
+    const step = now => { const k = Math.min(1, (now - t0) / dur), e = 1 - (1 - k) ** 3; el.textContent = fmt(Math.round(to * e)) + suf; if (k < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  };
+  if (!still && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) { io.unobserve(e.target); count(e.target); } }, {threshold: .5});
+    for (const el of document.querySelectorAll('[data-n]')) io.observe(el);
   }
-  function asText(d){
-    return "Name: "+d.name+"\nEmail: "+d.email+"\nCompany: "+d.company+"\nRole: "+d.role+"\nCompany size: "+d.size+
-      "\nIndustry: "+d.industry+"\nNeeds: "+d.needs+"\nOffer: "+d.offer+"\nTimeline: "+d.timeline+"\n\nMessage:\n"+d.message;
-  }
-  function subject(d){ return "TBC Twin request — "+(d.offer || "General")+" — "+d.company; }
-  function showDone(html){ done.innerHTML = html; done.hidden = false; done.scrollIntoView({block:"nearest"}); }
-  function copyBlock(text){
-    return '<textarea id="done-text" readonly aria-label="Your request">'+text.replace(/&/g,"&amp;").replace(/</g,"&lt;")+'</textarea>'+
-      '<div class="row"><button type="button" class="btn small" id="copy-btn">Copy request</button><span id="copy-ok" style="color:var(--green-ink);font-weight:600"></span></div>';
-  }
-  function wireCopy(){
-    const b = document.getElementById("copy-btn"); if (!b) return;
-    b.addEventListener("click", function(){
-      const ta = document.getElementById("done-text"); const ok = document.getElementById("copy-ok");
-      const txt = "To: "+TO+"\n"+ta.value;
-      const fallback = function(){ ta.focus(); ta.select(); ok.textContent = "Selected. Press Ctrl+C or Cmd+C to copy."; };
-      try { navigator.clipboard.writeText(txt).then(function(){ ok.textContent = "Copied."; }, fallback); } catch(e){ fallback(); }
-    });
-  }
-  form.addEventListener("submit", function(ev){
+
+  // Teams: fill the form list, double each row so it loops without a seam
+  const team = document.getElementById('f-team');
+  const names = [...document.querySelectorAll('#rows .chip')].map(c => c.textContent);
+  names.slice().sort().forEach(n => { const o = document.createElement('option'); o.textContent = n; team.appendChild(o); });
+  const pick = n => { team.value = n; document.getElementById('contact').scrollIntoView({behavior: still ? 'auto' : 'smooth'}); setTimeout(() => document.getElementById('f-name').focus({preventScroll: true}), 600); };
+  for (const tr of document.querySelectorAll('#rows .track')) for (const c of [...tr.children]) { const k = c.cloneNode(true); k.setAttribute('aria-hidden', 'true'); k.tabIndex = -1; tr.appendChild(k); }
+  for (const c of document.querySelectorAll('#rows .chip')) c.addEventListener('click', () => pick(c.textContent));
+  document.getElementById('rows').classList.add('on');
+  for (const a of document.querySelectorAll('[data-d]')) a.addEventListener('click', () => { team.value = a.dataset.d; });
+
+  // Request form: sends to the Google Apps Script web app "TBC Twin Website Form" (Sheet "TBC Twin Requests");
+  // if sending fails, it hands back a ready-to-copy request
+  const FORM_ENDPOINT = 'https://script.google.com/macros/s/AKfycbyCWTHDWRLNprGIImfPzzeOzJhuFjsJ4OvuAUVmZm3ASmR3DylAYvpLvlX31alYBT9jzQ/exec';
+  const TO = 'support@tbctwin.com';
+  const form = document.getElementById('req'), done = document.getElementById('done');
+  const v = id => (document.getElementById(id).value || '').trim();
+  const err = (id, m) => { document.getElementById('e-' + id).textContent = m; document.getElementById('f-' + id).setAttribute('aria-invalid', m ? 'true' : 'false'); };
+  const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  form.addEventListener('submit', ev => {
     ev.preventDefault();
-    if (val("f-website")) return; // bot
+    if (v('f-web')) return;
     let ok = true;
-    setErr("name", ""); setErr("email", ""); setErr("company", "");
-    if (!val("f-name")) { setErr("name", "Please add your name."); ok = false; }
-    const em = val("f-email");
-    if (!em) { setErr("email", "Please add your work email."); ok = false; }
-    else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) { setErr("email", "This email looks incomplete. Check the part after @."); ok = false; }
-    if (!val("f-company")) { setErr("company", "Please add your company name."); ok = false; }
+    err('name', ''); err('email', ''); err('company', '');
+    if (!v('f-name')) { err('name', 'Please add your name.'); ok = false; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v('f-email'))) { err('email', 'Please add a full work email.'); ok = false; }
+    if (!v('f-company')) { err('company', 'Please add your company.'); ok = false; }
     if (!ok) { form.querySelector('[aria-invalid="true"]').focus(); return; }
-    const d = collect();
-    if (ARTIFACT_MODE) {
-      showDone('<b>Your request is ready to send.</b><p>This preview cannot send email. Copy the request below and email it to <b style="user-select:all">'+TO+'</b>.</p>'+copyBlock(asText(d)));
-      wireCopy(); return;
-    }
-    if (FORM_ENDPOINT) {
-      const btn = document.getElementById("f-submit"); btn.disabled = true; btn.textContent = "Sending…";
-      fetch(FORM_ENDPOINT, { method: "POST", mode: "no-cors", headers: {"Content-Type":"application/x-www-form-urlencoded"}, body: new URLSearchParams(d).toString() })
-        .then(function(){
-          showDone('<b>Thank you, '+d.name.replace(/</g,"&lt;")+'. Your request is in.</b><p>We reply within two working days. A copy goes straight to '+TO+'.</p>');
-          form.querySelectorAll("input,select,textarea,button").forEach(function(el){ if (el.id !== "copy-btn") el.disabled = true; });
-        })
-        .catch(function(){
-          btn.disabled = false; btn.textContent = "Send request";
-          showDone('<b>We could not send the form.</b><p>Your connection may be down. Copy the request below and email it to <b style="user-select:all">'+TO+'</b>.</p>'+copyBlock(asText(d)));
-          wireCopy();
-        });
-      return;
-    }
-    const href = "mailto:"+TO+"?subject="+encodeURIComponent(subject(d))+"&body="+encodeURIComponent(asText(d));
-    form.setAttribute("data-mailto", href);
-    showDone('<b>Your email app should open.</b><p>If not, send the details to <b style="user-select:all">'+TO+'</b>. Here they are, ready to copy:</p>'+copyBlock(asText(d)));
-    wireCopy();
-    window.location.href = href;
+    const svc = [...form.querySelectorAll('input[name=svc]:checked')].map(c => c.value).join(', ');
+    const text = `To: ${TO}\nSubject: Call request from ${v('f-company')}\n\nName: ${v('f-name')}\nEmail: ${v('f-email')}\nCompany: ${v('f-company')}\nRole: ${v('f-role')}\nTeam: ${v('f-team')}\nServices: ${svc}\n\n${v('f-msg')}`;
+    const copyBox = msg => {
+      done.innerHTML = `<b>${msg}</b><p>Copy your request and send it to <b>${TO}</b>.</p><textarea id="d-text" readonly aria-label="Your request">${esc(text)}</textarea><div><button type="button" class="btn sm" id="d-copy">Copy request</button> <span id="d-ok"></span></div>`;
+      done.hidden = false;
+      document.getElementById('d-copy').addEventListener('click', () => {
+        const ta = document.getElementById('d-text'), okEl = document.getElementById('d-ok');
+        const fb = () => { ta.focus(); ta.select(); okEl.textContent = 'Selected. Press Cmd+C or Ctrl+C.'; };
+        try { navigator.clipboard.writeText(ta.value).then(() => { okEl.textContent = 'Copied.'; }, fb); } catch (e) { fb(); }
+      });
+    };
+    // same field names the Sheet already uses
+    const d = {name: v('f-name'), email: v('f-email'), company: v('f-company'), role: v('f-role'), size: '', industry: v('f-team'), needs: svc, offer: 'Request a call', timeline: '', message: v('f-msg'), page: location.href, sent_at: new Date().toISOString()};
+    const btn = document.getElementById('f-submit'); btn.disabled = true; btn.textContent = 'Sending…';
+    fetch(FORM_ENDPOINT, {method: 'POST', mode: 'no-cors', headers: {'Content-Type': 'application/x-www-form-urlencoded'}, body: new URLSearchParams(d).toString()})
+      .then(() => {
+        done.innerHTML = `<b>Thank you, ${esc(d.name)}. Your request is in.</b><p>We call you back within two working days.</p>`;
+        done.hidden = false;
+        form.querySelectorAll('input,select,textarea,button').forEach(el => { el.disabled = true; });
+      })
+      .catch(() => { btn.disabled = false; btn.textContent = 'Request a call'; copyBox('We could not send the form.'); });
   });
-})();
-</script>
-<script>
-// industry tiles pre-select the industry; the mobile menu closes after a tap
-(function(){
-  document.querySelectorAll("[data-industry]").forEach(function(a){
-    a.addEventListener("click", function(){
-      const v = a.getAttribute("data-industry"); const s = document.getElementById("f-industry");
-      if (s && v) { s.value = v; }
-    });
-  });
-  document.querySelectorAll(".menu .drop a").forEach(function(a){
-    a.addEventListener("click", function(){ const m = a.closest("details"); if (m) m.open = false; });
-  });
-})();
+}
 </script>
 </body>
 </html>
