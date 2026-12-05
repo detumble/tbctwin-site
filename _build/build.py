@@ -187,6 +187,17 @@ def footer():
             '<span>Claude Partner Network · AWS Partner · NVIDIA Partner</span></div></div></footer>')
 
 
+def home_footer():
+    """Home page footer: no links to the SEO pages (they are reached from search, not from the home page)."""
+    return ('<footer><div class="wrap"><div class="cols home">'
+            f'<div>{wordmark(tag=True, cls="wm")}<p class="fq">AI with certainty.</p></div>'
+            '<div><h4>Services</h4><ul><li><a href="#services">Transform</a></li><li><a href="#services">Build</a></li>'
+            '<li><a href="#services">Comply</a></li><li><a href="#services">Deploy</a></li></ul></div>'
+            f'<div><h4>Contact</h4><ul><li><a href="#contact">Request a call</a></li><li>{EMAIL}</li></ul></div>'
+            '</div><div class="base"><span>© 2026 TBC Twin · AI Consultation Boutique</span>'
+            '<span>Claude Partner Network · AWS Partner · NVIDIA Partner</span></div></div></footer>')
+
+
 def partner_band():
     return ('<section class="partners" aria-label="Partners"><div class="wrap"><h2>Official partner of the platforms enterprise AI runs on.</h2>'
             '<div class="plogos">'
@@ -343,7 +354,7 @@ def patch_home():
             "publisher": {"@id": ORG_ID}}
     css = (ROOT / "_build" / "site.css").read_text()
     fcss = css[css.index("/* footer */") + len("/* footer */"):css.index("@media(prefers-reduced-motion")].strip()
-    for start, end, new in (("<!--LD-->", "<!--/LD-->", ld(ORG) + ld(site)), ("<!--FOOTER-->", "<!--/FOOTER-->", footer()),
+    for start, end, new in (("<!--LD-->", "<!--/LD-->", ld(ORG) + ld(site)), ("<!--FOOTER-->", "<!--/FOOTER-->", home_footer()),
                             ("/*FCSS*/", "/*/FCSS*/", fcss)):
         i, j = s.index(start) + len(start), s.index(end)
         s = s[:i] + new + s[j:]

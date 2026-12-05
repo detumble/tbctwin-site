@@ -163,6 +163,7 @@ footer .fm{margin-top:14px}
 footer h4{margin:0 0 14px;color:#fff;font-size:15px}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 footer ul.two{grid-template-columns:1fr 1fr;column-gap:20px}
+footer .cols.home{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr)}
 footer a{color:var(--on);text-decoration:none}
 footer a:hover{color:#fff;text-decoration:underline}
 footer .base{margin-top:48px;border-top:1px solid rgba(255,255,255,.16);padding-top:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px}

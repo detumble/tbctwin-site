@@ -37,6 +37,7 @@
   --max:1200px;--gl:max(16px,env(safe-area-inset-left,0px));--gr:max(16px,env(safe-area-inset-right,0px));
   color-scheme:light}
 *{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
 html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:clip}
 h1,h2,h3{margin:0;color:var(--navy);text-wrap:balance}
@@ -240,6 +241,7 @@ footer .fm{margin-top:14px}
 footer h4{margin:0 0 14px;color:#fff;font-size:15px}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 footer ul.two{grid-template-columns:1fr 1fr;column-gap:20px}
+footer .cols.home{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr)}
 footer a{color:var(--on);text-decoration:none}
 footer a:hover{color:#fff;text-decoration:underline}
 footer .base{margin-top:48px;border-top:1px solid rgba(255,255,255,.16);padding-top:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px}
@@ -270,9 +272,6 @@ footer .base{margin-top:48px;border-top:1px solid rgba(255,255,255,.16);padding-
     <nav aria-label="Main">
       <a class="n" href="#services">Services</a>
       <a class="n" href="#results">Results</a>
-      <a class="n" href="/industries/">Industries</a>
-      <a class="n" href="/regions/">Regions</a>
-      <a class="n" href="/faq/">FAQ</a>
       <a class="btn sm" href="#contact">Request a call</a>
     </nav>
   </div>
@@ -327,7 +326,6 @@ footer .base{margin-top:48px;border-top:1px solid rgba(255,255,255,.16);padding-
           <li><b>ROI engine</b><span>Every use case tied to a measurable gain</span></li>
         </ul>
         <p class="get"><b>You get</b> an AI Center of Excellence that runs, and teams that use AI every week.</p>
-        <a class="more" href="/ai-transformation/">Explore Transform &rarr;</a>
       </article>
       <article class="svc t-blue">
         <h3>Build</h3>
@@ -339,7 +337,6 @@ footer .base{margin-top:48px;border-top:1px solid rgba(255,255,255,.16);padding-
           <li><b>Cloud, data &amp; DevOps</b><span>Scalable AI infrastructure, cloud or on-premise</span></li>
         </ul>
         <p class="get"><b>You get</b> agents in production, on your data, under your control.</p>
-        <a class="more" href="/ai-agents-development/">Explore Build &rarr;</a>
       </article>
       <article class="svc t-green">
         <h3>Comply</h3>
@@ -351,7 +348,6 @@ footer .base{margin-top:48px;border-top:1px solid rgba(255,255,255,.16);padding-
           <li><b>Strategy &amp; prioritization</b><span>15 strategy pillars to scale without pitfalls</span></li>
         </ul>
         <p class="get"><b>You get</b> governed AI across the enterprise, ready for ISO/IEC 42001.</p>
-        <a class="more" href="/iso-42001-ai-governance/">Explore Comply &rarr;</a>
       </article>
       <article class="svc t-orange">
         <h3>Deploy</h3>
@@ -363,7 +359,6 @@ footer .base{margin-top:48px;border-top:1px solid rgba(255,255,255,.16);padding-
           <li><b>Hand-over built in</b><span>The skills stay when we leave</span></li>
         </ul>
         <p class="get"><b>You get</b> AI shipped with your people, and the skills left behind.</p>
-        <a class="more" href="/forward-deployed-engineers/">Explore Deploy &rarr;</a>
       </article>
     </div>
   </div>
@@ -401,7 +396,7 @@ footer .base{margin-top:48px;border-top:1px solid rgba(255,255,255,.16);padding-
       <button class="chip" type="button">FMCG</button><button class="chip" type="button">F&amp;B</button><button class="chip" type="button">Legal</button><button class="chip" type="button">Consultations</button><button class="chip" type="button">Investment</button><button class="chip" type="button">Media</button><button class="chip" type="button">Digital</button><button class="chip" type="button">Marketing</button><button class="chip" type="button">Sales</button><button class="chip" type="button">Governmental</button>
     </div></div>
   </div>
-  <div class="wrap"><p class="dnote">21 domains, and counting. <a href="/industries/">See AI Transformation for each industry &rarr;</a></p></div>
+  <div class="wrap"><p class="dnote">21 domains, and counting.</p></div>
 </section>
 
 <div class="statement" role="region" aria-label="Our track record">
@@ -419,12 +414,12 @@ footer .base{margin-top:48px;border-top:1px solid rgba(255,255,255,.16);padding-
       <p class="lead">Mega clients across industries trust us to transform how their people work.</p>
     </div>
     <div class="inds">
-      <a class="ind" href="/ai-for-semiconductor/" data-d="Semiconductor"><h3>Semiconductor &amp; electronics</h3><p>Regression triage, spec and databook answers, RTL coding, test generation, design-flow tuning.</p><span class="go">Transform your team &rarr;</span></a>
-      <a class="ind" href="/ai-for-automotive/" data-d="Automotive"><h3>Automotive &amp; embedded</h3><p>Safety-critical software programs, standards work and engineering productivity at scale.</p><span class="go">Transform your team &rarr;</span></a>
-      <a class="ind" href="/ai-for-construction/" data-d="Construction"><h3>Construction &amp; engineering</h3><p>Drawings to quantities, bills of quantities, material take-off, 3D models and tender questions.</p><span class="go">Transform your team &rarr;</span></a>
-      <a class="ind" href="/ai-for-legal/" data-d="Legal"><h3>Legal</h3><p>Arabic legal research with evidence, step-by-step case reasoning, drafting and review.</p><span class="go">Transform your team &rarr;</span></a>
+      <a class="ind" href="#contact" data-d="Semiconductor"><h3>Semiconductor &amp; electronics</h3><p>Regression triage, spec and databook answers, RTL coding, test generation, design-flow tuning.</p><span class="go">Transform your team &rarr;</span></a>
+      <a class="ind" href="#contact" data-d="Automotive"><h3>Automotive &amp; embedded</h3><p>Safety-critical software programs, standards work and engineering productivity at scale.</p><span class="go">Transform your team &rarr;</span></a>
+      <a class="ind" href="#contact" data-d="Construction"><h3>Construction &amp; engineering</h3><p>Drawings to quantities, bills of quantities, material take-off, 3D models and tender questions.</p><span class="go">Transform your team &rarr;</span></a>
+      <a class="ind" href="#contact" data-d="Legal"><h3>Legal</h3><p>Arabic legal research with evidence, step-by-step case reasoning, drafting and review.</p><span class="go">Transform your team &rarr;</span></a>
       <a class="ind" href="#contact" data-d="Consultations"><h3>Enterprise functions</h3><p>HR screening and headhunting, finance reporting, compliance tracking, executive reporting.</p><span class="go">Transform your team &rarr;</span></a>
-      <a class="ind" href="/ai-for-robotics/" data-d="Robotics &amp; Physical AI"><h3>Robotics &amp; physical AI</h3><p>Data-driven safety verification for robots and swarms, from research to deployment.</p><span class="go">Transform your team &rarr;</span></a>
+      <a class="ind" href="#contact" data-d="Robotics &amp; Physical AI"><h3>Robotics &amp; physical AI</h3><p>Data-driven safety verification for robots and swarms, from research to deployment.</p><span class="go">Transform your team &rarr;</span></a>
     </div>
   </div>
 </section>
@@ -461,7 +456,7 @@ footer .base{margin-top:48px;border-top:1px solid rgba(255,255,255,.16);padding-
 </section>
 </main>
 
-<!--FOOTER--><footer><div class="wrap"><div class="cols"><div><svg class="wm" viewBox="0 0 644 152" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" transform="translate(0 0)" d="M0 0H80V22H51V100H29V22H0Z"/><path fill="#22B455" fill-rule="evenodd" transform="translate(92 0)" d="M22 0H62L84 22V75H62V58H22V75H0V22Z M22 22V38H62V22Z"/><path fill="currentColor" fill-rule="evenodd" transform="translate(92 0)" d="M0 78H84L62 100H0Z"/><path fill="currentColor" fill-rule="evenodd" transform="translate(188 0)" d="M18 0H78V22H26L22 26V74L26 78H78V100H18L0 82V18Z"/><path fill="currentColor" fill-rule="evenodd" transform="translate(306 0)" d="M0 0H80V22H51V100H29V22H0Z"/><path fill="currentColor" fill-rule="evenodd" transform="translate(398 0)" d="M0 0H22V78H48V30H70V78H96V0H118V100H0Z"/><path fill="#22B455" fill-rule="evenodd" transform="translate(528 0)" d="M0 0H22V100H0Z"/><path fill="currentColor" fill-rule="evenodd" transform="translate(562 0)" d="M0 0H24L60 62V0H82V100H58L22 38V100H0Z"/><text fill="currentColor" x="2" y="147" textLength="640" lengthAdjust="spacing" font-family="Inter,Arial,sans-serif" font-weight="600" font-size="20">AI CONSULTATION BOUTIQUE</text></svg><p class="fq">AI with certainty.</p><p class="fm"><a href="/#contact">Request a call</a><br>support@tbctwin.com</p></div><div><h4>Services</h4><ul><li><a href="/ai-transformation/">AI Transformation</a></li><li><a href="/ai-center-of-excellence/">AI Center of Excellence</a></li><li><a href="/ai-agents-development/">AI Agents</a></li><li><a href="/iso-42001-ai-governance/">ISO 42001 and Governance</a></li><li><a href="/forward-deployed-engineers/">Forward Deployed Engineers</a></li><li><a href="/claude-aws-nvidia-partner/">Claude, AWS, NVIDIA</a></li><li><a href="/faq/">FAQ</a></li></ul></div><div><h4>Industries</h4><ul class="two"><li><a href="/ai-for-software/">AI for Software</a></li><li><a href="/ai-for-embedded-systems/">AI for Embedded Systems</a></li><li><a href="/ai-for-automotive/">AI for Automotive</a></li><li><a href="/ai-for-semiconductor/">AI for Semiconductor</a></li><li><a href="/ai-for-hardware/">AI for Hardware</a></li><li><a href="/ai-for-robotics/">AI for Robotics &amp; Physical AI</a></li><li><a href="/ai-for-rnd/">AI for R&amp;D</a></li><li><a href="/ai-for-product-design/">AI for Product Design</a></li><li><a href="/ai-for-quality/">AI for Quality</a></li><li><a href="/ai-for-project-management/">AI for Project Management</a></li><li><a href="/ai-for-construction/">AI for Construction</a></li><li><a href="/ai-for-fmcg/">AI for FMCG</a></li><li><a href="/ai-for-food-and-beverage/">AI for Food &amp; Beverage</a></li><li><a href="/ai-for-legal/">AI for Legal</a></li><li><a href="/ai-for-consulting-firms/">AI for Consulting</a></li><li><a href="/ai-for-investment/">AI for Investment</a></li><li><a href="/ai-for-media/">AI for Media</a></li><li><a href="/ai-for-digital/">AI for Digital</a></li><li><a href="/ai-for-marketing/">AI for Marketing</a></li><li><a href="/ai-for-sales/">AI for Sales</a></li><li><a href="/ai-for-government/">AI for Government</a></li></ul></div><div><h4>Regions</h4><ul><li><a href="/ai-transformation-united-states/">United States</a></li><li><a href="/ai-transformation-europe/">Europe &amp; UK</a></li><li><a href="/ai-transformation-gulf/">GCC</a></li><li><a href="/ai-transformation-saudi-arabia/">Saudi Arabia</a></li><li><a href="/ai-transformation-uae/">UAE</a></li><li><a href="/ai-transformation-egypt/">Egypt</a></li><li><a href="/ai-transformation-asia-pacific/">Asia Pacific</a></li><li><a href="/ai-transformation-singapore/">Singapore</a></li><li><a href="/ai-transformation-india/">India</a></li></ul></div></div><div class="base"><span>© 2026 TBC Twin · AI Consultation Boutique</span><span>Claude Partner Network · AWS Partner · NVIDIA Partner</span></div></div></footer><!--/FOOTER-->
+<!--FOOTER--><footer><div class="wrap"><div class="cols home"><div><svg class="wm" viewBox="0 0 644 152" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" transform="translate(0 0)" d="M0 0H80V22H51V100H29V22H0Z"/><path fill="#22B455" fill-rule="evenodd" transform="translate(92 0)" d="M22 0H62L84 22V75H62V58H22V75H0V22Z M22 22V38H62V22Z"/><path fill="currentColor" fill-rule="evenodd" transform="translate(92 0)" d="M0 78H84L62 100H0Z"/><path fill="currentColor" fill-rule="evenodd" transform="translate(188 0)" d="M18 0H78V22H26L22 26V74L26 78H78V100H18L0 82V18Z"/><path fill="currentColor" fill-rule="evenodd" transform="translate(306 0)" d="M0 0H80V22H51V100H29V22H0Z"/><path fill="currentColor" fill-rule="evenodd" transform="translate(398 0)" d="M0 0H22V78H48V30H70V78H96V0H118V100H0Z"/><path fill="#22B455" fill-rule="evenodd" transform="translate(528 0)" d="M0 0H22V100H0Z"/><path fill="currentColor" fill-rule="evenodd" transform="translate(562 0)" d="M0 0H24L60 62V0H82V100H58L22 38V100H0Z"/><text fill="currentColor" x="2" y="147" textLength="640" lengthAdjust="spacing" font-family="Inter,Arial,sans-serif" font-weight="600" font-size="20">AI CONSULTATION BOUTIQUE</text></svg><p class="fq">AI with certainty.</p></div><div><h4>Services</h4><ul><li><a href="#services">Transform</a></li><li><a href="#services">Build</a></li><li><a href="#services">Comply</a></li><li><a href="#services">Deploy</a></li></ul></div><div><h4>Contact</h4><ul><li><a href="#contact">Request a call</a></li><li>support@tbctwin.com</li></ul></div></div><div class="base"><span>© 2026 TBC Twin · AI Consultation Boutique</span><span>Claude Partner Network · AWS Partner · NVIDIA Partner</span></div></div></footer><!--/FOOTER-->
 
 <script>
 {
