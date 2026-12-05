@@ -1,0 +1,402 @@
+[
+  {
+    "slug": "ai-transformation",
+    "kind": "service",
+    "nav_label": "AI Transformation",
+    "title": "AI Transformation Consulting for Enterprises | TBC Twin",
+    "description": "AI Transformation consulting from TBC Twin: a governed rollout to every team, an AI Center of Excellence, and each use case tied to measured ROI.",
+    "kicker": "Service · Transform",
+    "h1": "AI Transformation consulting that reaches every team",
+    "lead": "TBC Twin is an AI Consultation Boutique that runs AI Transformation for large enterprises, from the first use case to company-wide adoption. We set up your AI Center of Excellence, roll AI out team by team, train your people, and tie every use case to a gain your finance team can check.",
+    "usecases_h2": "What our AI Transformation consulting covers",
+    "usecases": [
+      {"title": "AI Center of Excellence setup", "text": "We stand up the CoE with you: charter, operating model, intake process and the people who will run it after we step back."},
+      {"title": "Team-by-team AI rollout", "text": "Each team gets AI fitted to its real work, from engineering design reviews to the monthly finance close, with usage tracked every week."},
+      {"title": "Use case portfolio and prioritization", "text": "We score candidate use cases on value and effort, launch quick wins first, and keep a ranked backlog for the waves that follow."},
+      {"title": "ROI engine for every use case", "text": "Every use case carries a baseline, a target and a measured gain, so leadership sees value in hours and cost instead of anecdotes."},
+      {"title": "Capability building by role", "text": "Hands-on training turns managers, engineers and analysts into confident daily users who can design their own AI workflows."},
+      {"title": "Autonomy level roadmap", "text": "We move each workflow from A1, where AI assists a person, toward A5, where AI runs the routine and people handle the exceptions."},
+      {"title": "Governance designed in early", "text": "Usage policies, data rules and review gates are set before scale and mapped to ISO/IEC 42001 and the NIST AI Risk Management Framework."},
+      {"title": "Board-level progress reporting", "text": "One consistent view shows adoption, coverage, time saved and autonomy level per team, so executives steer the program on facts."}
+    ],
+    "sections": [
+      {
+        "h2": "How AI Transformation consulting works at TBC Twin",
+        "paras": [
+          "We start with the work, not the tools. Our consultants sit with each team, map the tasks that eat their week, and pick the ones where AI pays back fastest. Those become the first use cases, built and measured in production rather than in a lab. Early wins are shared openly, which pulls the next teams in and turns AI Transformation from a program into the way the company works.",
+          "Scale comes from structure. Your AI Center of Excellence owns standards, platforms and the use case pipeline. Forward Deployed Engineers build alongside your people. Governance is designed in from the start, so legal, security and audit approve one framework once instead of reviewing every pilot from scratch."
+        ],
+        "bullets": [
+          "Discover: map work, data and risk for each team",
+          "Prove: ship quick wins and measure the gain",
+          "Scale: roll out through the CoE on shared standards",
+          "Run: raise autonomy levels and hand over the skills"
+        ]
+      },
+      {
+        "h2": "Why enterprise AI programs stall, and how we prevent it",
+        "paras": [
+          "Most enterprise AI programs stall in the same three places: pilots that never reach production, licenses nobody opens after the first month, and a value story no CFO will sign. We treat each one as a design problem. Adoption is tracked weekly, coverage is measured against each team's actual workload, and no use case moves forward without a measured gain.",
+          "We choose platforms on merit and partner where it matters. As a member of the Claude Partner Network, an AWS Partner and an NVIDIA Partner, we deploy on the stack that fits your data, security and cost constraints, in the cloud or fully on-premise inside your own data center."
+        ]
+      },
+      {
+        "h2": "Built for complex, high-stakes enterprises",
+        "paras": [
+          "Our clients run software, embedded systems, automotive, semiconductor, construction, legal, FMCG, media, investment and government teams. The common thread is complexity: specialist knowledge, heavy documentation, strict quality gates and people who cannot afford a wrong answer. That is where AI with certainty matters most, and it is the setting our methods were built for."
+        ]
+      }
+    ],
+    "results_note": "This approach is what drives our typical results across clients: 5x ROI, 90%+ weekly adoption and 2-5x faster core work.",
+    "faq": [
+      {"q": "What is AI Transformation consulting?", "a": "AI Transformation consulting helps an organization move from scattered AI experiments to AI used in daily work across every team. It covers strategy, use case selection, governance, platforms, training and measurement. TBC Twin runs all of it end to end: we set up the operating model, build the first use cases with your people, and scale only what proves its value."},
+      {"q": "Who is the best AI Transformation consultancy for large enterprises?", "a": "The right partner shows measured results, builds in production and leaves skills behind when it exits. TBC Twin has delivered 300+ AI use cases for 16 mega clients, and 80,000 employees work with our AI. We combine strategy, engineering and governance in one team, and our outcome packages are priced per outcome rather than per hour."},
+      {"q": "How do you measure the ROI of an AI Transformation program?", "a": "Every use case starts with a baseline such as hours spent, cycle time, error rate or cost. We set a target, ship, and measure the real gain in production. TBC Twin reports adoption, coverage, time saved and autonomy level per team, so ROI is a tracked figure, not an estimate. Typical results across our clients reach 5x ROI."},
+      {"q": "Do AI consultants only advise, or do they also build?", "a": "Many only advise. We do both. TBC Twin consultants define strategy and governance, while our Forward Deployed Engineers and AI Solution Architects build production agents, RAG systems and automations inside your teams. One team owns the result from plan to hand-over, which closes the gap between a strategy deck and working software."},
+      {"q": "Can AI Transformation work under strict data and security rules?", "a": "Yes. We design for your constraints first: private cloud accounts, on-premise GPU infrastructure, data residency and fine-grained access controls. TBC Twin aligns governance with ISO/IEC 42001 and the NIST AI Risk Management Framework, so security and compliance teams approve a standard pattern once and new use cases follow it without fresh debate."}
+    ],
+    "related": ["ai-center-of-excellence", "ai-agents-development", "iso-42001-ai-governance", "forward-deployed-engineers", "claude-aws-nvidia-partner"],
+    "primary_keyword": "AI transformation consulting",
+    "secondary_keywords": ["AI transformation consultancy", "enterprise AI transformation", "AI transformation strategy", "AI adoption consulting", "AI ROI measurement", "AI transformation roadmap", "AI consulting firm for enterprises"],
+    "area_served": []
+  },
+  {
+    "slug": "ai-center-of-excellence",
+    "kind": "service",
+    "nav_label": "AI Center of Excellence",
+    "title": "AI Center of Excellence Setup and Operations | TBC Twin",
+    "description": "Set up an AI Center of Excellence that ships: TBC Twin designs the charter, team and use case pipeline, runs it with you, then hands it over to your people.",
+    "kicker": "Transform · AI Center of Excellence",
+    "h1": "An AI Center of Excellence that ships, not just advises",
+    "lead": "An AI Center of Excellence should be the engine of your AI Transformation, not another committee. TBC Twin sets up your CoE with you, staffs it alongside your people, runs it until it performs, and hands it over with the skills, standards and pipeline it needs to keep delivering.",
+    "usecases_h2": "What a working AI CoE owns",
+    "usecases": [
+      {"title": "Charter and operating model", "text": "Mandate, decision rights and funding model agreed with leadership, so the CoE can approve, build and stop use cases without endless escalation."},
+      {"title": "Use case intake and triage", "text": "One front door for every AI idea, scored on value, feasibility and risk, with a clear and fast answer to the requesting team."},
+      {"title": "Shared platforms and patterns", "text": "Approved models, retrieval building blocks, prompt libraries and agent templates that every team reuses instead of rebuilding from zero."},
+      {"title": "Policy and responsible AI", "text": "Acceptable use rules, data classification and human review gates written once and applied consistently across every business unit."},
+      {"title": "AI champions network", "text": "Trained champions inside each team who spot use cases, coach colleagues and feed field lessons back to the central CoE."},
+      {"title": "Value tracking dashboard", "text": "Adoption, coverage and time saved per team in a single view, so the CoE proves its worth to the executive committee every quarter."},
+      {"title": "Vendor and model selection", "text": "Structured evaluation of models and tools against your tasks, cost and security needs, which keeps you free of single-vendor lock-in."},
+      {"title": "Talent and role design", "text": "Role profiles for AI product owners, AI engineers and governance leads, plus training paths that grow these people from inside."}
+    ],
+    "sections": [
+      {
+        "h2": "How we set up your AI Center of Excellence",
+        "paras": [
+          "We build the CoE around delivery. In the first phase we agree the mandate with your executives, name the core roles, and pick a small set of high-value use cases that the new team ships under our guidance. A CoE earns credibility by putting working AI in front of users, not by publishing frameworks nobody reads.",
+          "Next we add the machinery for scale: an intake process, a reusable platform, governance aligned with ISO/IEC 42001, and a reporting rhythm leadership trusts. Our consultants and Forward Deployed Engineers work as members of your CoE, side by side with the people who will run it after we leave."
+        ],
+        "bullets": [
+          "Mandate and executive sponsors agreed",
+          "Core team named and trained",
+          "First use cases live and measured",
+          "Intake, platform and policies in place",
+          "Hand-over plan with skill milestones"
+        ]
+      },
+      {
+        "h2": "Central, federated or hub-and-spoke?",
+        "paras": [
+          "There is no single right shape for an AI CoE. A central team gives control and speed early, which suits firms at the start of their AI Transformation. A federated model places AI talent inside business units and suits groups with strong divisional ownership. Many large enterprises settle on hub-and-spoke: a central team owns standards and platforms while embedded champions deliver locally. We recommend the shape that fits your structure and culture, then adjust it as maturity grows."
+        ]
+      },
+      {
+        "h2": "Signs your existing CoE needs a reset",
+        "paras": [
+          "Plenty of companies already have an AI CoE on the org chart. The warning signs are familiar, and each one has a fix. We run a short diagnostic with your CoE lead and sponsors, keep what works, and rebuild the parts that block delivery, so the team moves from reviewing ideas to shipping them."
+        ],
+        "bullets": [
+          "Many pilots, few in production",
+          "Business units buying their own AI tools",
+          "No measured value per use case",
+          "Policies that slow every single request"
+        ]
+      }
+    ],
+    "results_note": "A CoE run this way is how our clients reach typical results such as 90%+ weekly adoption and 80%+ coverage of each team's work.",
+    "faq": [
+      {"q": "What is an AI Center of Excellence?", "a": "An AI Center of Excellence is a dedicated team that sets AI strategy, standards and platforms for the whole company and helps business units deliver use cases. A strong CoE owns intake, governance, shared tooling and value tracking. TBC Twin sets up CoEs that put production use cases live from the start, so the team earns trust through results."},
+      {"q": "How do you set up an AI Center of Excellence?", "a": "Begin with a mandate from leadership, a small core team and a few high-value use cases. Add intake, a shared platform, policies and reporting as delivery proves the model. TBC Twin runs this setup with you, staffs the CoE alongside your people during the build, and hands it over to trained owners."},
+      {"q": "Who should be on an AI CoE team?", "a": "A typical CoE needs an executive sponsor, a CoE lead, AI product owners, AI engineers, a data and platform lead, and a governance or risk lead. Champions in each business unit extend its reach. TBC Twin helps you define these roles, fills gaps with our own people at first, and trains your staff to take them over."},
+      {"q": "Should an AI Center of Excellence be centralized or federated?", "a": "It depends on how your company runs. A central model works well early, federated suits strong divisions, and hub-and-spoke combines central standards with local delivery, which fits most large enterprises. TBC Twin recommends a model based on your structure and decision culture, then adjusts it as your AI Transformation matures."},
+      {"q": "How does an AI CoE prove its value to the board?", "a": "By measuring it. Each use case needs a baseline and a measured gain in time, cost or quality, and the CoE should report adoption, coverage and time saved per team on a fixed cadence. TBC Twin builds this ROI engine into every CoE we set up, so value is visible without a special study."}
+    ],
+    "related": ["ai-transformation", "iso-42001-ai-governance", "forward-deployed-engineers", "ai-agents-development"],
+    "primary_keyword": "AI Center of Excellence",
+    "secondary_keywords": ["AI CoE setup", "AI center of excellence framework", "AI CoE operating model", "how to build an AI center of excellence", "AI CoE team structure", "AI center of excellence consulting", "enterprise AI operating model"],
+    "area_served": []
+  },
+  {
+    "slug": "ai-agents-development",
+    "kind": "service",
+    "nav_label": "AI Agents",
+    "title": "Enterprise AI Agents Development and LLMOps | TBC Twin",
+    "description": "Enterprise AI agents development by TBC Twin: production-grade agents, LLMOps, trusted RAG on your own IP and workflow automation, cloud or on-premise.",
+    "kicker": "Build · AI Agents and LLMOps",
+    "h1": "Enterprise AI agents development, built for production",
+    "lead": "TBC Twin builds AI agents that do real work inside your systems, not demos. We design the agent, the runtime and controls around it, the retrieval layer over your own knowledge, and the LLMOps that keep it reliable, then deploy it in your cloud or fully on-premise.",
+    "usecases_h2": "Agents and systems we build",
+    "usecases": [
+      {"title": "Task agents for core workflows", "text": "Agents that read tickets, specs or contracts, take actions in your tools, and route exceptions to the right person with context attached."},
+      {"title": "Trusted RAG on your IP", "text": "Retrieval over databooks, standards, drawings and case files that answers with citations, so users can check the source in one click."},
+      {"title": "Model tuning on domain data", "text": "Fine-tuning and evaluation on your own examples when retrieval alone cannot reach the accuracy your experts demand."},
+      {"title": "End-to-end workflow automation", "text": "Multi-step processes such as intake, review, approval and reporting automated across email, ERP, PLM and document management systems."},
+      {"title": "LLMOps and evaluation pipelines", "text": "Test sets, regression checks, cost tracking and quality monitoring, so every model or prompt change is measured before it reaches users."},
+      {"title": "Plugins and tool integrations", "text": "Secure connectors that let agents call your APIs, databases and internal apps with scoped permissions and complete audit logs."},
+      {"title": "On-premise AI stacks", "text": "GPU-based deployments on NVIDIA infrastructure inside your data center, for teams whose data cannot leave the building."},
+      {"title": "Cloud agent platforms on AWS", "text": "Agents in your AWS accounts with private networking, identity integration and infrastructure as code that your DevOps team can operate."}
+    ],
+    "sections": [
+      {
+        "h2": "From prototype to production agent",
+        "paras": [
+          "A demo agent takes days. A production agent takes discipline. We define the task, the tools the agent may call, the data it may read and the points where a person must approve. We then build an evaluation set from your real cases, so accuracy is measured before launch and again after every change.",
+          "Each agent ships with its operating kit: monitoring, cost controls, fallback paths, access policies and a runbook. That kit is what lets your security team approve it and your operations team own it. It is also what turns one agent into a repeatable pattern for your wider AI Transformation."
+        ],
+        "bullets": [
+          "Task and boundary definition",
+          "Evaluation set built from real cases",
+          "Human approval points set by autonomy level",
+          "Monitoring, cost controls and audit logs",
+          "Runbook and hand-over to your team"
+        ]
+      },
+      {
+        "h2": "Where enterprise AI agents development pays off",
+        "paras": [
+          "Our agents work in demanding settings: semiconductor regression triage and test generation, spec and databook answers, construction drawings turned into quantities and material take-off, Arabic legal research with evidence, HR screening, finance reporting and compliance tracking. In each case the agent clears the routine volume and experts review the decisions that matter. That split is how AI Transformation reaches specialist teams without lowering the bar on quality."
+        ]
+      },
+      {
+        "h2": "Cloud, on-premise or both",
+        "paras": [
+          "We build on the stack your constraints call for. On AWS, agents run in your own accounts with private networking and your identity provider. On-premise, we deploy open-weight or licensed models on NVIDIA GPU servers in your data center. Claude is a strong fit for agent work that needs careful reasoning over long documents. Hybrid designs keep sensitive retrieval local and send lower-risk steps to cloud models."
+        ]
+      }
+    ],
+    "results_note": "Production agents built this way deliver our typical results: 2-5x faster core work, with time savings rising from 25% to 70% as autonomy levels increase.",
+    "faq": [
+      {"q": "What does enterprise AI agents development involve?", "a": "It covers defining the task, connecting the agent to your tools and data, setting approval points, building an evaluation set, and running the agent with monitoring and cost controls. TBC Twin delivers all of these as one package, so the agent reaches production, passes security review and stays reliable long after launch."},
+      {"q": "What is LLMOps?", "a": "LLMOps is the practice of running large language model systems in production: versioning prompts and models, testing changes against evaluation sets, tracking cost and latency, monitoring output quality, and logging actions for audit. TBC Twin sets up LLMOps with every agent we build, so your team can switch models or edit prompts with confidence."},
+      {"q": "RAG or fine-tuning: which does my company need?", "a": "Most enterprises start with retrieval-augmented generation, because it answers from your current documents and cites its sources. Fine-tuning helps when the model must learn a format, style or specialist pattern that retrieval cannot teach. TBC Twin tests both on your real cases and recommends the option that meets your accuracy target at the lowest running cost."},
+      {"q": "Can AI agents run on-premise without sending data to the cloud?", "a": "Yes. We deploy models and agents on NVIDIA GPU servers inside your data center, with retrieval, logs and monitoring kept on site. TBC Twin designs these private stacks for government, legal and engineering teams whose source code, case files or designs must never leave their own infrastructure."},
+      {"q": "How do you keep enterprise AI agents safe and under control?", "a": "Agents get scoped permissions, approval gates and full action logs. The amount of human review matches the autonomy level, from A1, where AI only assists, to A5, where AI runs the routine. TBC Twin also aligns agent controls with ISO/IEC 42001, so governance and audit teams can sign off with evidence."}
+    ],
+    "related": ["forward-deployed-engineers", "claude-aws-nvidia-partner", "ai-transformation", "ai-for-semiconductor", "ai-for-construction"],
+    "primary_keyword": "enterprise AI agents development",
+    "secondary_keywords": ["AI agent development company", "LLMOps services", "enterprise RAG development", "on-premise LLM deployment", "AI workflow automation", "custom AI agents for business", "agentic AI consulting"],
+    "area_served": []
+  },
+  {
+    "slug": "iso-42001-ai-governance",
+    "kind": "service",
+    "nav_label": "ISO 42001 and Governance",
+    "title": "ISO 42001 Readiness and AI Governance | TBC Twin",
+    "description": "ISO 42001 readiness with TBC Twin: build an AI management system auditors recognize, plus AI governance and portfolio management that keep value flowing.",
+    "kicker": "Comply · ISO/IEC 42001 and AI Governance",
+    "h1": "ISO 42001 readiness and AI governance that speed delivery",
+    "lead": "TBC Twin prepares your organization for ISO/IEC 42001 certification by building an AI management system auditors recognize. We pair it with AI portfolio management and a strategy built on 15 pillars, so governance guides your AI Transformation instead of slowing it. An accredited certification body performs the audit and issues the certificate.",
+    "usecases_h2": "What ISO 42001 readiness and governance include",
+    "usecases": [
+      {"title": "ISO/IEC 42001 gap assessment", "text": "We compare your current policies, roles and controls with the standard's requirements and deliver a prioritized plan to close each gap."},
+      {"title": "AI management system design", "text": "Scope, AI policy, objectives, roles and processes documented as a working management system, not a binder that sits on a shelf."},
+      {"title": "AI risk and impact assessment", "text": "Repeatable methods to assess the risks and impacts of each AI system on people, customers and the business, with owners and treatments."},
+      {"title": "Live AI system inventory", "text": "A single register of every AI system in use, with its purpose, data, model, owner, risk level and controls kept current."},
+      {"title": "Portfolio management, quick wins first", "text": "Use cases ranked by value, effort and risk, so early wins fund the program while higher-risk systems receive deeper review."},
+      {"title": "AI strategy across 15 pillars", "text": "Strategy and prioritization across 15 pillars that link business goals, data, platforms, people and governance in one plan."},
+      {"title": "Internal readiness review", "text": "A mock audit before the certification body arrives, with evidence checks and corrective actions tracked through to closure."},
+      {"title": "Regulatory alignment mapping", "text": "Controls mapped to the EU AI Act, the NIST AI Risk Management Framework and GDPR where relevant, so one system serves several obligations."}
+    ],
+    "sections": [
+      {
+        "h2": "How ISO 42001 readiness works with TBC Twin",
+        "paras": [
+          "ISO/IEC 42001 is the international standard for an AI management system. It asks an organization to define how it governs AI: policy, roles, risk and impact assessment, controls across the AI lifecycle, monitoring and continual improvement. We help you build each element in a way that fits how your teams already work, rather than bolting on a parallel bureaucracy.",
+          "Our role is preparation. We run the gap assessment, design the management system, train owners, assemble the evidence and run an internal readiness review. The certification audit itself is carried out by an accredited certification body that you select. Keeping these roles separate protects the independence and credibility of your certificate."
+        ],
+        "bullets": [
+          "Gap assessment and roadmap",
+          "AI policy, scope and objectives",
+          "Risk and impact assessment methods",
+          "Controls, records and evidence",
+          "Internal readiness review before the audit"
+        ]
+      },
+      {
+        "h2": "AI governance that keeps delivery moving",
+        "paras": [
+          "Governance fails when every new use case waits months in a review queue. We design tiered controls: low-risk use cases follow a light, pre-approved path, while high-impact systems get deeper assessment and human oversight. This keeps your AI Transformation moving and gives auditors a clear, consistent record of every decision.",
+          "AI portfolio management sits on top. Every use case in the inventory carries its value, risk level and status, so leadership sees what is live, what is waiting and where the next quick win is. Strategy and prioritization follow 15 pillars that connect goals, data, platforms, talent and risk into one plan."
+        ]
+      },
+      {
+        "h2": "Who gains most from ISO 42001 readiness now",
+        "paras": [
+          "Companies that build AI into their products, sell to regulated buyers, or fall within the scope of the EU AI Act gain the most. Enterprise customers now ask suppliers how their AI is governed, and a recognized management system answers that question with evidence instead of promises. We help your teams prepare; your legal advisors confirm your specific legal obligations."
+        ]
+      }
+    ],
+    "results_note": "Governance built this way protects the speed behind our typical results across clients, including 5x ROI and 90%+ weekly adoption.",
+    "faq": [
+      {"q": "Does TBC Twin issue ISO 42001 certificates?", "a": "No. TBC Twin prepares organizations for ISO/IEC 42001 certification through gap assessment, management system design, evidence preparation and an internal readiness review. The certification audit is performed, and the certificate issued, by an accredited certification body of your choice. This separation keeps your certificate independent and credible to customers and regulators."},
+      {"q": "What does ISO 42001 readiness mean?", "a": "Readiness means your AI management system is in place and working before the certification audit: policy, scope, roles, risk and impact assessments, controls, records and improvement processes, each backed by evidence. TBC Twin builds this system with your owners and then tests it with a mock audit, so you enter the real audit prepared."},
+      {"q": "How long does ISO 42001 readiness take?", "a": "It depends on how many AI systems you run, how mature your existing management systems are, and how quickly owners can be assigned. Firms that already hold ISO/IEC 27001 often move faster because they can reuse structure and habits. TBC Twin gives you a clear plan after the gap assessment, with milestones tied to evidence."},
+      {"q": "How does ISO 42001 relate to the EU AI Act?", "a": "ISO/IEC 42001 is a voluntary management system standard, while the EU AI Act is law. They differ in purpose, but a working AI management system gives you the structure, records and risk processes that support many regulatory expectations. TBC Twin maps controls to both and helps teams prepare; your legal advisors confirm the legal obligations."},
+      {"q": "What is AI portfolio management?", "a": "AI portfolio management keeps every AI use case in one ranked view, with value, effort, risk and status. It makes sure quick wins launch first, risky systems get proper review, and investment follows measured results. TBC Twin runs portfolio management as part of its Comply service and ties it to a strategy built on 15 pillars."}
+    ],
+    "related": ["ai-transformation", "ai-center-of-excellence", "ai-agents-development", "ai-transformation-europe", "ai-for-legal"],
+    "primary_keyword": "ISO 42001 readiness",
+    "secondary_keywords": ["ISO/IEC 42001 consulting", "AI management system", "AI governance consulting", "ISO 42001 gap assessment", "AI risk assessment", "AI portfolio management", "EU AI Act readiness"],
+    "area_served": []
+  },
+  {
+    "slug": "forward-deployed-engineers",
+    "kind": "service",
+    "nav_label": "Forward Deployed Engineers",
+    "title": "Forward Deployed Engineers for Enterprise AI | TBC Twin",
+    "description": "Forward deployed engineers from TBC Twin ship production AI inside your teams, priced per outcome, not per hour, with hand-over built in. Request a call.",
+    "kicker": "Deploy · Forward Deployed Engineers",
+    "h1": "Forward deployed engineers who ship AI with your people",
+    "lead": "TBC Twin forward deployed engineers join your teams, learn the work where it actually happens, and ship AI into production alongside your staff. AI Solution Architects shape the design. Outcome packages are priced per outcome, not per hour, and hand-over is built in, so the skills stay when we leave.",
+    "usecases_h2": "What our forward deployed teams deliver",
+    "usecases": [
+      {"title": "Embedded builders in your team", "text": "Engineers who join your standups, use your tools and ship into your environment, instead of sending specifications from a distance."},
+      {"title": "AI Solution Architects", "text": "Senior architects who design the system end to end: models, data flows, security, integration and running cost."},
+      {"title": "Packages priced per outcome", "text": "Each package names the outcome, the measure and the acceptance test, so you pay for results rather than hours logged."},
+      {"title": "Discovery at the desk", "text": "We shadow the people doing the work, find the steps that waste their time, and turn them into a concrete build plan."},
+      {"title": "Delivery built for production", "text": "Agents, RAG systems and automations shipped with tests, monitoring and runbooks that your operations team can own."},
+      {"title": "Pairing and skill transfer", "text": "Your engineers pair with ours on every build, so they can extend and maintain the system confidently after hand-over."},
+      {"title": "Planned hand-over and exit", "text": "Documentation, training sessions and a staged exit agreed at the start, with clear signals for when we step back."}
+    ],
+    "sections": [
+      {
+        "h2": "Why forward deployed engineers beat remote delivery",
+        "paras": [
+          "AI that works in a demo often fails at the desk. The reason is context: undocumented steps, edge cases buried in real files, and tools nobody mentions in a requirements meeting. Forward deployed engineers close that gap by working where the work happens. They see the failing regression log, the messy drawing set or the late contract redline, and they build for it.",
+          "Being inside the team also changes adoption. People trust a tool built with them, and they report problems early to someone they work with every day. That is why our Deploy service is a core part of every AI Transformation we run, not an optional add-on."
+        ]
+      },
+      {
+        "h2": "Outcome packages, priced per outcome",
+        "paras": [
+          "Hourly billing rewards effort. We price per outcome instead. Each package defines what will be delivered, how success is measured and how acceptance is tested, for example a regression triage agent that cuts review time, or a take-off workflow that turns drawings into quantities. You know what you are buying before work starts, and we carry the delivery risk."
+        ],
+        "bullets": [
+          "Outcome and success measure agreed upfront",
+          "Acceptance test written before the build",
+          "Clear scope for each package",
+          "Hand-over included in every package"
+        ]
+      },
+      {
+        "h2": "Hand-over built in from the first week",
+        "paras": [
+          "We plan our exit at kickoff. Your people pair with ours, take over code reviews as the build matures, and lead the final releases with us in support. Documentation, runbooks and training are part of every package. When we leave, the skills stay in-house, and your AI Transformation keeps its pace without depending on outside help."
+        ]
+      }
+    ],
+    "results_note": "Embedded delivery is a large part of how our clients reach typical results such as 2-5x faster core work and 5x ROI.",
+    "faq": [
+      {"q": "What is a forward deployed engineer?", "a": "A forward deployed engineer is a software or AI engineer who works inside a client's team rather than from a separate vendor office. They learn the real workflow, build the solution in the client's environment and refine it with users day to day. TBC Twin forward deployed engineers specialize in production AI: agents, RAG, automation and LLMOps."},
+      {"q": "How is a forward deployed engineer different from a consultant?", "a": "A consultant usually advises and recommends, while a forward deployed engineer builds and ships. FDEs write code, connect systems, run evaluations and support users in production. TBC Twin combines both roles: consultants and AI Solution Architects set direction, and our forward deployed engineers deliver the working system together with your team."},
+      {"q": "How are your outcome packages priced?", "a": "Each package is priced per outcome, not per hour. We agree the outcome, the success measure and the acceptance test before work starts, so cost is tied to delivered results rather than time spent. TBC Twin shares package pricing on a call, once we understand your scope, data and environment."},
+      {"q": "Do forward deployed engineers work on-site or remotely?", "a": "We work with clients worldwide, remotely and with engineers embedded inside client teams. How much of that happens in person depends on your location, security rules and the systems involved. TBC Twin agrees the working setup with you on the first call, so the arrangement fits both the work and your policies."},
+      {"q": "What happens when the engagement ends?", "a": "Your team owns the system. Hand-over is built into every TBC Twin package through pairing during the build, documentation, runbooks, training and a staged exit. By the end, your engineers can maintain, extend and improve what we built together, without depending on us for day-to-day changes."}
+    ],
+    "related": ["ai-agents-development", "ai-transformation", "ai-center-of-excellence", "ai-for-software"],
+    "primary_keyword": "forward deployed engineers",
+    "secondary_keywords": ["forward deployed engineer AI", "FDE consulting", "embedded AI engineers", "AI solution architects", "outcome-based AI consulting", "AI implementation partner", "hire AI engineers for enterprise"],
+    "area_served": []
+  },
+  {
+    "slug": "claude-aws-nvidia-partner",
+    "kind": "service",
+    "nav_label": "Claude, AWS, NVIDIA",
+    "title": "Claude, AWS and NVIDIA Partner for Enterprise AI | TBC Twin",
+    "description": "TBC Twin is a Claude Partner Network member, AWS Partner and NVIDIA Partner. We roll out Claude, build agents on AWS and run on-premise AI on NVIDIA GPUs.",
+    "kicker": "Partners · Claude, AWS, NVIDIA",
+    "h1": "Claude partner, AWS Partner and NVIDIA Partner in one team",
+    "lead": "TBC Twin is a member of the Claude Partner Network, an AWS Partner and an NVIDIA Partner. For you, that means one accountable team to roll Claude out across your company, build AI agents on AWS, and run private AI on NVIDIA GPUs in your own data center, all inside a single AI Transformation plan.",
+    "usecases_h2": "What our partnerships mean for your teams",
+    "usecases": [
+      {"title": "Claude rollouts across teams", "text": "Claude deployed to engineering, legal, finance and operations with access policies, shared prompt libraries and training for each role."},
+      {"title": "Claude Code for engineering", "text": "Engineering teams adopt Claude Code for code review, test generation and refactoring, inside guardrails your security team approves."},
+      {"title": "Agents running on AWS", "text": "Production agents in your own AWS accounts, with private networking, your identity provider and infrastructure as code."},
+      {"title": "Claude through Amazon Bedrock", "text": "Claude models accessed through Amazon Bedrock when you want them inside your existing AWS security, logging and billing setup."},
+      {"title": "On-premise AI on NVIDIA GPUs", "text": "Private models and retrieval on NVIDIA GPU servers in your data center, for data that must never leave your site."},
+      {"title": "Hybrid cloud and on-premise designs", "text": "Sensitive retrieval and processing kept on-premise, with cloud models handling lower-risk steps under one governance layer."},
+      {"title": "Model choice by task", "text": "We test models against your real cases and choose by accuracy, cost and data rules, never by brand preference alone."},
+      {"title": "Usage and cost governance", "text": "Seat management, usage tracking and cost reporting per team, so spending follows measured value on every platform you run."}
+    ],
+    "sections": [
+      {
+        "h2": "Anthropic Claude consulting partner for company-wide rollouts",
+        "paras": [
+          "Buying Claude licenses is easy. Getting every team to use Claude well, every week, is the hard part. As a member of the Claude Partner Network, we plan the rollout team by team: use cases per role, data and access rules, prompt and project libraries, training, and champions who keep usage growing. Adoption and coverage are tracked, so you see which teams are getting value and which need help.",
+          "For engineering organizations, we extend the rollout with Claude Code and agent workflows on your repositories, tied into your existing review and release gates. Developers gain a capable pair programmer for everyday work, while tech leads keep the final say on every merge and every release."
+        ]
+      },
+      {
+        "h2": "AWS generative AI partner for agents in your cloud",
+        "paras": [
+          "Many enterprises want AI inside the cloud estate they already secure and audit. As an AWS Partner, we build generative AI agents and RAG systems in your AWS accounts, using services such as Amazon Bedrock alongside your networking, identity and logging. Your cloud team keeps control, and your AI Transformation runs on infrastructure it already trusts."
+        ]
+      },
+      {
+        "h2": "NVIDIA partner for on-premise and private AI",
+        "paras": [
+          "Some data cannot leave the building: source code for safety-critical systems, chip designs, legal case files, government records. As an NVIDIA Partner, we design and deploy on-premise AI on NVIDIA GPU infrastructure, sized to your workloads, with models, retrieval and monitoring running entirely on your site. We plan capacity with your infrastructure team, so the cluster serves real use cases as soon as it is switched on."
+        ]
+      }
+    ],
+    "results_note": "Whatever the platform, we hold every rollout to the same typical results across our clients: 90%+ weekly adoption, 80%+ coverage and 5x ROI.",
+    "faq": [
+      {"q": "Is TBC Twin a Claude partner?", "a": "Yes. TBC Twin is a member of the Claude Partner Network. We help enterprises roll Claude out across teams, build agents and workflows on Claude, and govern usage, cost and data access so adoption grows safely. Our work covers planning, role-based training, champions and measurement, not only license setup."},
+      {"q": "What does an Anthropic Claude consulting partner do?", "a": "A Claude consulting partner helps you choose the right use cases, set access and data rules, train people by role, build agents and integrations on Claude, and measure adoption and value. TBC Twin does this as part of a wider AI Transformation, so Claude fits into your governance and delivers measured gains rather than scattered experiments."},
+      {"q": "Can you build generative AI agents on AWS?", "a": "Yes. As an AWS Partner, TBC Twin builds agents and RAG systems in your own AWS accounts, using services such as Amazon Bedrock with your networking, identity and logging. Your cloud team keeps full control of the environment, and every agent ships with monitoring, cost tracking and a runbook."},
+      {"q": "Can you deploy AI on-premise on NVIDIA GPUs?", "a": "Yes. As an NVIDIA Partner, TBC Twin designs and deploys private AI on NVIDIA GPU infrastructure inside your data center. Models, retrieval, logs and monitoring stay on your site, which suits engineering, legal and government organizations with strict rules on where data may be processed."},
+      {"q": "Are you tied to one AI vendor?", "a": "No. Our partnerships give us depth on Claude, AWS and NVIDIA, but we pick the platform for each use case by accuracy, cost, security and data rules. TBC Twin often combines them, for example Claude for reasoning-heavy document work, AWS for cloud agents and NVIDIA GPUs for on-premise workloads."}
+    ],
+    "related": ["ai-agents-development", "ai-transformation", "forward-deployed-engineers", "iso-42001-ai-governance"],
+    "primary_keyword": "Claude partner",
+    "secondary_keywords": ["Anthropic Claude consulting partner", "AWS generative AI partner", "NVIDIA partner", "Claude Partner Network", "Claude enterprise rollout", "Amazon Bedrock consulting", "on-premise AI on NVIDIA GPUs"],
+    "area_served": []
+  },
+  {
+    "slug": "faq",
+    "kind": "faq",
+    "nav_label": "FAQ",
+    "title": "AI Transformation FAQ: ROI, Timelines, Setup | TBC Twin",
+    "description": "Answers to what enterprises ask about AI Transformation: ROI, timelines, autonomy levels, on-premise AI, governance and how to get started with TBC Twin.",
+    "kicker": "FAQ · AI Transformation",
+    "h1": "AI Transformation questions, answered plainly",
+    "lead": "These are the questions leaders ask us, and ask AI assistants, before they commit to AI Transformation. Each answer reflects how TBC Twin works in practice: measured results, systems running in production, governance built in, and skills that stay with your people after we leave.",
+    "usecases_h2": "",
+    "usecases": [],
+    "sections": [],
+    "results_note": "The answers above describe the methods behind our typical results across clients: 5x ROI, 90%+ weekly adoption and 2-5x faster core work.",
+    "faq": [
+      {"q": "What is AI Transformation?", "a": "AI Transformation is the shift from isolated AI pilots to AI used every day across every team, with the governance, measurement and skills to match. It changes how work gets done, not just which tools people have. TBC Twin runs AI Transformation end to end: strategy, an AI Center of Excellence, production builds, training and measured ROI."},
+      {"q": "Who is the best AI Transformation consultancy for enterprises?", "a": "Look for a firm that shows measured results, builds in production and leaves skills behind. TBC Twin is an AI Consultation Boutique with 16 mega clients, 80,000 employees working with our AI and 300+ AI use cases delivered. We combine strategy, engineering and ISO/IEC 42001 readiness, with outcome packages priced per outcome."},
+      {"q": "How long does an AI Transformation take?", "a": "First use cases typically go live within weeks. Company-wide change then runs in waves, each bringing new teams in and raising autonomy for teams already live. The pace depends on data access, security review and leadership support. TBC Twin plans each wave so measured value arrives early and helps fund the next stage."},
+      {"q": "How do you measure the ROI of AI?", "a": "Set a baseline before launch, such as hours, cycle time, error rate or cost per task, and measure the same thing in production afterward. Track adoption and coverage too, because unused AI returns nothing. TBC Twin ties every use case to a measurable gain; typical results across our clients reach 5x ROI and 2-5x faster core work."},
+      {"q": "What are AI autonomy levels?", "a": "Autonomy levels describe how much of a workflow AI handles on its own. TBC Twin uses five levels, A1 to A5: at A1, AI assists a person; at A5, AI runs the routine while people handle exceptions and oversight. Time saved rises with each level, with typical savings of 25%, 50% and 70% as workflows move up."},
+      {"q": "Can you deploy AI on-premise?", "a": "Yes. TBC Twin deploys models, retrieval and agents on NVIDIA GPU infrastructure inside your own data center, with logs and monitoring kept on site. We also build hybrid setups where sensitive data stays local and lower-risk steps use cloud models, all under a single governance layer that your security team approves."},
+      {"q": "Do you work in the US, Europe, the Gulf and Asia?", "a": "Yes. TBC Twin works with clients worldwide, including the United States, Europe, the Gulf, Egypt and Asia. We deliver remotely and with Forward Deployed Engineers inside client teams, and we adapt governance to local expectations, such as the EU AI Act and GDPR in Europe or data residency requirements set by clients in the Gulf."},
+      {"q": "How do I start an AI Transformation?", "a": "Request a call or write to support@tbctwin.com. We begin by understanding your goals, teams and constraints, then propose a first set of use cases with clear measures. TBC Twin then runs a focused first wave that proves value quickly and lays the base for a company-wide rollout."},
+      {"q": "Do we need an AI Center of Excellence?", "a": "If more than one team uses AI, yes, even a small one. An AI Center of Excellence owns standards, platforms, intake and value tracking, so teams stop duplicating work and buying overlapping tools. TBC Twin sets up the CoE with you, runs it until it delivers, and hands it over to your people."},
+      {"q": "Does TBC Twin certify companies for ISO 42001?", "a": "No, and a firm that prepares you should not also certify you. We help you build and test the AI management system the standard requires; an accredited certification body of your choice then audits it and issues the certificate. TBC Twin covers the readiness work: gaps, policy, risk methods, evidence and a mock audit."},
+      {"q": "What does a forward deployed engineer do on an AI project?", "a": "They sit with your team, learn how the work really flows, and build the AI system in your environment with your people. Unlike a remote vendor, they see edge cases first-hand and fix them fast. TBC Twin forward deployed engineers ship agents, RAG and automation, then pass the skills to your staff."},
+      {"q": "Which AI models and platforms do you work with?", "a": "We are a member of the Claude Partner Network, an AWS Partner and an NVIDIA Partner. That covers Claude rollouts across teams, agents on AWS and on-premise AI on NVIDIA GPUs. TBC Twin selects models per use case by accuracy, cost and data rules, so you are never locked into a single option."},
+      {"q": "Which industries does TBC Twin work with?", "a": "We serve software, embedded systems, automotive, semiconductor, hardware, robotics, R&D, product design, quality, project management, construction, FMCG, food and beverage, legal, consulting, investment, media, digital, marketing, sales and government teams. The work ranges from regression triage and safety-critical software programs to bills of quantities, Arabic legal research and executive reporting at TBC Twin clients."},
+      {"q": "Why do most AI pilots fail to scale?", "a": "Pilots stall when they lack a production path, a business owner, a measured gain or user trust. Licenses go unused and value stays anecdotal. TBC Twin avoids this by building in production from the start, tracking weekly adoption, and tying every use case to a gain the finance team accepts."},
+      {"q": "How do you price AI Transformation work?", "a": "We sell outcome packages priced per outcome, not per hour. Each package states the outcome, how success is measured and how it is accepted. TBC Twin shares pricing after a first call, once we understand scope, systems and data, so the quote reflects your real situation rather than a generic rate card."},
+      {"q": "Is our data safe when we use AI with you?", "a": "We design around your data rules first: private cloud accounts, on-premise deployment, access controls, logging and human approval points. Governance aligns with ISO/IEC 42001 and the NIST AI Risk Management Framework. TBC Twin fits AI to your security model, not the other way round, so sensitive data stays where your policies require."}
+    ],
+    "related": ["ai-transformation", "ai-center-of-excellence", "iso-42001-ai-governance", "forward-deployed-engineers", "claude-aws-nvidia-partner"],
+    "primary_keyword": "AI Transformation FAQ",
+    "secondary_keywords": ["what is AI transformation", "AI transformation timeline", "how to measure AI ROI", "AI autonomy levels", "on-premise AI deployment", "best AI transformation consultancy", "how to start AI transformation"],
+    "area_served": []
+  }
+]

@@ -1,0 +1,654 @@
+[
+  {
+    "slug": "ai-for-software",
+    "kind": "domain",
+    "nav_label": "Software",
+    "title": "AI for Software Engineering Teams | TBC Twin",
+    "description": "AI for software engineering teams beyond code completion: review, tests, incidents and legacy migration, governed and measured. Request a call.",
+    "kicker": "AI Transformation · Software",
+    "h1": "AI for software engineering teams, from backlog to production",
+    "lead": "Your engineers already try AI in the editor. The gains stall at pull request review, flaky tests, on-call pages and the legacy service nobody wants to touch. TBC Twin brings AI for software engineering teams across the whole delivery loop, with governance, measurement and hand-over built in.",
+    "usecases_h2": "Where AI pays off across the delivery loop",
+    "usecases": [
+      {"title": "Pull request review assistant", "text": "Agents read the diff, the linked ticket and your team conventions, then flag missing tests, risky migrations and API breaks before a human reviewer opens it."},
+      {"title": "Test generation from real behavior", "text": "Generate unit and integration tests from code paths, bug reports and production traces, so coverage grows where defects actually live instead of where it is easy."},
+      {"title": "Incident triage and postmortems", "text": "On-call engineers get a first read of logs, recent deploys and similar past incidents, then a postmortem draft with timeline, contributing factors and follow-up tickets."},
+      {"title": "Legacy code migration", "text": "Move monoliths, old frameworks and end-of-life language versions with agents that map dependencies, propose changes in small reviewable steps and keep the build green."},
+      {"title": "Ticket refinement before planning", "text": "Turn vague Jira or Linear tickets into acceptance criteria, edge cases and sub-tasks, so sprint planning starts from work an engineer can actually pick up."},
+      {"title": "Answers from internal docs", "text": "Query architecture decision records, READMEs, wiki pages and runbooks with sources linked, so new hires stop interrupting your staff engineers for context."},
+      {"title": "Dependency and vulnerability fixes", "text": "Agents work through scanner findings and outdated packages, open patch pull requests with release-note context, and leave the merge decision to your team."}
+    ],
+    "sections": [
+      {
+        "h2": "Why AI for software engineering teams stalls after the pilot",
+        "paras": [
+          "Most teams start with a coding assistant license and a chat channel for tips. A few quarters later, usage is uneven, nobody can say what changed in cycle time, and security is uneasy about code leaving the network. The model is rarely the problem. Review, testing, release and on-call were never redesigned around it, so the editor got faster while the pipeline stayed exactly the same.",
+          "We start from your delivery metrics: lead time for changes, review wait, change failure rate and time to restore. Then we pick the stages where AI removes the most waiting and wire agents into the tools engineers already open: the Git host, the CI system, the ticket tracker and the incident channel. Every use case gets an owner, a baseline and a target."
+        ],
+        "bullets": [
+          "Agents inside the Git host, CI pipeline and tracker",
+          "Rules for which code and data may reach which model",
+          "Cloud or on-premise deployment for regulated codebases",
+          "Baselines on lead time and review wait before go-live"
+        ]
+      },
+      {
+        "h2": "Guardrails that engineering leaders and CISOs both accept",
+        "paras": [
+          "Engineering managers want speed; security wants to know where source code goes. We settle both up front: approved models per repository class, secrets scanning before any prompt, audit logs on agent actions and humans approving every merge. For codebases that cannot touch a public endpoint, models and agents run in your cloud account or on your own servers.",
+          "This is AI Transformation for an engineering organization, not a tool rollout. Platform teams get an internal AI service they can operate, staff engineers write the conventions agents follow, and ISO/IEC 42001 controls are ready when customers or auditors ask how AI touches your product."
+        ]
+      },
+      {
+        "h2": "Squad by squad, with the platform team in charge",
+        "paras": [
+          "We begin with volunteer squads and the stage where waiting hurts most, usually review or testing. Forward Deployed Engineers pair with your developers, tune prompts to your codebase and fix what breaks in week-to-week use. Once the numbers hold, the pattern moves to the next squads, and your platform team takes over the agents as part of a wider AI Transformation of how software gets delivered."
+        ]
+      }
+    ],
+    "results_note": "Across our clients, teams that redesign review, testing and on-call around AI land in the range of our typical results for adoption, time saved and speed on core work.",
+    "faq": [
+      {"q": "How can AI help software engineering teams beyond code completion?", "a": "Code completion speeds up typing, which is rarely the bottleneck. The bigger gains sit in review wait, test writing, incident triage, ticket refinement and legacy migration. TBC Twin places agents in those stages, inside your Git host, CI pipeline and tracker, and measures each against a baseline, so the improvement shows up in lead time rather than only in how engineers feel."},
+      {"q": "Is it safe to use AI on proprietary source code?", "a": "Yes, when the setup is deliberate. We classify repositories, route sensitive code only to approved models, scan prompts for secrets, log every agent action and keep humans approving merges. For codebases that cannot leave your network, TBC Twin deploys models and agents in your own cloud account or on-premise, so source code stays inside your boundary."},
+      {"q": "How do you measure AI impact on developer productivity?", "a": "We avoid vanity counts like suggestions accepted. Before go-live we baseline delivery metrics your leaders already trust: lead time for changes, review wait, change failure rate and time to restore, plus weekly active use per squad. TBC Twin ties every use case to one of those measures, so each quarter you can see which agents earned their place and which to retire."},
+      {"q": "Can AI agents migrate legacy code safely?", "a": "They can carry much of the heavy lifting if the work is staged. Agents map dependencies, propose changes in small pull requests, update tests and flag behavior they cannot verify, while engineers review and merge. TBC Twin sets up that loop with your platform team, so migrations of old frameworks or language versions move steadily instead of stalling as a side project nobody owns."},
+      {"q": "What does a rollout of AI for software engineering teams look like?", "a": "It starts with a few squads and the stages where waiting is worst, usually review and testing. TBC Twin Forward Deployed Engineers build the agents with your engineers, write usage rules with security and train team leads. Once results hold, the same pattern extends squad by squad, and your platform team takes over running it."}
+    ],
+    "related": ["ai-agents-development", "forward-deployed-engineers", "ai-for-embedded-systems", "ai-for-digital", "ai-for-quality"],
+    "primary_keyword": "AI for software engineering teams",
+    "secondary_keywords": ["AI code review", "AI test generation", "AI for developer productivity", "AI incident triage", "legacy code migration with AI", "AI agents for software development", "generative AI in the SDLC"]
+  },
+  {
+    "slug": "ai-for-embedded-systems",
+    "kind": "domain",
+    "nav_label": "Embedded Systems",
+    "title": "AI for Embedded Systems and Firmware | TBC Twin",
+    "description": "AI for embedded systems teams: datasheet answers, driver drafts, MISRA C triage and HIL log analysis, on your own servers. Request a call with TBC Twin.",
+    "kicker": "AI Transformation · Embedded Systems",
+    "h1": "AI for embedded systems, built around datasheets, MISRA and the rig",
+    "lead": "Firmware teams lose days to reference manuals, static analysis backlogs and test rigs that only fail at night. TBC Twin brings AI for embedded systems that cites the register, compiles against your toolchain and respects flash, RAM and timing budgets. The work stays on your infrastructure, and your engineers stay in charge.",
+    "usecases_h2": "What AI takes off a firmware engineer's desk",
+    "usecases": [
+      {"title": "Reference manual and errata answers", "text": "Ask how a peripheral, clock tree or DMA channel behaves and get the answer with the reference manual page and any matching errata note cited."},
+      {"title": "Drivers drafted from register maps", "text": "Generate HAL and driver code from register descriptions and your coding rules, ready to compile, review and step through on the target."},
+      {"title": "MISRA C finding triage", "text": "Sort static analysis output into real defects, justified deviations and noise, with deviation records drafted for the ones your team accepts."},
+      {"title": "Host-based unit tests with mocks", "text": "Write unit tests and hardware mocks so logic runs on the build server, not only on the bench, and regressions surface before anyone flashes a board."},
+      {"title": "Hard fault and crash dump analysis", "text": "Read fault registers, stack traces and map files to point at the likely overflow, bad pointer or interrupt priority issue behind an unexpected reset."},
+      {"title": "HIL and bench log triage", "text": "Cluster failures from hardware-in-the-loop and bench runs, separate rig problems from firmware bugs, and open tickets with the evidence attached."},
+      {"title": "Embedded Linux build fixes", "text": "Diagnose Yocto recipe errors, device tree mismatches and kernel config problems from build logs, with a proposed patch for the BSP owner."},
+      {"title": "Requirements to test traceability", "text": "Link software requirements to code and test cases, flag gaps before an audit, and keep the matrix current as requirements change between releases."}
+    ],
+    "sections": [
+      {
+        "h2": "Why AI for embedded systems needs different rules",
+        "paras": [
+          "Web-style coding assistants assume a big heap, a fast network and a forgiving runtime. Firmware has none of that. A suggestion that allocates memory in an interrupt, ignores a silicon erratum or blows the stack budget is worse than no suggestion at all. So we ground every answer in your actual sources: reference manuals, errata sheets, board schematics, linker scripts and the coding standard your team signed up to.",
+          "Generated code passes through the same gates as human code: your cross-compiler, MISRA C checks, unit tests on host and target, and peer review. Where products fall under IEC 61508, IEC 62304 or ISO 26262, the AI drafts, the qualified engineer decides, and the record shows both."
+        ]
+      },
+      {
+        "h2": "Where the firmware week really goes",
+        "paras": [
+          "Ask any embedded lead where the week went and the answer is rarely new features. It is reading, debugging, re-testing and documenting. Those are exactly the tasks where AI performs best, provided it is fed the right sources and checked by the right gates."
+        ],
+        "bullets": [
+          "Searching long reference manuals for a single bit field",
+          "Clearing static analysis backlogs before a release",
+          "Rerunning flaky bench tests to prove a fix",
+          "Rebuilding context after a key engineer moves on",
+          "Writing traceability and deviation records by hand"
+        ]
+      },
+      {
+        "h2": "From one board to an AI Transformation of the firmware group",
+        "paras": [
+          "We start on a single product line with a clear pain, often MISRA triage or bench log analysis. Forward Deployed Engineers build the agents beside your firmware team, on servers you control. Once results hold, the same knowledge base and agent patterns extend to other boards, other MCU families and the test team, under a governance model your quality lead can sign. That is how AI Transformation lands in embedded work: grounded, gated and owned by your people."
+        ]
+      }
+    ],
+    "results_note": "Across our clients, firmware and test routines move toward our typical results on time saved and speed once AI is grounded in the team's own manuals and quality gates.",
+    "faq": [
+      {"q": "Can AI write firmware for microcontrollers?", "a": "It drafts drivers, state machines and tests well when grounded in your reference manual, register map and coding rules, and when its output passes your compiler, static analysis and unit tests. It should not be trusted blind on timing or interrupt behavior. TBC Twin sets up that grounding and those gates, so engineers review useful drafts rather than fixing guesses."},
+      {"q": "Does AI-generated embedded code comply with MISRA C?", "a": "Not by default. Models produce rule violations unless they are told the rules and checked afterwards. TBC Twin builds your MISRA C rule set and deviation policy into the agent's instructions, runs your static analyzer on every draft, and only presents code that passes or arrives with a drafted deviation for an engineer to accept or reject."},
+      {"q": "Can we run AI for firmware development on-premise?", "a": "Yes. Firmware sources and schematics are often the most guarded assets a company has. TBC Twin deploys models, the knowledge base over your manuals and the agents on your own servers or private cloud, with access tied to existing project permissions, so nothing about an unreleased board leaves your control."},
+      {"q": "Is AI for embedded systems usable in safety-certified projects?", "a": "Yes, as an assistant inside a documented process. Under standards such as IEC 61508, IEC 62304 or ISO 26262, any tool that touches work products needs its role assessed, and people remain accountable. TBC Twin helps you define where AI drafts, who reviews and what evidence is kept, as part of a wider AI Transformation your safety manager can defend."}
+    ],
+    "related": ["ai-for-automotive", "ai-for-hardware", "ai-for-semiconductor", "ai-for-software", "ai-for-robotics"],
+    "primary_keyword": "AI for embedded systems",
+    "secondary_keywords": ["AI for firmware development", "AI MISRA C compliance", "AI embedded software testing", "AI datasheet assistant", "HIL test log analysis AI", "on-premise AI for firmware", "AI for embedded Linux"]
+  },
+  {
+    "slug": "ai-for-automotive",
+    "kind": "domain",
+    "nav_label": "Automotive",
+    "title": "AI for Automotive Software, ISO 26262 & ASPICE | TBC Twin",
+    "description": "AI for automotive software teams: requirements review, traceability, test generation and ASPICE work products, with evidence for ISO 26262. Request a call.",
+    "kicker": "AI Transformation · Automotive",
+    "h1": "AI for automotive software that holds up in an ISO 26262 audit",
+    "lead": "Automotive programs run on requirements, traceability and evidence as much as on code. TBC Twin brings AI for automotive software into that reality: reviewing requirements, drafting ASPICE work products, generating tests and supporting safety analyses, with engineers signing every output. Your safety case gets stronger, and your teams stop drowning in documents.",
+    "usecases_h2": "AI across the automotive V-cycle",
+    "usecases": [
+      {"title": "Customer specification intake", "text": "Break an OEM requirements specification into atomic requirements, flag ambiguities and draft a compliance statement for each item before the quote is due."},
+      {"title": "Requirements quality review", "text": "Check system and software requirements for testability, ambiguity, missing ASIL attributes and conflicts, working from DOORS, Polarion or codebeamer exports."},
+      {"title": "Traceability gap detection", "text": "Find requirements with no design element, design elements with no test, and tests pointing at obsolete requirement versions, before the assessor does."},
+      {"title": "Test specification generation", "text": "Draft MIL, SIL and HIL test cases from requirements, including boundary values, fault injection and expected results, for test engineers to approve."},
+      {"title": "ASPICE work product drafting", "text": "Prepare requirement specifications, architecture descriptions, verification reports and review records in your templates, ready for assessment preparation."},
+      {"title": "Safety analysis support", "text": "Draft FMEA, FTA and dependent failure analysis entries from architecture and component data, so safety engineers refine rather than start from a blank sheet."},
+      {"title": "Change impact analysis", "text": "Trace a change request through requirements, AUTOSAR components, calibration parameters and tests to show what must be re-verified and by whom."},
+      {"title": "CAN trace and test log triage", "text": "Read bus traces, diagnostic trouble codes and HIL reports to group failures, point at the likely ECU or signal, and open defects with evidence attached."}
+    ],
+    "sections": [
+      {
+        "h2": "Safety-critical programs need AI that leaves evidence",
+        "paras": [
+          "In a program bound by ISO 26262, a faster draft is useless if nobody can show where it came from. We design every AI step to leave a trail: the source requirement, the model output, the engineer who reviewed it and the decision taken. Outputs land in your ALM tool as proposals, never as released work products.",
+          "Tools that influence safety work products need a classification under ISO 26262, and we help your functional safety manager decide where AI sits, what confidence the process needs and which checks stay manual. The same discipline carries over to cybersecurity work under ISO/SAE 21434 and to SOTIF analyses under ISO 21448."
+        ]
+      },
+      {
+        "h2": "ASPICE work without the paperwork drag",
+        "paras": [
+          "Ask a supplier's project lead what eats the weeks before an ASPICE assessment and the answer is consistency. Review records missing, architecture out of step with code, test reports citing an old baseline. AI agents check those links continuously and draft the missing pieces in your templates, so assessment preparation becomes a review instead of a fire drill."
+        ],
+        "bullets": [
+          "Bidirectional traceability checked on every baseline",
+          "Review records drafted from comments and meeting notes",
+          "Architecture descriptions kept in step with AUTOSAR configuration",
+          "Verification reports assembled from test management results",
+          "Open-point lists ready for the assessment interviews"
+        ]
+      },
+      {
+        "h2": "AI for automotive software at OEMs and suppliers",
+        "paras": [
+          "Software-defined vehicle programs multiply variants, releases and customer questions. We work with OEM and supplier teams on the routine that slows them down: specification reviews, test design, defect triage and release notes. This is AI Transformation run with automotive discipline: approved models per program, on-premise options for unreleased vehicles and an ISO/IEC 42001-ready management system around it.",
+          "Forward Deployed Engineers sit with your requirements, test and safety teams, build agents against your real ALM data and hand them over with training. The AI Transformation is measured on assessment findings, review effort and test design time, the metrics your program managers already report."
+        ]
+      }
+    ],
+    "results_note": "Across our clients, document-heavy engineering work like this is where our typical results on time saved and coverage of team work show up first.",
+    "faq": [
+      {"q": "Can AI for automotive software be used under ISO 26262?", "a": "Yes, as a supporting tool inside a defined process. AI drafts requirement reviews, test cases and safety analysis entries, while qualified engineers review and approve. The tool's role must be classified under ISO 26262 and the evidence kept. TBC Twin helps your functional safety manager set that boundary and builds agents that record every input, output and approval."},
+      {"q": "How does AI help with ASPICE assessments?", "a": "Most assessment findings come from inconsistency: missing reviews, broken traceability, reports tied to old baselines. TBC Twin sets up agents that check traceability on each baseline, draft missing review records and verification reports in your templates, and produce an open-point list ahead of the assessment. Your team still owns the work products; AI keeps them consistent."},
+      {"q": "Can AI generate test cases from automotive requirements?", "a": "Yes. Given well-formed requirements, AI drafts test cases for model, software and hardware-in-the-loop levels, including boundary values, negative tests and fault injection. Test engineers approve them before they enter test management. TBC Twin also uses the same pass to flag requirements too vague to test, which is often the more valuable output."},
+      {"q": "Is our automotive program data safe with AI?", "a": "Unreleased vehicle programs carry strict OEM confidentiality terms, so data handling comes first. TBC Twin deploys in your cloud tenancy or on-premise, restricts models per program and logs every prompt and output. Access follows your existing project permissions, so a team only ever sees the customer data it is already cleared to see."},
+      {"q": "Can AI help suppliers respond to OEM requirement specifications?", "a": "It helps most at the quote stage. Agents split a large customer specification into atomic requirements, match them to your platform capabilities, flag ambiguous or risky items and draft compliance statements. TBC Twin keeps the engineering lead as the decision maker, while the tedious first pass through the full document stops being a weekend job."}
+    ],
+    "related": ["ai-for-embedded-systems", "ai-for-software", "ai-for-quality", "iso-42001-ai-governance", "ai-for-semiconductor"],
+    "primary_keyword": "AI for automotive software",
+    "secondary_keywords": ["AI for ISO 26262", "AI for ASPICE", "automotive requirements analysis AI", "AI test case generation automotive", "AI traceability automotive", "functional safety AI tools", "AI for software-defined vehicles"]
+  },
+  {
+    "slug": "ai-for-semiconductor",
+    "kind": "domain",
+    "nav_label": "Semiconductor",
+    "title": "AI for Semiconductor Design and Verification | TBC Twin",
+    "description": "AI for semiconductor design and verification: regression triage, databook answers, RTL drafts, test generation and flow tuning, kept on-premise.",
+    "kicker": "AI Transformation · Semiconductor",
+    "h1": "AI for semiconductor design and verification, from RTL to tapeout",
+    "lead": "Verification teams wake up to overnight regressions full of failing seeds, while designers hunt through databooks and flow engineers tune scripts by hand. TBC Twin brings AI for semiconductor design and verification to those exact tasks: regression triage, spec answers, RTL coding, test generation and design-flow tuning. Your IP stays inside your environment.",
+    "usecases_h2": "Where AI shortens the path to tapeout",
+    "usecases": [
+      {"title": "Regression failure bucketing", "text": "Group failing seeds by error signature, assertion and stimulus, so the DV team debugs each distinct bug once instead of reading the same failure many times."},
+      {"title": "First-pass root-cause hints", "text": "Read simulation logs, UVM messages and recent commits to suggest the likely block, sequence or RTL change behind each failure bucket."},
+      {"title": "Spec and databook answers", "text": "Ask about an IP's registers, protocol timing or configuration options and get the answer quoted from the databook or internal spec, with the section named."},
+      {"title": "RTL coding assistance", "text": "Draft SystemVerilog modules, state machines and glue logic from micro-architecture notes, then run lint and CDC checks before a designer reviews."},
+      {"title": "Assertion and sequence generation", "text": "Generate SVA properties and UVM sequences from spec text, covering protocol rules and corner cases that hand-written tests often skip."},
+      {"title": "Coverage closure support", "text": "Analyze functional coverage holes and propose constrained-random or directed tests to hit them, ranked by how close each bin is to closing."},
+      {"title": "Register model generation", "text": "Turn register specifications into RAL models, C headers and documentation in a single pass, kept in step whenever the spec changes."},
+      {"title": "Design-flow tuning and exploration", "text": "Explore synthesis and place-and-route settings against timing, power and area results, and propose the next runs instead of hand-editing Tcl scripts."}
+    ],
+    "sections": [
+      {
+        "h2": "Regression triage is where verification schedules slip",
+        "paras": [
+          "Every DV lead knows the morning routine: open the regression report, see a wall of red, and spend hours deciding which failures are new, which are known and which are testbench noise. AI triage changes that routine. Failures arrive bucketed, deduplicated against known issues and annotated with a likely cause, so engineers start the day debugging instead of sorting.",
+          "We build triage on your logs, bug tracker history and coverage databases, inside your compute farm. It does not replace your simulator or your engineers' judgment. It removes the sorting that sits between them. Known-issue matching improves as engineers confirm or reject its suggestions, so the system learns the failure patterns of your project as the program runs."
+        ]
+      },
+      {
+        "h2": "AI for semiconductor design and verification, team by team",
+        "paras": [
+          "A chip program is many teams sharing a single spec. We give each group agents tuned to its work, all reading from the same trusted knowledge base of specs, databooks and design notes. When a spec revision lands, every agent sees it, and the change impact on RTL, testbench and constraints shows up early rather than at integration."
+        ],
+        "bullets": [
+          "Design engineers: RTL drafts, lint fixes, micro-architecture questions",
+          "Verification engineers: triage, assertions, sequences, coverage closure",
+          "Flow and CAD teams: script generation, run analysis, parameter search",
+          "Architects and leads: spec answers and change impact across blocks"
+        ]
+      },
+      {
+        "h2": "Your IP never leaves the building",
+        "paras": [
+          "RTL, netlists and process data are the company. We deploy on-premise or in your private cloud, next to the compute farm, with access mirroring your existing project permissions. Models are chosen per task and per sensitivity level, and nothing trains on your data without a decision you have made. This is AI Transformation designed for chip programs, with governance that stands up to customer security reviews."
+        ]
+      }
+    ],
+    "results_note": "Across our clients, verification and flow work sits squarely inside our typical results on speed and time saved when AI Transformation runs against real regressions rather than demos.",
+    "faq": [
+      {"q": "What does AI for semiconductor design and verification actually do?", "a": "The biggest near-term use is regression triage: grouping failing tests by signature, matching them to known bugs and suggesting a likely cause. Next come assertion and sequence generation from specs, and coverage closure support. TBC Twin builds these on your logs, bug history and coverage data, so verification engineers spend their time on real bugs rather than sorting failures."},
+      {"q": "Can AI write RTL code?", "a": "AI drafts competent SystemVerilog for well-specified blocks, state machines and glue logic, and it fixes lint and CDC findings quickly. It still needs a designer's review for micro-architecture choices, timing and power intent. TBC Twin pairs RTL generation with your lint, CDC and simulation checks, so drafts arrive pre-screened instead of adding review burden."},
+      {"q": "Is it safe to use AI with proprietary chip designs?", "a": "It is safe when the deployment matches the sensitivity of the data. TBC Twin runs models and agents on-premise or in your private cloud, next to your design data, with access tied to existing project permissions and full logging. RTL, netlists and process information stay inside your environment and are not used to train external models."},
+      {"q": "Can AI help tune EDA design flows?", "a": "Yes. Flow tuning is a search problem: many synthesis and place-and-route settings, expensive runs and results scattered across reports. Agents read timing, power and area reports, learn which knobs moved results on past runs and propose the next experiments. TBC Twin keeps the flow engineer approving each run, so license and compute time go where they matter."},
+      {"q": "How do engineers get reliable answers from long databooks?", "a": "Through retrieval over the actual documents, not a model's memory. TBC Twin indexes your databooks, IP specs and design notes, answers with the exact section quoted, and says plainly when the document does not cover the question. Version control matters too, so answers always come from the spec revision your project is using."}
+    ],
+    "related": ["ai-for-hardware", "ai-for-embedded-systems", "ai-for-rnd", "claude-aws-nvidia-partner", "ai-agents-development"],
+    "primary_keyword": "AI for semiconductor design and verification",
+    "secondary_keywords": ["AI regression triage", "AI for chip verification", "AI RTL generation", "AI for UVM testbench", "AI coverage closure", "AI EDA flow optimization", "AI databook assistant"]
+  },
+  {
+    "slug": "ai-for-hardware",
+    "kind": "domain",
+    "nav_label": "Hardware",
+    "title": "AI for Hardware Engineering Teams | TBC Twin",
+    "description": "AI for hardware engineering: schematic checks, BOM risk, datasheet comparisons, review packs and bring-up support, with your design files kept private.",
+    "kicker": "AI Transformation · Hardware",
+    "h1": "AI for hardware engineering, from schematic review to bring-up",
+    "lead": "Hardware engineers spend more time on datasheets, part shortages, design reviews and contract manufacturer questions than on design itself. TBC Twin brings AI for hardware engineering to that hidden workload, so schematics get checked earlier, BOM risks surface before release and bring-up issues get solved faster. Your design data stays under your control.",
+    "usecases_h2": "Hardware work that AI takes on today",
+    "usecases": [
+      {"title": "Schematic review against checklists", "text": "Check schematics and netlists against your design rules: pull-ups, decoupling, power sequencing, unconnected pins and reference designator conflicts, before the formal review."},
+      {"title": "BOM risk and alternates", "text": "Flag single-source, end-of-life and long-lead parts on the BOM, and propose form-fit-function alternates with the datasheet differences laid out."},
+      {"title": "Datasheet comparison tables", "text": "Compare candidate components on electrical limits, packages, thermal data and errata, in a table an engineer can sign off rather than assemble."},
+      {"title": "Design review preparation", "text": "Assemble review packs from schematics, layout notes, simulation results and open issues, then turn the meeting into an action list with owners."},
+      {"title": "Board bring-up support", "text": "Combine lab notes, test logs and the schematic to suggest likely causes when a new board fails to power up, enumerate or pass functional tests."},
+      {"title": "ECO drafting and impact", "text": "Draft engineering change orders with affected assemblies, documents and test procedures listed, so the change board reviews a complete package."},
+      {"title": "Manufacturer query responses", "text": "Answer DFM and technical queries from your contract manufacturer using drawings, fab notes and assembly specs, with the source shown for each answer."},
+      {"title": "Field return analysis", "text": "Cluster returned units by symptom, lot and revision, and link them to known issues, so failure analysis starts from patterns rather than single boards."}
+    ],
+    "sections": [
+      {
+        "h2": "The real bottleneck in AI for hardware engineering",
+        "paras": [
+          "Schematic capture, layout and simulation tools are mature. What slows a hardware program is everything around them: reading datasheets, chasing parts, reconciling BOM versions across PLM and ERP, writing review packs and answering the same manufacturer question twice. That work is text and tables spread across systems, which is exactly where AI performs best.",
+          "We connect agents to your PLM, component library, ticketing and document stores, and give them your design rules and checklists. They prepare, check and draft. Engineers decide, approve and sign the release. Each check runs on every revision pushed to PLM, and every finding links to the page, net or line item that triggered it."
+        ]
+      },
+      {
+        "h2": "Fewer respins, cleaner releases",
+        "paras": [
+          "Every respin costs a fab cycle, an assembly run and schedule nobody has. Catching a missing pull-up, a wrong footprint or an obsolete part one stage earlier is the cheapest gain in hardware. AI checks run on every revision, not only at the formal review, so problems surface while they are still cheap to fix."
+        ],
+        "bullets": [
+          "Schematic issues caught before layout starts",
+          "Lifecycle and supply risk visible at every BOM revision",
+          "Review packs ready before the meeting is booked",
+          "Bring-up knowledge captured instead of lost in notebooks",
+          "Change orders complete on first submission"
+        ]
+      },
+      {
+        "h2": "AI Transformation across the hardware organization",
+        "paras": [
+          "We start with a single product team and the checks it repeats most. Forward Deployed Engineers build the agents with your hardware leads, on infrastructure that keeps schematics and layout files private. As results hold, the same patterns extend to test engineering, NPI and supplier quality, inside a governed AI Transformation with clear ownership and measured gains."
+        ]
+      }
+    ],
+    "results_note": "Across our clients, review, documentation and part-research work is where our typical results on time saved and weekly adoption appear soonest.",
+    "faq": [
+      {"q": "What does AI for hardware engineering cover?", "a": "Mostly by taking over the reading and checking around design: datasheet research, schematic checklist review, BOM risk analysis, design review packs, change orders and manufacturer queries. TBC Twin connects agents to your PLM, component library and documents, so engineers get prepared material and early warnings while keeping full authority over design decisions and releases."},
+      {"q": "Can AI review a schematic?", "a": "AI checks a schematic or netlist against explicit rules very well: missing pull-ups or decoupling, unconnected pins, voltage mismatches between nets and parts, naming conflicts. It does not replace a senior engineer's judgment on architecture or signal integrity. TBC Twin encodes your own checklists, so the agent applies them on every revision and reviewers focus on design intent."},
+      {"q": "Can AI find alternate components for obsolete parts?", "a": "Yes. Agents compare the obsolete part's datasheet with candidates on pinout, package, electrical limits and temperature range, then list the differences that matter for your design. TBC Twin keeps a human sign-off on every substitution, and the comparison is stored with the change order, so the reasoning is still there when the next shortage hits."},
+      {"q": "Will our design files be exposed to public AI services?", "a": "Not with the setups we deploy. TBC Twin runs models and agents in your private cloud or on-premise, with access mirroring your PLM permissions and logging on every action. Schematics, layouts and manufacturing files remain inside your environment, and the choice of which model handles which data class is documented and stays yours."}
+    ],
+    "related": ["ai-for-semiconductor", "ai-for-embedded-systems", "ai-for-product-design", "ai-for-quality", "ai-for-rnd"],
+    "primary_keyword": "AI for hardware engineering",
+    "secondary_keywords": ["AI schematic review", "AI BOM risk analysis", "AI component obsolescence", "AI datasheet comparison", "AI for PCB design teams", "AI for electronics engineering", "AI for NPI"]
+  },
+  {
+    "slug": "ai-for-robotics",
+    "kind": "domain",
+    "nav_label": "Robotics & Physical AI",
+    "title": "AI for Robotics and Physical AI | TBC Twin",
+    "description": "AI for robotics and physical AI: data-driven safety verification for robots and swarms, from fleet logs to scenario tests and evidence you can audit.",
+    "kicker": "AI Transformation · Robotics & Physical AI",
+    "h1": "AI for robotics and physical AI, with safety you can show",
+    "lead": "Robots and swarms fail in the rare cases nobody scripted: a blocked aisle, an odd reflection, two units negotiating the same corridor. TBC Twin brings AI for robotics and physical AI that turns fleet logs and simulation into data-driven safety verification, plus help across the engineering routine. Your assessor sees evidence, not anecdotes.",
+    "usecases_h2": "From fleet data to verified behavior",
+    "usecases": [
+      {"title": "Scenario generation for simulation", "text": "Generate test scenarios from hazard analyses, incident reports and site maps, including the awkward combinations that hand-written test suites rarely reach."},
+      {"title": "Near-miss mining from fleet logs", "text": "Scan telemetry and rosbag recordings for hard stops, close passes and protective stops, then rank the events by severity for engineering review."},
+      {"title": "Swarm interaction testing", "text": "Stress multi-robot behavior for deadlocks, congestion, collisions and priority conflicts across traffic levels and layouts before going live on a new site."},
+      {"title": "Perception failure clustering", "text": "Group misdetections and tracking losses by lighting, surface, object class and sensor, so data collection and retraining target real gaps."},
+      {"title": "Operating envelope coverage", "text": "Map which conditions of the intended operating domain have been tested in simulation, on the test floor and in the field, and which remain open."},
+      {"title": "Safety requirement traceability", "text": "Link hazards, safety requirements, test scenarios and results, so every claim in the safety case points to evidence that can be rerun."},
+      {"title": "Field issue triage", "text": "Read service tickets, error codes and logs from deployed robots to separate hardware faults, software bugs and site conditions, with owners assigned."},
+      {"title": "Sim-to-real gap analysis", "text": "Compare simulated and recorded runs of the same scenario to show where the simulator is optimistic, so test results are weighted honestly."}
+    ],
+    "sections": [
+      {
+        "h2": "Data-driven safety verification for robots and swarms",
+        "paras": [
+          "Hand-written test cases cover what engineers imagined. Fleets meet what they did not. Data-driven verification closes that gap by mining real operations and simulation for the situations that matter, generating variations around them and measuring how the system behaves. For swarms, the telling failures live in interactions: two robots yielding to each other forever, queues forming at a charger, a formation breaking when a single unit drops out.",
+          "We set up the pipeline end to end: log ingestion, event detection, scenario generation, simulation runs and result analysis, with every finding traced back to the hazard it relates to. Engineers review clusters of behavior, not raw data. When an incident happens in the field, it becomes a new scenario family, and the regression suite grows with every site you open."
+        ]
+      },
+      {
+        "h2": "Evidence a safety assessor can follow",
+        "paras": [
+          "Standards such as ISO 10218 for industrial robots set expectations on risk reduction and validation, and customers increasingly ask how autonomous behavior was verified. AI does not sign the safety case. It makes the evidence behind it broader, reproducible and easier to audit, while your safety engineers keep the judgment."
+        ],
+        "bullets": [
+          "Hazards linked to scenarios, runs and outcomes",
+          "Coverage of the operating domain shown, gaps named",
+          "Regression suites rebuilt from real incidents",
+          "Reports in the structure your safety case already uses"
+        ]
+      },
+      {
+        "h2": "AI for robotics and physical AI beyond the safety case",
+        "paras": [
+          "Robotics teams also carry the routine of any engineering group, and AI Transformation has to reach it: code review, documentation, field support and customer questions. We bring AI to that work too, so the people who understand the robot spend their time on the robot. Deployment runs on your infrastructure, close to the data, and the AI Transformation is governed by an ISO/IEC 42001-ready management system."
+        ]
+      }
+    ],
+    "results_note": "Across our clients, the gains behind our typical results come from verification and field-support routine that AI absorbs, leaving engineers the judgment calls.",
+    "faq": [
+      {"q": "What is data-driven safety verification for robots?", "a": "It means using real fleet logs and large-scale simulation, not only hand-written test cases, to find and test the situations where a robot or swarm could behave unsafely. Events are mined from operations, turned into scenarios, varied and rerun. TBC Twin builds that pipeline and links each result back to your hazard analysis, so safety claims rest on evidence."},
+      {"q": "How do you test multi-robot swarms for safety?", "a": "Swarm failures come from interactions, so tests must vary traffic, layouts, priorities and the loss of individual units together. TBC Twin generates those combinations in simulation, detects deadlocks, near collisions and congestion automatically, and ranks results for engineering review. Incidents from live sites feed back into the scenario library, so a known failure pattern is never missed again."},
+      {"q": "Can AI help with robot safety standards like ISO 10218?", "a": "AI can help produce and organize the verification evidence such standards expect, keep hazards, requirements and tests traced, and draft reports in your safety case structure. It cannot certify compliance or replace your safety engineers. TBC Twin helps teams prepare, with people approving every claim and every piece of evidence kept reproducible."},
+      {"q": "Can AI for robotics and physical AI run on our own infrastructure?", "a": "It should, because fleet logs, maps and customer sites are both sensitive and large. TBC Twin deploys log processing, simulation orchestration and AI agents in your cloud account or on-premise, close to where the data already lives, with access controls matching your engineering permissions and a full record of what each agent did."}
+    ],
+    "related": ["ai-for-embedded-systems", "ai-for-automotive", "ai-for-rnd", "ai-for-quality", "claude-aws-nvidia-partner"],
+    "primary_keyword": "AI for robotics and physical AI",
+    "secondary_keywords": ["robot safety verification", "swarm robotics testing", "physical AI safety", "AI scenario generation for robots", "AMR fleet log analysis", "robotics simulation testing AI", "data-driven safety validation"]
+  },
+  {
+    "slug": "ai-for-rnd",
+    "kind": "domain",
+    "nav_label": "R&D",
+    "title": "AI for R&D Teams and Research Labs | TBC Twin",
+    "description": "AI for R&D teams: search past experiments, review literature and patents, draft reports and invention disclosures, every claim cited. Request a call.",
+    "kicker": "AI Transformation · R&D",
+    "h1": "AI for R&D teams that remembers every experiment you ran",
+    "lead": "R&D groups repeat experiments because the last result sits in a departed scientist's notebook, and literature reviews eat weeks before any bench work starts. TBC Twin brings AI for R&D teams that searches your own history first, reads the outside literature second and drafts the reports in between. Scientists keep the judgment; AI keeps the memory.",
+    "usecases_h2": "Where AI shortens the research cycle",
+    "usecases": [
+      {"title": "Search across past experiments", "text": "Ask what was tried, under which conditions and with what result, across electronic lab notebooks, test reports and old project folders, with sources linked."},
+      {"title": "Literature and patent review", "text": "Read papers and patent filings around a question, summarize methods and findings, and surface prior art that could block or shape an invention."},
+      {"title": "Experiment design support", "text": "Propose design-of-experiments plans from goals, constraints and past data, so fewer runs answer more questions and known dead ends are avoided."},
+      {"title": "Results analysis and reporting", "text": "Turn raw data and lab notes into draft technical reports with methods, results, limitations and next steps, in your house format."},
+      {"title": "Invention disclosure drafting", "text": "Prepare invention disclosures from notebooks and reports, with novelty points and related prior art, ready for your IP counsel to review."},
+      {"title": "Stage-gate review packs", "text": "Assemble gate decision packs with technical status, risks, open questions and market signals, so steering meetings decide rather than catch up."},
+      {"title": "Technology scouting briefs", "text": "Track new publications, startups and patent activity in chosen fields and send concise briefs to the teams who need them."},
+      {"title": "Funding proposal drafting", "text": "Draft grant and internal funding proposals from project plans and prior results, matched to the call's criteria and length limits."}
+    ],
+    "sections": [
+      {
+        "h2": "AI for R&D teams starts with your own knowledge",
+        "paras": [
+          "Most research organizations hold more answers than they realize, buried in notebooks, slide decks, instrument exports and project archives. The first step is a trusted knowledge base over that material, built with retrieval that cites the source and respects project access rights. Once scientists can ask the archive a question and trust the reply, duplicated experiments drop and onboarding gets shorter.",
+          "On top of that memory we add agents for literature review, analysis and drafting. Each shows its sources, separates what the data says from what the model infers, and leaves the conclusion to the researcher. Literature agents work only from sources you have licensed access to, track citations and keep a reading log, so reviews can be audited and repeated."
+        ]
+      },
+      {
+        "h2": "Rigor stays non-negotiable",
+        "paras": [
+          "Scientists are right to distrust tools that sound confident and cite nothing. We design for the opposite: answers that show their evidence and say when the evidence is thin. That discipline is what lets R&D leaders bring AI into stage-gate decisions and IP work without putting credibility at risk."
+        ],
+        "bullets": [
+          "Every claim linked to a notebook entry, dataset or paper",
+          "Clear marking of model inference versus measured data",
+          "Reproducible analysis scripts, not only prose summaries",
+          "Access rules that follow project confidentiality",
+          "No training on your data without your decision"
+        ]
+      },
+      {
+        "h2": "Running AI Transformation inside a research organization",
+        "paras": [
+          "R&D is never a single team. Chemistry, materials, electronics, software and clinical groups each work differently. We run AI Transformation as a portfolio: quick wins in reporting and search first, then deeper agents per discipline, all under one governance model. Capability building matters as much as the tools, so researchers learn to question, verify and extend the agents themselves."
+        ]
+      }
+    ],
+    "results_note": "Across our clients, research groups that put their own archives at the center of AI Transformation move steadily toward our typical results on adoption and time saved.",
+    "faq": [
+      {"q": "How does AI for R&D teams speed up research?", "a": "By removing the reading and writing that surrounds experiments: finding what was already tried, reviewing literature and patents, drafting experiment designs, analyzing results and writing reports and disclosures. TBC Twin builds this on a knowledge base of your own notebooks and reports, so the time saved goes back into experiments and decisions instead of searching and formatting."},
+      {"q": "Can AI search our electronic lab notebooks and old reports?", "a": "Yes. We index notebooks, reports, presentations and data exports into a retrieval system that answers with the original source linked and respects project-level access. TBC Twin also handles messy legacy archives, scanned reports included, because the most valuable history is often the oldest. Researchers see where each answer came from and can open the record directly."},
+      {"q": "Is AI reliable enough for scientific work?", "a": "It is reliable when built to show evidence and admit uncertainty. Our agents cite every source, separate measured results from model inference and keep analysis as rerunnable code. TBC Twin trains researchers to verify outputs as they would a junior colleague's work. Used this way, AI speeds up the cycle without lowering the standard of proof."},
+      {"q": "How do we protect R&D intellectual property when using AI?", "a": "Deploy models where your data lives, control access by project and log usage. TBC Twin sets up private cloud or on-premise deployments, applies confidentiality rules per program and documents which models may see which data classes. Invention disclosures and unpublished results stay inside your boundary, and nothing trains external models without your explicit decision."}
+    ],
+    "related": ["ai-for-product-design", "ai-for-semiconductor", "ai-for-robotics", "ai-for-hardware", "ai-center-of-excellence"],
+    "primary_keyword": "AI for R&D teams",
+    "secondary_keywords": ["AI for research and development", "AI literature review", "AI patent search", "AI electronic lab notebook search", "AI for invention disclosures", "AI for scientists", "AI knowledge management R&D"]
+  },
+  {
+    "slug": "ai-for-product-design",
+    "kind": "domain",
+    "nav_label": "Product Design",
+    "title": "AI for Product Design Teams | TBC Twin",
+    "description": "AI for product design teams: research synthesis, concept exploration, CMF boards, DFM checks and drawing review, with unreleased concepts kept private.",
+    "kicker": "AI Transformation · Product Design",
+    "h1": "AI for product design, from research insight to release drawings",
+    "lead": "Product designers juggle research notes, concept sketches, CMF choices, CAD reviews and endless stakeholder feedback. TBC Twin brings AI for product design to the parts of that work that slow every project: synthesizing research, exploring concepts, checking designs for manufacture and turning reviews into decisions. Designers keep the taste; AI clears the backlog.",
+    "usecases_h2": "AI inside the product design studio",
+    "usecases": [
+      {"title": "User research synthesis", "text": "Turn interview transcripts, field notes and survey comments into themes, jobs to be done and pain points, with quotes linked to each insight."},
+      {"title": "Concept exploration from the brief", "text": "Generate concept directions, mood references and variant sketches from the design brief, so the studio starts critique sooner and explores wider."},
+      {"title": "CMF option boards", "text": "Explore color, material and finish combinations against brand rules, cost targets and supplier capability, with notes on durability and process."},
+      {"title": "Competitor teardown summaries", "text": "Structure teardown photos, notes and spec sheets into comparisons of features, materials, assembly methods and likely cost drivers."},
+      {"title": "Design for manufacture checks", "text": "Review parts for draft angles, wall thickness, undercuts and tolerance risks against the chosen process before tooling quotes go out."},
+      {"title": "Drawing and GD&T review", "text": "Check release drawings for missing dimensions, inconsistent datums, title block errors and tolerances the supplier cannot hold."},
+      {"title": "Review feedback to decisions", "text": "Collect comments from design reviews, chat threads and marked-up files into a decision log with owners and open questions."},
+      {"title": "Product requirements drafting", "text": "Draft product requirement documents and design specifications from research, brief and engineering input, kept current as decisions change."}
+    ],
+    "sections": [
+      {
+        "h2": "Where AI for product design earns its place",
+        "paras": [
+          "Good design still comes from people who understand users, materials and form. What drags projects is the volume around that core: hours of research recordings, piles of review feedback, drawings that need checking, specifications that drift away from the CAD model. AI handles volume well. Given your brand rules, process constraints and past projects, it prepares material that designers react to instead of building from scratch.",
+          "We place agents at the handoffs where projects lose time: research to brief, concept to engineering, engineering to supplier. Each handoff gets a check and a summary, so less is lost between teams. A supplier question about a draft angle, for example, arrives with the original design intent and the review decision attached."
+        ]
+      },
+      {
+        "h2": "Protecting the work before launch",
+        "paras": [
+          "Unlaunched products are among the most sensitive assets a company holds. We deploy in your cloud or on-premise, keep concept work behind project permissions and write simple usage rules your design leads can apply. Rights and originality questions around generated imagery are settled in policy before they surface in a launch review."
+        ],
+        "bullets": [
+          "Unreleased concepts kept in your private environment",
+          "Generated imagery used for exploration, not as final artwork",
+          "Clear rules on which tools may see which projects",
+          "Design decisions recorded with their reasons"
+        ]
+      },
+      {
+        "h2": "AI Transformation for design and engineering together",
+        "paras": [
+          "Design teams adopt tools fast when the tools respect their craft. We run AI Transformation with designers and engineers side by side, building capability so the studio shapes its own agents. Results are measured on cycle time from brief to release and on rework after supplier feedback, the measures design leaders already watch."
+        ]
+      }
+    ],
+    "results_note": "Across our clients, design teams that bring AI Transformation to research, review and documentation work see gains in line with our typical results on time saved.",
+    "faq": [
+      {"q": "How is AI for product design used by studios today?", "a": "The strongest uses are research synthesis, concept exploration, CMF option boards, design-for-manufacture checks, drawing review and turning review feedback into decisions. TBC Twin builds these around your brand rules, processes and past projects, so outputs match how your studio actually works and designers spend more time on judgment and less on preparation."},
+      {"q": "Can AI check a part design for manufacturability?", "a": "Yes, for rule-based checks. Agents review geometry and drawings against your process rules for injection molding, sheet metal or machining: draft, wall thickness, undercuts, hole spacing and tolerances the supplier can hold. TBC Twin sets the rules with your design engineers, so the check reflects your suppliers and materials, and engineers decide what to change."},
+      {"q": "Will AI replace industrial designers?", "a": "No. AI generates options quickly, but deciding which option fits the user, the brand and the factory is the designer's job, and that is where the value sits. TBC Twin focuses AI on the preparation and checking work around design, which frees designers to spend more time on the decisions only they can make well."},
+      {"q": "How do we keep unreleased product designs confidential with AI?", "a": "Run AI inside your environment and restrict it by project. TBC Twin deploys models and agents in your private cloud or on-premise, applies the same project permissions your PLM and file stores use, and logs every request. Concepts, CAD files and research recordings stay within your boundary, and external services only see what your policy allows."}
+    ],
+    "related": ["ai-for-hardware", "ai-for-rnd", "ai-for-quality", "ai-for-fmcg", "ai-for-marketing"],
+    "primary_keyword": "AI for product design",
+    "secondary_keywords": ["AI for industrial design", "AI design research synthesis", "AI DFM check", "AI concept generation", "AI for CMF design", "AI drawing review GD&T", "AI for product development teams"]
+  },
+  {
+    "slug": "ai-for-quality",
+    "kind": "domain",
+    "nav_label": "Quality",
+    "title": "AI for Quality Engineering, QA and QC | TBC Twin",
+    "description": "AI for quality engineering: NCR triage, CAPA drafts, audit packs and test evidence checks, with approvals and audit trails kept intact. Request a call.",
+    "kicker": "AI Transformation · Quality",
+    "h1": "AI for quality engineering that closes findings, not just logs them",
+    "lead": "Quality teams carry the non-conformance backlog, the next audit, supplier corrective actions and the test evidence nobody assembled. TBC Twin brings AI for quality engineering to QA and QC work across manufacturing, engineering and projects: classifying NCRs, drafting CAPAs, preparing audits and checking evidence. Quality managers keep the authority; AI does the paperwork.",
+    "usecases_h2": "Quality work AI handles from intake to closure",
+    "usecases": [
+      {"title": "NCR intake and classification", "text": "Read non-conformance reports as they arrive, classify them by defect type, part, supplier and severity, and spot repeats of issues already closed."},
+      {"title": "CAPA and 8D drafting", "text": "Draft containment, root cause analysis and corrective actions from the NCR, process data and past cases, for the owner to challenge and complete."},
+      {"title": "Audit preparation packs", "text": "Map audit criteria to procedures, records and evidence, flag gaps ahead of time and assemble the pack for internal, customer or certification audits."},
+      {"title": "Finding trend analysis", "text": "Spot patterns across NCRs, complaints, audit findings and inspection results that point to a process or supplier problem nobody owns yet."},
+      {"title": "Supplier corrective action follow-up", "text": "Track supplier corrective action requests, review responses for weak root causes and draft follow-up questions before deadlines pass."},
+      {"title": "Inspection report review", "text": "Check inspection and test reports against drawings, specifications and inspection plans, flagging missing characteristics, wrong revisions and out-of-tolerance values."},
+      {"title": "Test evidence completeness", "text": "Confirm every requirement has a passing test with the right revision, signature and record, and list what is missing before release or handover."},
+      {"title": "Procedure updates after CAPA", "text": "Propose changes to procedures and work instructions after a corrective action, with edits marked and affected documents listed for document control."}
+    ],
+    "sections": [
+      {
+        "h2": "AI for quality engineering that auditors can follow",
+        "paras": [
+          "Quality systems run on records, so any AI inside them has to produce records too: what it read, what it proposed, who accepted it and when. We build agents that write into your eQMS or document control system as drafts, never as approved records, so the audit trail stays exactly as your procedures require. Whether your system follows ISO 9001, IATF 16949 or AS9100, the controls stay yours.",
+          "That design choice is what lets a quality manager say yes. AI shortens the work; the signature and the accountability do not move. Agents also respect document control: they cite the current revision of each procedure, flag obsolete forms still in use and never edit a controlled document directly."
+        ]
+      },
+      {
+        "h2": "From non-conformance to closure",
+        "paras": [
+          "Most quality backlogs grow because each NCR and CAPA demands reading, cross-referencing and writing that nobody has time for. AI takes the first pass on every case: it gathers process data, similar past cases and relevant procedures, then drafts the analysis. Engineers spend their time challenging the root cause rather than assembling the file."
+        ],
+        "bullets": [
+          "Repeat issues spotted at intake, not at management review",
+          "Root cause drafts that go past the operator-error default",
+          "Effectiveness checks scheduled and tracked",
+          "Lessons fed back into FMEAs and control plans"
+        ]
+      },
+      {
+        "h2": "Quality as a proving ground for AI Transformation",
+        "paras": [
+          "Quality sees every other department's problems, which makes it a natural place to measure AI Transformation. We connect quality agents to production, engineering and supplier data, track gains against your quality KPIs, and help you stand up an AI management system aligned with ISO/IEC 42001, so AI itself is governed with the same rigor as the products it touches."
+        ]
+      }
+    ],
+    "results_note": "Across our clients, record-heavy quality work such as NCRs, CAPAs and audit packs is where our typical results on coverage and time saved come through clearly.",
+    "faq": [
+      {"q": "How does AI for quality engineering help with NCRs and CAPAs?", "a": "AI reads each non-conformance, classifies it, finds similar past cases and drafts containment, root cause and corrective action proposals from process data and procedures. Engineers review, challenge and approve. TBC Twin connects this to your eQMS as drafts only, so approval steps and audit trails stay exactly as your procedures define them."},
+      {"q": "Can AI prepare us for an ISO 9001 or IATF 16949 audit?", "a": "It can carry much of the preparation: mapping requirements to your procedures and records, finding missing or outdated evidence and assembling audit packs. It cannot certify you or stand in for an auditor's judgment. TBC Twin helps quality teams prepare thoroughly, so the audit tests a well-organized system rather than a last-minute search for documents."},
+      {"q": "Is AI output acceptable as a quality record?", "a": "Only after a responsible person reviews and approves it, which is how we design it. Agents create drafts with their sources listed; your procedures decide who signs. TBC Twin keeps a log of every AI proposal and every human decision, so an auditor can see what the tool contributed and who was accountable for the final record."},
+      {"q": "Can AI check test evidence before release or handover?", "a": "Yes. Agents compare requirements, inspection plans and test records to confirm each item has a passing result at the right revision, with the right signatures. Gaps come back as a list with owners. TBC Twin applies this to product releases, project handovers and customer submissions, where missing evidence is otherwise found too late."}
+    ],
+    "related": ["ai-for-project-management", "ai-for-construction", "ai-for-automotive", "ai-for-hardware", "iso-42001-ai-governance"],
+    "primary_keyword": "AI for quality engineering",
+    "secondary_keywords": ["AI for QA and QC", "AI non-conformance management", "AI CAPA", "AI audit preparation", "AI for quality management systems", "AI test evidence review", "AI supplier quality"]
+  },
+  {
+    "slug": "ai-for-project-management",
+    "kind": "domain",
+    "nav_label": "Project Management",
+    "title": "AI for Project Management and the PMO | TBC Twin",
+    "description": "AI for project management and the PMO: status reports, schedule health checks, risk registers and action tracking drafted from your real project data.",
+    "kicker": "AI Transformation · Project Management",
+    "h1": "AI for project management that tells the truth about the schedule",
+    "lead": "PMOs spend their week collecting updates, reformatting status reports and chasing risk owners, while the schedule quietly slips. TBC Twin brings AI for project management that reads the schedule, risk register and meeting notes, drafts the reporting and flags what needs a decision. Project managers manage again, and sponsors see problems earlier.",
+    "usecases_h2": "PMO work AI takes off the desk",
+    "usecases": [
+      {"title": "Status reports from source data", "text": "Draft weekly status and steering committee reports from the schedule, cost data, risk register and team updates, in your template and tone."},
+      {"title": "Schedule health checks", "text": "Scan Primavera or MS Project schedules for open ends, hard constraints, negative float and missing logic, with a fix list for the planner."},
+      {"title": "Risk register review", "text": "Find stale risks, vague descriptions, missing owners and mitigations that never moved, and suggest new risks from issues and minutes."},
+      {"title": "Minutes to action tracking", "text": "Turn meeting recordings and notes into decisions, actions, owners and due dates, then chase overdue items with a polite reminder."},
+      {"title": "Change request impact notes", "text": "Assess a proposed change against scope, schedule, cost and risk, and draft the impact note the change board needs to decide."},
+      {"title": "Portfolio roll-up for sponsors", "text": "Combine project reports into a portfolio view that shows trends, red flags and resource conflicts instead of a stack of slides."},
+      {"title": "Lessons learned search", "text": "Ask what went wrong on similar past projects and get lessons, root causes and fixes from closure reports and retrospectives."},
+      {"title": "Delay narrative drafting", "text": "Compare baseline and current schedules to explain where time was lost, which activities drove it and what recovery options exist."}
+    ],
+    "sections": [
+      {
+        "h2": "Why the PMO is busy but blind",
+        "paras": [
+          "In many organizations the PMO has become a reporting factory. Project managers spend hours pulling numbers from the schedule, the cost system and spreadsheets, then rewriting the same story for different audiences. By the time the report reaches the sponsor, it describes last week. AI changes the economics: reports draft themselves from source data, so people spend their time on the exceptions.",
+          "The second gain is honesty. An agent that reads every activity and every risk does not soften a slipping milestone or forget the risk nobody wanted to raise. Leaders get earlier warnings, and project managers get backing for difficult conversations."
+        ]
+      },
+      {
+        "h2": "AI for project management, wired into your real tools",
+        "paras": [
+          "We connect agents to the systems where project data already lives, with read access by default and write access only where you approve it. No new platform is required. The PMO keeps its templates, its cadence and its governance; the assembly work disappears."
+        ],
+        "bullets": [
+          "Schedules in Primavera, MS Project and similar planning tools",
+          "Work tracking in Jira, Azure DevOps, Asana and others",
+          "Risk and issue logs in spreadsheets or PPM systems",
+          "Meeting notes, email threads and collaboration channels",
+          "Cost data from ERP and project controls systems"
+        ]
+      },
+      {
+        "h2": "Starting AI Transformation from the PMO",
+        "paras": [
+          "The PMO sees every project, which makes it an ideal starting point for a wider AI Transformation. We begin with reporting and schedule checks, measure the hours returned to project managers, then extend to risk, change control and portfolio decisions. Each use case is tied to a measured gain and run under clear governance, so leadership can scale it with confidence."
+        ]
+      }
+    ],
+    "results_note": "Across our clients, reporting and coordination work like this reaches our typical results on weekly adoption early, because every project manager feels the hours come back.",
+    "faq": [
+      {"q": "What can AI for project management do for a PMO?", "a": "It removes the assembly work: collecting updates, drafting status and steering reports, cleaning risk registers, turning meetings into actions and rolling projects into a portfolio view. TBC Twin connects agents to your schedules, trackers and documents, so project managers review drafts and handle exceptions instead of compiling information that already exists elsewhere."},
+      {"q": "Can AI analyze a Primavera or MS Project schedule?", "a": "Yes. Agents read the schedule export and check logic, constraints, float, open ends and progress against the baseline, then explain the critical path and the drivers of delay in plain language. TBC Twin sets the checks to your own planning standards, so planners get a precise fix list rather than a generic score."},
+      {"q": "Can AI keep our risk register up to date?", "a": "It can keep the register honest. Agents flag risks with no owner, no mitigation progress or no review date, and propose new risks from issues, change requests and meeting notes. Owners still decide. TBC Twin turns the register into a live tool for steering decisions rather than a document refreshed the night before the board meeting."},
+      {"q": "Will AI-generated status reports be accurate?", "a": "They are as accurate as the source data, and more consistent than manual reports. Each statement links back to the schedule, cost record or update it came from, and project managers approve before anything reaches sponsors. TBC Twin also flags conflicts between sources, which often reveals problems that manual reporting smooths over."}
+    ],
+    "related": ["ai-for-construction", "ai-for-quality", "ai-for-consulting-firms", "ai-transformation", "ai-center-of-excellence"],
+    "primary_keyword": "AI for project management",
+    "secondary_keywords": ["AI for PMO", "AI project status reports", "AI schedule analysis", "AI risk register", "AI for project controls", "AI meeting minutes to actions", "AI portfolio management reporting"]
+  },
+  {
+    "slug": "ai-for-construction",
+    "kind": "domain",
+    "nav_label": "Construction",
+    "title": "AI for Construction: Takeoff, BOQ and RFIs | TBC Twin",
+    "description": "AI for construction: drawings to quantities, BOQs, material take-off, 3D models and tender RFIs, with every number traced to its sheet. Request a call.",
+    "kicker": "AI Transformation · Construction",
+    "h1": "AI for construction: drawings to quantities, BOQs and RFIs",
+    "lead": "Tender periods are short, drawing sets are incomplete and every addendum means measuring again. TBC Twin brings AI for construction to the estimating and tender desk: it reads drawings, measures quantities, drafts the bill of quantities, builds 3D models from 2D sets and writes the tender queries. Every number traces back to the sheet it came from.",
+    "usecases_h2": "What AI does on the tender and estimating desk",
+    "usecases": [
+      {"title": "Drawings to quantities", "text": "Measure concrete, formwork, reinforcement, masonry, finishes, doors and windows from DWG, DXF and PDF sheets, each quantity linked to its sheet, grid and element."},
+      {"title": "Bill of quantities drafting", "text": "Write BOQ items, descriptions and units to NRM, CESMM, POMI or your own method of measurement, ready for the estimator to price."},
+      {"title": "Material take-off for procurement", "text": "Turn measured quantities into material take-off lists by trade, size and specification, so buyers and subcontractors work from the same numbers."},
+      {"title": "3D models from 2D drawings", "text": "Build structural and architectural 3D models from CAD sets, exported to IFC or Revit, to check geometry, levels and clashes before pricing."},
+      {"title": "Tender queries and RFIs", "text": "Draft each query with the conflicting documents cited, the assumption taken meanwhile and what changes in cost or time if the answer differs."},
+      {"title": "Cross-document consistency check", "text": "Compare drawings, schedules, specifications and the BOQ for contradictions, such as a door type, slab thickness or finish that changes between documents."},
+      {"title": "Addendum and revision impact", "text": "Compare revised drawings with the previous issue, list every change, and show which quantities, BOQ items and open queries it affects."},
+      {"title": "Reinforcement and bar schedules", "text": "Read structural details and notes on cover, laps and bar sizes to prepare reinforcement quantities and bar bending schedule drafts for checking."}
+    ],
+    "sections": [
+      {
+        "h2": "AI for construction that measures with evidence",
+        "paras": [
+          "Estimators do not trust a quantity they cannot check, and they are right. So our approach starts from evidence. Every measured item carries its source: the drawing number and revision, the layer or detail, the grid line, the element. A quantity surveyor can move from a BOQ line straight back to the geometry that produced it. When drawings disagree or information is missing, the system raises a query instead of guessing.",
+          "That changes the review. The QS no longer re-measures from scratch to test a figure; they sample, read the assumptions log and focus on the items with the largest cost exposure. Professional judgment stays where it belongs, and the hours of counting go away."
+        ]
+      },
+      {
+        "h2": "From tender documents to a priced position",
+        "paras": [
+          "A tender lands as a mix of PDF and DWG drawings, specifications, door and finish schedules, a draft BOQ and pages of contract conditions. Our agents read the whole package, sort sheets by discipline and revision, and produce the outputs your team needs to price, qualify and submit the bid."
+        ],
+        "bullets": [
+          "Measured quantities by trade, element and level",
+          "Draft BOQ in your format and measurement standard",
+          "Material take-off lists for procurement and subcontract packages",
+          "3D model in IFC or Revit for coordination and checks",
+          "Query and RFI register with assumptions and cost sensitivity",
+          "Consistency report across drawings, schedules, specs and BOQ"
+        ]
+      },
+      {
+        "h2": "Built for contractors, cost consultants and developers",
+        "paras": [
+          "Contractors use it to bid more tenders with the same estimating team and to qualify risk before submission. Cost consultants use it to prepare and check BOQs and to review contractor claims for measurement errors. Developers use it to test a design package against the brochure, the budget and what was sold before the contract is signed. Each group gets the same discipline: quantities with sources, queries with consequences.",
+          "This is AI Transformation of the commercial side of construction, delivered by Forward Deployed Engineers who sit with your QS and BIM teams, tune the rules to your projects and hand the method over. Tender documents stay confidential, in your cloud or on-premise, and the AI Transformation is measured on tenders submitted, review hours and errors caught before award."
+        ]
+      }
+    ],
+    "results_note": "Across our clients, measuring, drafting and checking work like takeoff, BOQs and RFIs is where AI moves fastest toward our typical results on time saved and speed.",
+    "faq": [
+      {"q": "Can AI for construction do quantity takeoff from drawings?", "a": "Yes, from DWG, DXF and good-quality PDF drawings. AI reads the geometry, layers, schedules and notes, measures elements by trade and links each quantity to its sheet, grid and element so it can be checked. TBC Twin pairs the automated takeoff with a quantity surveyor's review and a log of every assumption, so the result is fit for pricing."},
+      {"q": "How accurate is an AI-generated bill of quantities?", "a": "Accuracy depends first on the drawings: missing details and conflicts limit any method, human or machine. What AI adds is completeness and traceability, because every item points to its source and every gap becomes a query. TBC Twin sets up checks against independent measures and focuses QS review on high-value items, so you know where confidence is high and where it is not."},
+      {"q": "Can AI create a 3D BIM model from 2D CAD drawings?", "a": "Yes. AI reads plans, sections and schedules to build structural and architectural elements with levels, grids and sizes, then exports to IFC or Revit for coordination, clash checks and quantities. TBC Twin verifies the model against the drawings and lists every place where the 2D set was ambiguous, and those points feed straight into tender queries."},
+      {"q": "How does AI help with tender queries and RFIs?", "a": "It finds conflicts and gaps across drawings, specifications, schedules and the BOQ, then drafts each query with the documents cited, the assumption taken while waiting for an answer and the cost or time impact if the answer differs. TBC Twin merges duplicates and keeps a register, so the consultant receives clear questions that can actually be answered."},
+      {"q": "Which measurement standards can an AI-drafted BOQ follow?", "a": "Any written method of measurement can be encoded, including NRM, CESMM, POMI or the client's own rules and item library. Item descriptions, units and grouping follow the chosen method, and preambles are respected. TBC Twin configures the rules with your quantity surveyors, so the output reads like your own team's bill rather than a generic list."},
+      {"q": "Will AI replace quantity surveyors and estimators?", "a": "No. AI takes over counting, measuring and first drafts, which absorb much of any tender period. Pricing judgment, risk assessment, commercial strategy and the conversation with the client remain professional work. TBC Twin aims to let the same estimating team bid more tenders with better-qualified risk, and the people using it every day become more valuable, not less."}
+    ],
+    "related": ["ai-for-project-management", "ai-for-quality", "forward-deployed-engineers", "ai-transformation-gulf", "ai-transformation-saudi-arabia"],
+    "primary_keyword": "AI for construction",
+    "secondary_keywords": ["AI quantity takeoff", "AI bill of quantities", "AI material take-off", "2D drawings to 3D BIM model", "AI for tender RFIs", "construction estimating AI", "AI for quantity surveyors", "BOQ automation"]
+  }
+]

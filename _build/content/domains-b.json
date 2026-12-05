@@ -1,0 +1,1128 @@
+[
+  {
+    "slug": "ai-for-fmcg",
+    "kind": "domain",
+    "nav_label": "FMCG",
+    "title": "AI for FMCG: Demand, Trade and Retail | TBC Twin",
+    "description": "AI for FMCG teams: demand review packs, trade promotion evaluation, distributor claim checks and retail execution audits on your own data. Request a call.",
+    "kicker": "AI Transformation · FMCG",
+    "h1": "AI for FMCG that keeps forecasts, promos and shelves in step",
+    "lead": "AI for FMCG works when it sits inside the weekly rhythm: the S&OP cycle, the promo calendar, the distributor claim queue and the store visit. TBC Twin builds agents that read your sell-in, sell-out and trade spend data, draft the analysis your planners and key account managers write by hand today, and leave the decision with them.",
+    "usecases_h2": "Where AI earns its place in consumer goods",
+    "usecases": [
+      {
+        "title": "Demand review pack drafting",
+        "text": "Pulls shipments, sell-out, open orders and promo flags into the pre-read for the demand review, with every forecast change explained by SKU and channel."
+      },
+      {
+        "title": "Trade promotion post-evaluation",
+        "text": "Compares baseline against actual uplift for each promotion, separates cannibalization and forward buying, and writes a plain verdict the key account manager can take to the buyer."
+      },
+      {
+        "title": "Distributor claim validation",
+        "text": "Checks claims for off-invoice discounts, display fees and free goods against agreed terms, flagging duplicates and missing proof before customer finance pays."
+      },
+      {
+        "title": "Retail execution photo audits",
+        "text": "Reads merchandiser photos and visit reports for share of shelf, planogram compliance, out-of-stocks and price tags, then routes gaps to the right field supervisor."
+      },
+      {
+        "title": "Category review storytelling",
+        "text": "Turns retailer EPOS and panel data into the category review deck: growth drivers, range gaps, delisting candidates and the case for your proposed assortment."
+      },
+      {
+        "title": "Joint business plan follow-up",
+        "text": "Tracks each joint business plan commitment against delivery, so the account team enters the quarterly review knowing what the retailer still owes and what you owe."
+      },
+      {
+        "title": "New product launch readiness",
+        "text": "Checks artwork approvals, listing forms, price files, barcodes and first-order allocations across customers, and shows which launch gates are still open."
+      },
+      {
+        "title": "Master data clean-up",
+        "text": "Finds conflicting pack sizes, case configurations and hierarchy errors across ERP, the planning tool and customer item files before they break a forecast or an invoice."
+      }
+    ],
+    "sections": [
+      {
+        "h2": "AI for FMCG starts with the S&OP calendar, not a pilot",
+        "paras": [
+          "Consumer goods companies run on a fixed cadence. Demand review, supply review, pre-S&OP and the executive meeting happen every month whether the data is ready or not. Our AI Transformation work maps that calendar first, then places agents where analysts lose the most hours: reconciling sell-in with sell-out, chasing promo inputs from sales, and rebuilding the same consensus forecast slides.",
+          "We connect to the systems you already run, whether that is SAP, a planning suite, a trade promotion management tool or a shared drive full of Excel files. Nothing replaces the planner's judgment. The agent prepares, explains and flags; the planner decides and signs off."
+        ],
+        "bullets": [
+          "Forecast bias and accuracy commentary by brand and channel",
+          "Promo calendar checks against capacity and stock cover",
+          "Exception lists for slow movers and near-expiry stock",
+          "Short executive S&OP summaries"
+        ]
+      },
+      {
+        "h2": "Trade spend, distributors and the last meter to the shelf",
+        "paras": [
+          "Trade investment is one of the largest lines in a consumer goods P&L, and one of the least explained. Claims arrive late, in different formats, from many distributors. Promotions are judged on gut feel because the post-evaluation never gets done. AI reads every claim and every promotion with the same discipline, so finance and sales argue about decisions, not data.",
+          "In traditional trade markets, where distributors and van sales serve thousands of small outlets, field data is thin and patchy. Agents read route reports, order photos and secondary sales files to show coverage gaps, numeric distribution and outlets that stopped ordering. Area sales managers get a short list each Monday instead of a dashboard nobody opens."
+        ]
+      },
+      {
+        "h2": "How we roll it out across commercial and supply teams",
+        "paras": [
+          "We start with a small set of use cases that touch money every week: claims, promo evaluation and demand review preparation. Forward Deployed Engineers sit with planners, key account managers and customer finance to build them on real data. Each use case is tied to a measurable gain through our ROI engine, and the AI Transformation then widens to category, trade marketing and customer service."
+        ],
+        "bullets": [
+          "Demand planners and S&OP leads",
+          "Key account and category managers",
+          "Trade marketing and revenue growth management",
+          "Customer finance and claims teams",
+          "Field sales and merchandising supervisors"
+        ]
+      }
+    ],
+    "results_note": "Consumer goods teams follow the same path as the rest of our clients, toward the typical results we report: high weekly adoption, broad coverage of each team's work, and time saved that grows as agents climb the autonomy levels.",
+    "faq": [
+      {
+        "q": "How is AI used in FMCG demand planning?",
+        "a": "AI reads shipments, sell-out, promotions and open orders, then drafts the forecast commentary and exception list for the demand review. Planners still own the number. TBC Twin builds these agents on your own data and planning tools, so each forecast change comes with a written reason that sales, supply and finance can challenge in the meeting."
+      },
+      {
+        "q": "Can AI check distributor claims and trade spend?",
+        "a": "Yes. An agent compares each claim with the agreed trade terms, promotion calendar and invoices, then flags duplicates, missing proof and amounts above the agreement. Finance keeps approval rights. TBC Twin sets up the rules with your customer finance team so the checks match how your company actually pays distributors and retailers."
+      },
+      {
+        "q": "Where should an FMCG company start with AI?",
+        "a": "Start where money and time leak every week: promotion post-evaluation, claim validation and demand review preparation. These have clean enough data and clear owners. TBC Twin runs a short discovery with commercial and supply teams, ranks the use cases by measurable gain, and ships the first agents with your people rather than in a separate lab."
+      },
+      {
+        "q": "Does AI for FMCG work with SAP and Excel-based planning?",
+        "a": "It works with both. Many consumer goods teams run SAP or another ERP for orders and invoices, a planning tool for forecasts, and Excel for everything in between. TBC Twin connects agents to those sources as they are, on cloud or on-premise, and keeps your data inside your own environment."
+      },
+      {
+        "q": "How do you get field sales teams to actually use AI?",
+        "a": "Field teams adopt tools that save them time on Monday morning. We build around their existing routines: route plans, visit reports and account reviews. TBC Twin trains people on their own accounts and outlets, measures weekly use per team, and keeps adjusting the agents until the change shows in how the team sells, not in a slide."
+      }
+    ],
+    "related": [
+      "ai-for-food-and-beverage",
+      "ai-for-sales",
+      "ai-for-marketing",
+      "ai-transformation",
+      "forward-deployed-engineers"
+    ],
+    "primary_keyword": "AI for FMCG",
+    "secondary_keywords": [
+      "AI for consumer goods",
+      "AI demand planning FMCG",
+      "trade promotion optimization AI",
+      "AI retail execution",
+      "AI for category management",
+      "distributor claims automation",
+      "AI for S&OP"
+    ]
+  },
+  {
+    "slug": "ai-for-food-and-beverage",
+    "kind": "domain",
+    "nav_label": "Food & Beverage",
+    "title": "AI for Food and Beverage Companies | TBC Twin",
+    "description": "AI for food and beverage companies: HACCP records, specs and allergens, supplier certificates, recipe costing and outlet SOP answers in Arabic and English.",
+    "kicker": "AI Transformation · Food and Beverage",
+    "h1": "AI for food and beverage, from spec sheet to service",
+    "lead": "AI for food and beverage has to respect two things: food safety and the speed of operations. TBC Twin builds AI that keeps HACCP records, recipes, specifications and supplier files in order, answers your teams' questions with the source attached, and gives plant and outlet managers back the hours they lose to paperwork.",
+    "usecases_h2": "What our AI handles in food and beverage operations",
+    "usecases": [
+      {
+        "title": "Specification and allergen checks",
+        "text": "Compares recipes, raw material specs and supplier declarations, then flags allergen gaps, missing certificates and label claims the formulation no longer supports."
+      },
+      {
+        "title": "HACCP and food safety records",
+        "text": "Reads temperature logs, CCP monitoring sheets and corrective action records, spots gaps and late entries, and drafts the summary your food safety lead reviews before an audit."
+      },
+      {
+        "title": "Supplier approval and certificates",
+        "text": "Tracks supplier questionnaires, audit reports, halal and food safety certificates with their expiry dates, and chases renewals before a lapsed certificate stops a delivery."
+      },
+      {
+        "title": "Recipe costing and batch scaling",
+        "text": "Builds recipe costs from current purchase prices and yields, scales batches for central kitchens, and shows which menu items lost margin after the last price change."
+      },
+      {
+        "title": "Customer complaint investigation",
+        "text": "Groups complaints by product, batch and outlet, links them to production and delivery records, and drafts the root-cause report for quality and operations to confirm."
+      },
+      {
+        "title": "Answers for shift managers",
+        "text": "Gives shift managers instant answers from SOPs, cleaning schedules and brand standards, in Arabic or English, with the exact page each answer came from."
+      },
+      {
+        "title": "Menu and range engineering",
+        "text": "Reads POS sales, waste and food cost data to show the stars, puzzles and dead weight on each menu, by outlet and daypart."
+      },
+      {
+        "title": "Audit preparation packs",
+        "text": "Assembles what an auditor will ask for, from pest control reports to traceability exercises, and lists what is missing well before the visit."
+      }
+    ],
+    "sections": [
+      {
+        "h2": "Food safety paperwork that is complete before the auditor asks",
+        "paras": [
+          "Every food business carries a heavy document load: HACCP plans, prerequisite programs, specifications, traceability records, supplier approvals and training files. Most of it lives in binders, shared folders and handheld apps that do not talk to each other. Gaps appear only when an auditor or a customer asks. AI reads all of it continuously and tells the quality team what is missing this week, not on audit day.",
+          "We build these agents around the schemes you are audited against, such as HACCP-based plans and ISO 22000, and around your customers' own codes of practice. The agent never signs off a record. It finds, sorts and drafts, and your food safety team keeps the authority to approve."
+        ]
+      },
+      {
+        "h2": "AI for food and beverage, from the central kitchen to the outlet floor",
+        "paras": [
+          "Restaurant groups, caterers and manufacturers share one pain: knowledge stuck with a few experienced people. The head chef knows the true yield of a dish. The plant manager knows why a line stops. The QA supervisor knows which supplier sends short-dated stock. Our AI Transformation work turns that knowledge into trusted answers any shift can use, on a tablet in the kitchen or a phone on the line."
+        ],
+        "bullets": [
+          "Food manufacturers and co-packers",
+          "Restaurant, café and quick-service groups",
+          "Hotel and contract catering kitchens",
+          "Central production units and commissaries",
+          "Beverage bottlers and dairy processors"
+        ]
+      },
+      {
+        "h2": "AI Transformation for F&B, rolled out shift by shift",
+        "paras": [
+          "We do not ask kitchen teams to change how they work for a tool. Forward Deployed Engineers spend time in the plant and the outlet, pick the tasks that waste the most minutes per shift, and build agents that fit the existing routine. Results are tracked per use case, so operations directors see which outlets and lines gain the most and where to expand next."
+        ]
+      }
+    ],
+    "results_note": "Food and beverage rollouts are measured against the same typical results we report across our clients, with time saved per shift tracked use case by use case.",
+    "faq": [
+      {
+        "q": "How can AI help with food safety compliance?",
+        "a": "AI reads HACCP monitoring records, supplier certificates, specifications and corrective actions, then shows gaps, late entries and expiring documents before an audit. It drafts summaries but never approves a record. TBC Twin configures these checks around your audit schemes and customer requirements, so your food safety team spends its time fixing problems instead of searching for paperwork."
+      },
+      {
+        "q": "Can AI manage recipes, specifications and allergen information?",
+        "a": "Yes. AI compares each recipe with raw material specifications and supplier declarations, so allergen statements and label claims stay consistent when a formulation or supplier changes. It flags conflicts for your technical team to resolve. TBC Twin connects this to the systems you use for recipes and product information, spreadsheets included."
+      },
+      {
+        "q": "Is AI for food and beverage useful for restaurant groups, not just factories?",
+        "a": "It is. Restaurant and catering groups use AI for recipe costing, menu engineering, SOP answers for shift managers and complaint analysis across outlets, and the same food safety records apply. TBC Twin builds for multi-site operations where brand standards must hold in every kitchen, whatever the shift or the experience of the crew."
+      },
+      {
+        "q": "Does the AI work in Arabic and English for kitchen and plant staff?",
+        "a": "Yes. Staff can ask questions in Arabic or English and get answers drawn from your own SOPs, specifications and brand standards, with the source page shown. TBC Twin tests the answers with your supervisors before rollout, so the wording matches how your teams actually talk on the line and in the kitchen."
+      },
+      {
+        "q": "How soon does AI show results in an F&B business?",
+        "a": "The first agents usually target tasks with a weekly rhythm, such as audit preparation, supplier certificate tracking and recipe costing, so gains show up early as hours saved. TBC Twin ties every use case to a measured gain, then extends the AI Transformation to more sites and teams once the first ones prove themselves."
+      }
+    ],
+    "related": [
+      "ai-for-fmcg",
+      "ai-for-quality",
+      "iso-42001-ai-governance",
+      "ai-transformation",
+      "ai-transformation-gulf"
+    ],
+    "primary_keyword": "AI for food and beverage",
+    "secondary_keywords": [
+      "AI for food safety",
+      "AI for HACCP documentation",
+      "AI for restaurants",
+      "AI recipe management",
+      "AI for food manufacturing",
+      "AI for F&B operations",
+      "allergen management AI"
+    ]
+  },
+  {
+    "slug": "ai-for-legal",
+    "kind": "domain",
+    "nav_label": "Legal",
+    "title": "AI for Legal Teams: Arabic and English | TBC Twin",
+    "description": "AI for legal teams: Arabic and English legal research with cited evidence, case reasoning, drafting and contract review, deployed inside your environment.",
+    "kicker": "AI Transformation · Legal",
+    "h1": "AI for legal teams that shows its sources, in Arabic and English",
+    "lead": "AI for legal teams is only useful if every answer can be traced to a provision, a judgment or a clause. TBC Twin builds legal AI that researches Arabic and English sources with the evidence attached, reasons through the facts of a matter, and drafts and reviews documents for lawyers who stay in charge of the advice.",
+    "usecases_h2": "Legal work our AI takes on, with evidence",
+    "usecases": [
+      {
+        "title": "Arabic legal research with citations",
+        "text": "Searches laws, executive regulations, ministerial decisions and court judgments in Arabic, returning the exact article or paragraph relied on so a lawyer can verify it fast."
+      },
+      {
+        "title": "Case reasoning and issue mapping",
+        "text": "Breaks a file into facts, issues, applicable rules and counterarguments, separating what is established from what still needs evidence or a client instruction."
+      },
+      {
+        "title": "Contract review against your playbook",
+        "text": "Reviews contracts clause by clause against your positions on liability caps, indemnities, termination, governing law and dispute resolution, and proposes redlines with reasons."
+      },
+      {
+        "title": "First drafts in your house style",
+        "text": "Drafts memos, legal opinions, notices, powers of attorney and agreements from your own precedents, in Arabic, English or bilingual side-by-side format."
+      },
+      {
+        "title": "Bilingual consistency checks",
+        "text": "Compares the Arabic and English versions of the same contract and flags clauses where the translation changes the obligation, the deadline or the party bound."
+      },
+      {
+        "title": "Litigation file and memorandum preparation",
+        "text": "Builds chronologies from correspondence, minutes and exhibits, and drafts the skeleton of a statement of claim or defense memorandum for the responsible lawyer to complete."
+      },
+      {
+        "title": "In-house legal request triage",
+        "text": "Reads requests from business teams, answers routine questions from approved guidance, and routes the rest to the right counsel with the key facts summarized."
+      },
+      {
+        "title": "Obligations and renewal tracking",
+        "text": "Extracts notice periods, renewal dates, exclusivity, change-of-control and reporting duties across the contract portfolio, and alerts owners before a deadline passes."
+      }
+    ],
+    "sections": [
+      {
+        "h2": "Why most AI for legal teams fails in Arabic, and how we build it differently",
+        "paras": [
+          "Legal Arabic is not a translation of legal English. Statutes, executive regulations and judgments use precise terms, and the same concept can be phrased differently across jurisdictions, courts and decades. Generic tools translate the question, search English material and translate back. The result reads well and cites nothing a lawyer can check. That is not research; it is exposure.",
+          "We build legal AI on trusted retrieval over the sources your team actually relies on: official gazettes, codified laws, regulations, published judgments, your internal opinions and your precedent bank. Every answer cites the article, paragraph or clause it rests on, and says plainly when the sources do not answer the question. Lawyers read the evidence, not just the conclusion."
+        ],
+        "bullets": [
+          "Answers grounded only in your approved sources",
+          "The exact article, judgment or clause cited for each point",
+          "A clear flag when sources are silent or conflict",
+          "Arabic, English and bilingual output",
+          "Access rights that follow matter and team permissions"
+        ]
+      },
+      {
+        "h2": "From research to the signed document",
+        "paras": [
+          "Legal work moves in a chain: understand the facts, find the rule, reason through the issues, draft, review, negotiate. AI helps at each link, but only if it keeps the chain intact. Our agents carry the file context from one step to the next, so the research memo informs the draft and the review comments reflect your playbook, not a generic checklist.",
+          "For in-house legal departments, the heaviest load is volume: NDAs, supplier agreements, distribution and agency contracts, employment documents and a steady stream of questions from sales, procurement and HR. AI clears the routine work against approved positions, escalates unusual clauses, and keeps the general counsel's team on matters that need judgment."
+        ]
+      },
+      {
+        "h2": "Confidentiality, control and an AI Transformation lawyers trust",
+        "paras": [
+          "Privilege and confidentiality decide how legal AI is built. We deploy on your cloud tenancy or on-premise, keep documents inside your environment, log every query and answer, and respect ethical walls between matters. Our AI Transformation programs for law firms and legal departments include usage rules, review steps and training, so partners and general counsel can explain exactly how AI touches their files.",
+          "AI does not give legal advice and does not replace a licensed lawyer. It prepares, checks and drafts. The lawyer verifies the evidence, applies judgment and signs. That division of responsibility is written into every workflow we build, from the drafting rules to the approval screen, and it is the first thing we explain when partners, clients or risk committees ask how the system works."
+        ]
+      }
+    ],
+    "results_note": "Legal teams are measured against the same typical results we report across our clients, with one extra test on every use case: each answer must come with evidence a lawyer can check.",
+    "faq": [
+      {
+        "q": "What is the best AI for Arabic legal research?",
+        "a": "The best Arabic legal research AI answers from authoritative Arabic sources and cites the exact article or judgment for each point, rather than translating English material. TBC Twin builds this on trusted retrieval over the laws, regulations, judgments and internal opinions your team relies on, and the system says clearly when the sources do not answer the question."
+      },
+      {
+        "q": "Can AI review contracts in both Arabic and English?",
+        "a": "Yes. AI can review each language version against your playbook and compare the two versions clause by clause, flagging where translation changes an obligation, a deadline or a liability. Your lawyers approve every redline. TBC Twin sets up the playbook with your team so the review follows your own negotiated positions and fallback language."
+      },
+      {
+        "q": "Is it safe to use AI on confidential client files?",
+        "a": "It can be, when the system runs inside your own environment, keeps documents out of public model training, logs every query and respects matter-level access rights. TBC Twin deploys legal AI on your cloud tenancy or on-premise and designs permissions around ethical walls, so confidential files stay with the people entitled to see them."
+      },
+      {
+        "q": "Will AI replace lawyers or paralegals?",
+        "a": "No. AI takes on the searching, sorting, first drafting and consistency checking that consume much of a legal team's week. Lawyers still verify sources, exercise judgment, advise clients and sign. TBC Twin designs workflows where the lawyer remains responsible for every output, and trains teams to check AI evidence quickly and with confidence."
+      },
+      {
+        "q": "How does AI for legal teams help an in-house department?",
+        "a": "In-house teams use AI to triage requests from the business, review standard contracts against approved positions, answer routine questions from internal guidance and track obligations across the contract portfolio. TBC Twin starts with the highest-volume work, measures time saved per request type, then extends the AI Transformation to litigation support and compliance."
+      },
+      {
+        "q": "How does legal AI avoid made-up citations?",
+        "a": "It answers only from retrieved sources and shows the passage behind each point, so an invented citation has nowhere to hide. If nothing relevant is found, the system says so instead of guessing. TBC Twin tests legal agents on real questions from your practice areas before rollout and keeps reviewing answer quality with your lawyers after launch."
+      }
+    ],
+    "related": [
+      "ai-agents-development",
+      "iso-42001-ai-governance",
+      "ai-transformation-saudi-arabia",
+      "ai-transformation-uae",
+      "ai-for-government"
+    ],
+    "primary_keyword": "AI for legal teams",
+    "secondary_keywords": [
+      "Arabic legal AI",
+      "AI legal research Arabic",
+      "AI contract review",
+      "legal AI for law firms",
+      "AI for in-house legal",
+      "bilingual contract review AI",
+      "AI legal drafting"
+    ]
+  },
+  {
+    "slug": "ai-for-consulting-firms",
+    "kind": "domain",
+    "nav_label": "Consulting",
+    "title": "AI for Consulting Firms: Proposals to Delivery | TBC Twin",
+    "description": "AI for consulting firms: faster proposals, sourced desk research, interview synthesis, client-ready decks and searchable firm knowledge. Request a call.",
+    "kicker": "AI Transformation · Consulting",
+    "h1": "AI for consulting firms: win faster, deliver sharper, reuse more",
+    "lead": "AI for consulting firms pays off where partners and managers lose their evenings: proposals built from scratch, research nobody can find again, and decks rewritten at midnight. TBC Twin puts AI into the engagement lifecycle, from RFP to final report, using your firm's own credentials, frameworks and past work as the foundation.",
+    "usecases_h2": "Across the engagement lifecycle",
+    "usecases": [
+      {
+        "title": "RFP response and proposal drafting",
+        "text": "Reads the RFP, builds a compliance matrix, and drafts the approach, workplan and team section from your past winning proposals and approved credentials."
+      },
+      {
+        "title": "Credentials and CV tailoring",
+        "text": "Selects the most relevant project references and consultant CVs for each bid, and rewrites them to match the client's evaluation criteria and vocabulary."
+      },
+      {
+        "title": "Desk research and market scans",
+        "text": "Compiles market sizing inputs, competitor profiles and regulatory context from approved sources, with each fact linked to its origin for the manager to verify."
+      },
+      {
+        "title": "Stakeholder interview synthesis",
+        "text": "Turns interview notes and transcripts into themes, representative quotes, pain points and contradictions, ready for the current-state assessment."
+      },
+      {
+        "title": "Slide and report production",
+        "text": "Drafts storylines, action titles and slide content in firm templates, and checks every number in the deck against the underlying model before the client sees it."
+      },
+      {
+        "title": "Knowledge reuse across practices",
+        "text": "Finds the frameworks, benchmarks and deliverables your firm already built on similar engagements, so teams start from the best prior work instead of a blank page."
+      },
+      {
+        "title": "Engagement close and lessons learned",
+        "text": "Drafts the closing report, captures reusable assets, tags them by industry and capability, and files them where the next engagement team will look."
+      }
+    ],
+    "sections": [
+      {
+        "h2": "AI for consulting firms starts where margins are won: proposals",
+        "paras": [
+          "Bid teams rebuild the same sections again and again: firm overview, methodology, team bios, case credentials, compliance tables. Partners review late drafts with no time left to sharpen the win themes. An AI proposal agent assembles the first complete draft from your approved library, maps every RFP requirement to a response, and frees the team for the insight that actually wins.",
+          "For public tenders and large private bids with strict formats, the agent checks page limits, mandatory forms and evaluation criteria before submission. It catches the missing CV or the unanswered requirement that loses points on a technicality. It also checks that the pricing annex, team commitments and timeline tell the same story across every volume of the bid."
+        ]
+      },
+      {
+        "h2": "Your firm's knowledge, finally searchable",
+        "paras": [
+          "Most firms sit on years of excellent work scattered across SharePoint sites, email attachments and personal drives. Knowledge managers tag what they can, yet consultants still post in chat channels asking who has done a similar project. Trusted retrieval over your own deliverables, with access rules per client and engagement, turns that archive into an answer engine with sources."
+        ],
+        "bullets": [
+          "Respects client confidentiality and engagement access rights",
+          "Surfaces prior deliverables, models and frameworks",
+          "Answers with links to the source document",
+          "Keeps sanitized assets apart from client-identifiable files"
+        ]
+      },
+      {
+        "h2": "AI Transformation inside a professional services firm",
+        "paras": [
+          "Consultants adopt AI fast when it saves them nights and weekends, and resist it when it adds review work. Our AI Transformation programs for firms train every level, from analysts to partners, on real engagement tasks. We set rules on client data, disclosure and quality review, and track use by practice so leadership sees where adoption is real. The same capability can later support the AI services your firm sells to its own clients."
+        ]
+      }
+    ],
+    "results_note": "Firms that run this playbook are aiming at the typical results we see across our clients, measured here in proposal hours, research turnaround and reuse of prior work.",
+    "faq": [
+      {
+        "q": "What does AI for consulting firms actually do?",
+        "a": "Consulting firms use AI to draft proposals from past wins, run desk research with sources, synthesize interviews, produce slides in firm templates and find prior deliverables across practices. TBC Twin builds these tools on your own knowledge base and engagement rules, so the output reflects your methods and your quality bar rather than generic text."
+      },
+      {
+        "q": "Can AI write consulting proposals?",
+        "a": "AI writes the first complete draft: compliance matrix, approach, workplan, team section and credentials, all drawn from your approved library. Partners and managers then sharpen the win themes and the commercial logic. TBC Twin configures the proposal agent around your templates and bid process, including the formal requirements of public tenders."
+      },
+      {
+        "q": "How do we protect client confidentiality when a consulting firm uses AI?",
+        "a": "Deploy AI inside your own environment, apply engagement-level access rights and keep client-identifiable material separate from sanitized reusable assets. Every query should be logged. TBC Twin designs firm knowledge systems this way, and adds clear usage rules so consultants know exactly what can and cannot go into an AI tool."
+      },
+      {
+        "q": "Will AI reduce the need for junior consultants?",
+        "a": "AI shifts junior work away from formatting and searching toward analysis and client contact. Analysts still gather data, test hypotheses and build models; they spend less time on mechanical production. TBC Twin trains junior and senior staff together, so the firm grows stronger consultants and not just faster slide output."
+      },
+      {
+        "q": "Can a consulting firm build AI services for its own clients?",
+        "a": "Yes, once the firm uses AI well internally. Teams that apply it daily to their own delivery can design credible offerings for clients. TBC Twin helps firms build that internal capability first, through an AI Center of Excellence and hands-on training, then supports them as they shape client-facing services."
+      }
+    ],
+    "related": [
+      "ai-center-of-excellence",
+      "ai-transformation",
+      "ai-for-investment",
+      "ai-for-project-management",
+      "ai-for-sales"
+    ],
+    "primary_keyword": "AI for consulting firms",
+    "secondary_keywords": [
+      "AI for professional services",
+      "AI proposal writing",
+      "AI for management consultants",
+      "consulting knowledge management AI",
+      "AI RFP response",
+      "AI for consulting deliverables"
+    ]
+  },
+  {
+    "slug": "ai-for-investment",
+    "kind": "domain",
+    "nav_label": "Investment",
+    "title": "AI for Investment Firms: Diligence and Memos | TBC Twin",
+    "description": "AI for investment firms: data room review, sourced investment memo drafts and portfolio monitoring, with every decision left to your team. Request a call.",
+    "kicker": "AI Transformation · Investment",
+    "h1": "AI for investment firms that speeds diligence, not decisions",
+    "lead": "AI for investment firms belongs in the work around the decision: reading the data room, building the first draft of the investment memo, and tracking portfolio reporting. TBC Twin builds AI for deal and portfolio teams that cites every figure back to its source and leaves judgment, and every investment decision, with your people.",
+    "usecases_h2": "Where deal and portfolio teams use our AI",
+    "usecases": [
+      {
+        "title": "Virtual data room review",
+        "text": "Reads the data room, indexes every document, extracts key terms from contracts and financials, and lists missing items for the next diligence request."
+      },
+      {
+        "title": "Investment memo first drafts",
+        "text": "Assembles the company overview, market, financial summary, key risks and open questions in your committee template, with each figure linked to its source page."
+      },
+      {
+        "title": "Commercial and market research",
+        "text": "Builds market maps, competitor tables and customer concentration analysis from filings, expert call notes and licensed databases, ready for the deal team to challenge."
+      },
+      {
+        "title": "Expert call and management meeting notes",
+        "text": "Summarizes expert network calls and management presentations into claims, supporting evidence and follow-up questions, so nothing said in the room gets lost."
+      },
+      {
+        "title": "Portfolio company reporting",
+        "text": "Collects monthly management accounts and KPI packs, normalizes them, and flags covenant headroom, budget misses and unusual movements for the operating partner."
+      },
+      {
+        "title": "LP reporting and questionnaires",
+        "text": "Drafts quarterly letters, ESG questionnaire answers and due diligence questionnaire responses from approved fund data and prior answers."
+      },
+      {
+        "title": "Contract diligence support",
+        "text": "Pulls change-of-control, exclusivity, termination and assignment clauses across a target's contract base, so counsel can focus on the agreements that matter."
+      }
+    ],
+    "sections": [
+      {
+        "h2": "AI for investment firms starts in the data room",
+        "paras": [
+          "A live deal compresses weeks of reading into days. Associates open hundreds of files, rebuild the same financial summary, and chase the vendor for documents that never arrived. AI reads the full data room overnight, builds a structured index, extracts terms and numbers, and produces a gap list for the next request round. The deal team starts the morning with questions, not a reading pile.",
+          "Every number in the draft memo links to the page it came from. When the investment committee asks where a margin figure or a churn rate comes from, the associate answers in seconds. That traceability is what makes AI usable in an audit-minded, regulated environment."
+        ]
+      },
+      {
+        "h2": "Portfolio monitoring without the spreadsheet relay",
+        "paras": [
+          "After closing, the workload changes but does not shrink. Portfolio companies send management accounts in different formats and at different times. Operating partners want a consistent view of revenue, EBITDA, cash and headcount against budget. AI collects, normalizes and comments on each pack, and points to the companies that need a call this week."
+        ],
+        "bullets": [
+          "KPI normalization across portfolio companies",
+          "Covenant and budget variance alerts",
+          "Board pack preparation and minutes summaries",
+          "Value creation plan tracking",
+          "Consistent inputs for quarterly valuations"
+        ]
+      },
+      {
+        "h2": "AI Transformation for funds, family offices and asset managers",
+        "paras": [
+          "Investment firms are small teams handling large volumes of sensitive information. Our AI Transformation work respects that: deployments stay inside your environment, information barriers between deal teams are enforced, and every output is logged. We do not provide investment advice and build no tool that makes investment decisions. We make your analysts faster and your records cleaner; your committee decides.",
+          "A focused AI Transformation in a fund usually begins with one deal team and one portfolio reporting cycle. Partners see the time returned to analysis, compliance sees the logs and controls, and the rollout extends to investor relations, fund finance and the wider investment team on that evidence."
+        ]
+      }
+    ],
+    "results_note": "Deal and portfolio teams are measured against the typical results we report across our clients, counted in hours returned to analysis rather than in any view on returns.",
+    "faq": [
+      {
+        "q": "How do private equity and venture firms use AI in due diligence?",
+        "a": "They use AI to index and read the data room, extract key contract terms and financials, summarize expert calls and draft the investment memo with sources linked. TBC Twin builds these tools for deal teams so associates spend their time testing the thesis and questioning management, not rebuilding summaries by hand."
+      },
+      {
+        "q": "Can AI write an investment committee memo?",
+        "a": "AI can produce a sourced first draft in your committee template: business overview, market, financials, risks and open questions. The deal team then rewrites the thesis, sharpens the risks and owns the recommendation. TBC Twin designs the memo agent so every figure links back to its source document for review."
+      },
+      {
+        "q": "Does TBC Twin give investment advice or stock recommendations?",
+        "a": "No. TBC Twin does not provide investment advice, recommendations or trading signals, and does not build systems that make investment decisions. Our work is AI that helps investment professionals research, document and monitor faster and more consistently. Decisions stay with your investment team and committee, under your own policies and regulatory obligations."
+      },
+      {
+        "q": "How is confidential deal information protected when using AI?",
+        "a": "Run AI inside your own cloud tenancy or on-premise, keep data out of public model training, enforce information barriers between deal teams and log every query. TBC Twin builds investment AI with these controls from the start, because data room materials are usually covered by strict confidentiality agreements."
+      },
+      {
+        "q": "Can AI for investment firms help with portfolio company reporting?",
+        "a": "Yes. AI collects monthly management accounts and KPI packs, maps them to a common format, compares them with budget and covenants, and drafts commentary for operating partners. TBC Twin connects to the files and portals your portfolio companies already use, so reporting improves without forcing every company onto a new system."
+      }
+    ],
+    "related": [
+      "ai-for-consulting-firms",
+      "ai-for-legal",
+      "ai-agents-development",
+      "iso-42001-ai-governance",
+      "ai-transformation"
+    ],
+    "primary_keyword": "AI for investment firms",
+    "secondary_keywords": [
+      "AI for private equity",
+      "AI due diligence",
+      "AI investment memo",
+      "AI for asset managers",
+      "AI portfolio monitoring",
+      "AI for venture capital",
+      "data room AI review"
+    ]
+  },
+  {
+    "slug": "ai-for-media",
+    "kind": "domain",
+    "nav_label": "Media",
+    "title": "AI for Media Companies: Newsroom to Archive | TBC Twin",
+    "description": "AI for media companies: archive search, transcription, rights tracking and localization drafts, built around your editorial standards. Request a call today.",
+    "kicker": "AI Transformation · Media",
+    "h1": "AI for media companies, with editors still holding the pen",
+    "lead": "AI for media companies has to make newsroom and content teams faster without bending editorial standards. TBC Twin builds AI that searches archives, transcribes and tags footage, tracks rights and drafts localized versions, while every published word still passes an editor who answers for it.",
+    "usecases_h2": "Media and content work our AI supports",
+    "usecases": [
+      {
+        "title": "Archive search and retrieval",
+        "text": "Finds footage, photos and past stories across decades of archive by person, place, topic or quote, including material that was never tagged properly."
+      },
+      {
+        "title": "Transcription and logging",
+        "text": "Transcribes interviews, press conferences and rushes in Arabic and English, time-codes key moments and builds shot logs producers can search right away."
+      },
+      {
+        "title": "Rights and clearances tracking",
+        "text": "Reads license agreements and contributor contracts to show which clips, images and music can be used, where, on which platforms and until when."
+      },
+      {
+        "title": "Localization and subtitling drafts",
+        "text": "Drafts subtitles, dubbing scripts and translated articles across languages and dialects for human translators and editors to review and approve."
+      },
+      {
+        "title": "Metadata and tagging at ingest",
+        "text": "Tags incoming content with people, locations, topics and sensitive material flags as it enters the media asset management system."
+      },
+      {
+        "title": "Story research packs",
+        "text": "Builds background briefs from the archive, wires and verified sources, with a timeline and prior coverage, before a reporter makes the first call."
+      },
+      {
+        "title": "Repackaging for each platform",
+        "text": "Turns a long-form piece into versions for web, newsletter, social and audio, following house style for each, for the desk editor to approve."
+      },
+      {
+        "title": "Standards and corrections support",
+        "text": "Checks drafts against the style guide and legal flags, and keeps a searchable log of corrections and editorial decisions."
+      }
+    ],
+    "sections": [
+      {
+        "h2": "Editorial standards come first, so we design for them",
+        "paras": [
+          "Newsrooms and broadcasters live by their standards: accuracy, attribution, fairness, right of reply, corrections. An AI tool that drafts fluent copy with no source trail is a liability. Our builds keep a clear line: AI prepares research, transcripts, drafts and versions; named editors approve what is published. Every AI-assisted step is logged, so the standards desk can see how a piece was produced.",
+          "We also help write the internal AI policy that editors, reporters and producers follow: where AI is allowed, where it is not, how its use is disclosed to the audience, and who signs off. That policy is part of the AI Transformation, not an afterthought."
+        ]
+      },
+      {
+        "h2": "Why archives and rights matter most in AI for media companies",
+        "paras": [
+          "Most media groups own far more content than they can find. Tape libraries, old CMS exports and photo archives sit untagged. Even when a clip turns up, nobody is sure the license still covers digital or international use. AI indexes the archive, links each asset to its rights record, and makes old material usable again for anniversaries, documentaries and explainers."
+        ],
+        "bullets": [
+          "Media asset management and archive systems",
+          "Content management systems for web and apps",
+          "Rights and contracts databases",
+          "Subtitle and translation workflows",
+          "Newsroom planning tools"
+        ]
+      },
+      {
+        "h2": "Rolling out AI Transformation across newsroom and studio",
+        "paras": [
+          "Media teams work to deadlines measured in minutes, so new tools must prove themselves on the first shift. Forward Deployed Engineers sit with desks, producers and the archive team, build on the workflows they already run, and train people on their own content. Usage is measured per desk, and agents are adjusted until they are part of the daily run of the show."
+        ]
+      }
+    ],
+    "results_note": "Newsroom and content rollouts aim at the typical results we report across our clients, with editorial sign-off kept as a fixed step at every autonomy level.",
+    "faq": [
+      {
+        "q": "How can AI for media companies respect editorial standards?",
+        "a": "They use AI for preparation work: transcription, archive search, research briefs, tagging, localization drafts and platform versions. Editors still verify facts and approve every published piece. TBC Twin builds media AI with logging and clear approval steps, and helps write the internal policy that defines where AI is and is not allowed."
+      },
+      {
+        "q": "Can AI search a large video and photo archive?",
+        "a": "Yes. AI can transcribe, describe and tag archive footage and images so producers search by person, place, topic or spoken quote, including material that was never tagged. TBC Twin connects this to your media asset management system and links each asset to its rights information where those records exist."
+      },
+      {
+        "q": "Can AI handle Arabic transcription and subtitles?",
+        "a": "AI produces strong first drafts of Arabic and English transcripts and subtitles, with time codes, which human editors then correct and approve. Dialect speech and proper names need careful review. TBC Twin tests quality on your own content before rollout and builds the review step into the subtitling workflow."
+      },
+      {
+        "q": "How does AI help with content rights management?",
+        "a": "AI reads license agreements, contributor contracts and agency terms, then records which uses are allowed by platform, territory and period. Before a clip is reused, producers can check its status instantly. TBC Twin builds this on your contracts and rights database, with the rights team keeping the final say on clearances."
+      },
+      {
+        "q": "Should a newsroom disclose AI use to its audience?",
+        "a": "Many newsrooms choose to disclose meaningful AI involvement, and the right rule depends on your standards and your markets. TBC Twin does not set editorial policy for you, but helps your editors draft a clear AI use policy covering disclosure, approval and corrections, then builds tools that follow it."
+      }
+    ],
+    "related": [
+      "ai-for-marketing",
+      "ai-for-digital",
+      "ai-for-legal",
+      "ai-transformation",
+      "ai-agents-development"
+    ],
+    "primary_keyword": "AI for media companies",
+    "secondary_keywords": [
+      "AI for newsrooms",
+      "AI for broadcasters",
+      "AI archive search",
+      "AI subtitling and localization",
+      "AI for publishers",
+      "media rights management AI",
+      "AI content operations"
+    ]
+  },
+  {
+    "slug": "ai-for-digital",
+    "kind": "domain",
+    "nav_label": "Digital",
+    "title": "AI for Digital Teams: Product and E-commerce | TBC Twin",
+    "description": "AI for digital teams: catalog enrichment, analytics answers, app review triage, user stories and release notes, built on the stack you run. Request a call.",
+    "kicker": "AI Transformation · Digital",
+    "h1": "AI for digital teams running products, stores and apps",
+    "lead": "AI for digital teams cuts the busywork between the backlog, the storefront and the dashboard. TBC Twin builds AI that writes and checks product content, triages app reviews and support tickets, explains analytics in plain language and prepares releases, so product managers, merchandisers and analysts spend their week on decisions that move conversion.",
+    "usecases_h2": "What digital product and commerce teams hand to AI",
+    "usecases": [
+      {
+        "title": "Product catalog enrichment",
+        "text": "Writes and checks product titles, descriptions, attributes and translations from supplier data, fixing missing sizes, wrong categories and duplicate listings before they hurt search."
+      },
+      {
+        "title": "Analytics questions in plain language",
+        "text": "Answers questions such as why checkout conversion dropped on Android, by querying your analytics and data warehouse and showing the steps behind the answer."
+      },
+      {
+        "title": "App review and feedback triage",
+        "text": "Reads app store reviews, NPS comments and support tickets, groups them into bugs, feature requests and UX friction, and links them to backlog items."
+      },
+      {
+        "title": "User stories and acceptance criteria",
+        "text": "Drafts user stories, acceptance criteria and edge cases from discovery notes and designs, so refinement sessions start with something concrete."
+      },
+      {
+        "title": "Release notes and QA checklists",
+        "text": "Builds release notes from merged tickets and drafts regression checklists for the affected flows, so QA and product sign off with fewer surprises."
+      },
+      {
+        "title": "Experiment design and readouts",
+        "text": "Drafts A/B test hypotheses, sample size checks and readouts, and flags tests stopped early or judged on the wrong metric."
+      },
+      {
+        "title": "SEO and content operations",
+        "text": "Audits pages for missing metadata, thin content and broken internal links, and drafts fixes in your tone for the content team to approve."
+      },
+      {
+        "title": "Order and marketplace exception handling",
+        "text": "Watches orders stuck in payment, fulfillment or returns, and drafts customer replies and internal tickets for the operations team."
+      }
+    ],
+    "sections": [
+      {
+        "h2": "AI Transformation for the people who run the digital channel",
+        "paras": [
+          "Digital teams already use AI tools one by one: a copy assistant here, a code assistant there. What is missing is a shared setup connected to the catalog, the analytics stack, the ticketing system and the backlog. Our AI Transformation work connects those sources, agrees rules on data and brand, and gives each role agents built for its daily tasks."
+        ],
+        "bullets": [
+          "Product managers and product owners",
+          "E-commerce and marketplace managers",
+          "Merchandisers and content editors",
+          "Digital analysts and growth leads",
+          "Web and app operations teams"
+        ]
+      },
+      {
+        "h2": "AI for digital teams, from dashboard to decision",
+        "paras": [
+          "Analysts spend too much time answering one-off questions from stakeholders who cannot read the dashboard. An analytics agent connected to your warehouse answers those questions with the query and the chart attached, so analysts review rather than rebuild. Definitions stay consistent because the agent reads your metrics layer, not a guess at what revenue means.",
+          "The same discipline applies to experiments. AI drafts the hypothesis, checks the sample, watches for peeking and writes the readout. Product leaders get decisions backed by evidence instead of screenshots dropped into a chat channel. Tests run as long as they need to, stop when they should, and are judged on the metric agreed before launch."
+        ]
+      },
+      {
+        "h2": "Built with your engineers, on your stack",
+        "paras": [
+          "We work in your repositories, your cloud and your tools, whether that is a commerce platform, a headless CMS, a product analytics suite or a custom app. Forward Deployed Engineers pair with your developers to ship production-grade agents, with monitoring, evaluation and cost controls in place before go-live. When we leave, your team runs and extends them, which is how an AI Transformation lasts."
+        ]
+      }
+    ],
+    "results_note": "Digital teams track their progress against the typical results we report across our clients, read through the metrics they already own, such as release cadence and time to answer a data question.",
+    "faq": [
+      {
+        "q": "What does AI for digital teams do day to day?",
+        "a": "AI drafts user stories and acceptance criteria, triages app reviews and tickets, answers analytics questions from your data, writes release notes and supports experiment readouts. TBC Twin connects these agents to your backlog, analytics and support tools, so product managers spend more of their time on discovery and decisions."
+      },
+      {
+        "q": "What are the best AI use cases for e-commerce?",
+        "a": "High-value e-commerce use cases include catalog enrichment and translation, search and attribute fixes, order exception handling, customer service replies, review analysis and SEO content operations. TBC Twin ranks them by measurable gain for your store, starting with the ones tied directly to conversion, returns or service cost."
+      },
+      {
+        "q": "Can AI answer analytics questions from our data warehouse?",
+        "a": "Yes, when it is connected to your warehouse and metric definitions. The agent writes the query, runs it, shows the result and explains the steps, so an analyst can check the logic. TBC Twin builds these analytics agents with access controls, so each user sees only the data they are allowed to see."
+      },
+      {
+        "q": "Do we need to change our tech stack to use AI?",
+        "a": "No. AI agents can work with your existing commerce platform, CMS, analytics suite, ticketing system and cloud provider. TBC Twin builds on what you run today, on cloud or on-premise, and adds monitoring and evaluation so the agents stay reliable as your products and data change."
+      }
+    ],
+    "related": [
+      "ai-for-marketing",
+      "ai-for-software",
+      "ai-for-sales",
+      "ai-agents-development",
+      "forward-deployed-engineers"
+    ],
+    "primary_keyword": "AI for digital teams",
+    "secondary_keywords": [
+      "AI for e-commerce",
+      "AI for product managers",
+      "AI for digital product teams",
+      "AI analytics assistant",
+      "AI catalog enrichment",
+      "AI for web operations",
+      "AI for app teams"
+    ]
+  },
+  {
+    "slug": "ai-for-marketing",
+    "kind": "domain",
+    "nav_label": "Marketing",
+    "title": "AI for Marketing Teams: On Brand, On Brief | TBC Twin",
+    "description": "AI for marketing teams: on-brand drafts, Arabic transcreation, claims checks and cross-channel reporting, governed and built on your own brand book.",
+    "kicker": "AI Transformation · Marketing",
+    "h1": "AI for marketing teams that stays on brand and on brief",
+    "lead": "AI for marketing teams should do more than produce copy faster. TBC Twin builds AI that follows your brand guidelines, turns requests into channel-ready drafts, adapts campaigns into Arabic and other languages, and reads performance data across platforms, so marketers spend their time on strategy, creative judgment and the agency conversations that matter.",
+    "usecases_h2": "Marketing work AI takes off the team's plate",
+    "usecases": [
+      {
+        "title": "Creative brief writing and checking",
+        "text": "Turns a launch or campaign request into a structured creative brief with audience, proposition, mandatories and KPIs, and flags gaps before it reaches the agency."
+      },
+      {
+        "title": "On-brand content drafts",
+        "text": "Drafts copy for ads, emails, landing pages and social posts that follows your tone of voice, claims rules and banned terms, for a marketer to edit."
+      },
+      {
+        "title": "Transcreation for regional markets",
+        "text": "Adapts campaign copy into Arabic and other languages with local idiom and cultural cues, rather than literal translation, for native reviewers to approve."
+      },
+      {
+        "title": "Cross-channel performance reporting",
+        "text": "Pulls results from ad platforms, CRM and web analytics into one weekly report, with commentary on what moved spend efficiency and what did not."
+      },
+      {
+        "title": "Competitor and social listening summaries",
+        "text": "Reads competitor ads, launches and social conversation, and writes a short weekly note on what changed and why it matters for your brand."
+      },
+      {
+        "title": "Claims and compliance review",
+        "text": "Checks drafts against approved product claims, legal disclaimers and platform ad policies before anything goes to the legal reviewer."
+      },
+      {
+        "title": "Agency and asset management",
+        "text": "Tracks briefs, feedback rounds and final assets across agencies, and keeps the asset library tagged so the team finds approved creative fast."
+      }
+    ],
+    "sections": [
+      {
+        "h2": "AI for marketing teams starts with the brand book",
+        "paras": [
+          "Marketers do not need more words; they need the right words, approved faster. We start by turning your brand guidelines, tone of voice, approved claims and best past work into the foundation every agent reads. Drafts then arrive close to final, and review rounds with legal and brand managers get shorter because the basics are already right.",
+          "For brands selling across the Gulf, Egypt and beyond, language matters. Arabic copy must read as if it was written in Arabic. Our transcreation agents work from your regional guidelines and keep a native reviewer in the loop for every market."
+        ]
+      },
+      {
+        "h2": "One view of performance, written for the people who decide",
+        "paras": [
+          "Campaign data sits in ad managers, analytics tools, CRM and agency spreadsheets. Every Monday someone stitches it together by hand. An AI reporting agent pulls the numbers, reconciles campaign naming and writes the commentary: which audiences responded, where cost rose, which creative is wearing out. CMOs get a page they can act on; analysts get their Mondays back."
+        ],
+        "bullets": [
+          "Paid media and performance marketers",
+          "Brand and product marketing managers",
+          "Content and social media teams",
+          "CRM and lifecycle marketers",
+          "Marketing operations and analytics"
+        ]
+      },
+      {
+        "h2": "A governed AI Transformation for marketing",
+        "paras": [
+          "Marketing is often the first team to adopt AI and the first to create risk with it: off-brand copy, unapproved claims, customer data pasted into public tools. Our AI Transformation programs set clear rules on data, consent and approvals, align with privacy laws such as GDPR where they apply, and train every marketer on the approved tools. Adoption grows because people trust the setup."
+        ]
+      }
+    ],
+    "results_note": "Marketing teams aim at the typical results we report across our clients, with adoption tracked per team so leaders can see real weekly use, not just licenses issued.",
+    "faq": [
+      {
+        "q": "How can a marketing team use AI without going off brand?",
+        "a": "Build the AI on your brand guidelines, tone of voice, approved claims and best past work, and keep a human approval step before anything is published. TBC Twin sets up marketing agents that read those sources on every draft, so copy arrives close to your standard and brand reviews focus on ideas instead of corrections."
+      },
+      {
+        "q": "Can AI create Arabic marketing content?",
+        "a": "Yes. AI can transcreate campaigns into Arabic with local idiom and references, rather than translating word for word. A native speaker should still approve each market's version. TBC Twin builds Arabic content agents from your regional guidelines and past approved copy, and tests them with your local teams first."
+      },
+      {
+        "q": "Where should AI for marketing teams start?",
+        "a": "Strong starting points are creative brief writing, on-brand content drafts, transcreation, weekly cross-channel reporting, claims checking and competitor summaries. TBC Twin ranks these by time saved and impact for your team, then builds the first agents with your marketers so adoption follows from real daily use."
+      },
+      {
+        "q": "Is it safe to use customer data in AI marketing tools?",
+        "a": "Only inside a governed setup. Customer data should stay in your own environment, under your consent records and the privacy laws that apply in each market, and never be pasted into public tools. TBC Twin designs marketing AI with these controls and trains teams on what data each tool may use."
+      },
+      {
+        "q": "Can AI produce our weekly marketing performance report?",
+        "a": "Yes. An agent can pull results from ad platforms, web analytics and CRM, reconcile campaign naming, and write commentary on what changed and why. Analysts review instead of compiling. TBC Twin connects the reporting agent to the sources you already use and matches the format your leadership reads."
+      }
+    ],
+    "related": [
+      "ai-for-sales",
+      "ai-for-digital",
+      "ai-for-media",
+      "ai-for-fmcg",
+      "ai-transformation"
+    ],
+    "primary_keyword": "AI for marketing teams",
+    "secondary_keywords": [
+      "AI for marketing",
+      "AI marketing content",
+      "AI for brand teams",
+      "Arabic AI copywriting",
+      "AI marketing reporting",
+      "AI transcreation",
+      "AI for CMOs"
+    ]
+  },
+  {
+    "slug": "ai-for-sales",
+    "kind": "domain",
+    "nav_label": "Sales",
+    "title": "AI for Sales Teams: B2B Pipeline and Proposals | TBC Twin",
+    "description": "AI for sales teams: account research, call follow-ups, CRM updates from email and transcripts, proposals and pipeline review prep for B2B. Request a call.",
+    "kicker": "AI Transformation · Sales",
+    "h1": "AI for sales teams that keeps the CRM honest and deals moving",
+    "lead": "AI for sales teams should give sellers time back for customers, not add another tool to update. TBC Twin builds AI for B2B sales that researches accounts, prepares calls, writes proposals and updates the CRM from emails and meeting notes, so the pipeline review reflects reality and managers coach on deals instead of chasing data.",
+    "usecases_h2": "Sales tasks AI handles before, during and after the deal",
+    "usecases": [
+      {
+        "title": "Account research and briefs",
+        "text": "Builds a short account brief from filings, news and your CRM history: strategic priorities, the buying committee, past deals and open risks."
+      },
+      {
+        "title": "Call preparation and follow-up",
+        "text": "Prepares discovery questions before each meeting and, afterwards, drafts the follow-up email, next steps and CRM notes from the call transcript."
+      },
+      {
+        "title": "CRM hygiene without manual entry",
+        "text": "Fills missing fields and updates stages, close dates and contacts from emails and calendars, and flags deals with no activity or unrealistic dates."
+      },
+      {
+        "title": "Proposal and quote drafting",
+        "text": "Drafts proposals, statements of work and RFP answers from approved content, pricing rules and case material, ready for the account executive and deal desk to finalize."
+      },
+      {
+        "title": "Pipeline review preparation",
+        "text": "Summarizes every deal in the forecast with evidence from recent activity, so the weekly review covers risks and help needed, not notes read aloud."
+      },
+      {
+        "title": "Qualification against your method",
+        "text": "Scores opportunities against MEDDICC, BANT or your own qualification method, and shows which criteria remain unproven for each deal."
+      },
+      {
+        "title": "Renewal and expansion signals",
+        "text": "Watches usage, support tickets and contract dates for existing customers, and alerts account managers to renewal risk and expansion openings."
+      },
+      {
+        "title": "Faster onboarding for new sellers",
+        "text": "Answers new hires' questions on products, pricing, competitors and objection handling, drawn from your playbooks and winning proposals."
+      }
+    ],
+    "sections": [
+      {
+        "h2": "AI for sales teams begins with the CRM problem",
+        "paras": [
+          "Sellers dislike data entry, so the CRM is always behind. Stages lag reality, close dates slip quietly, and the forecast call turns into storytelling. AI fixes this at the source: it reads emails, calendars and call transcripts, proposes updates, and asks the seller to confirm. The pipeline becomes a record of what happened, not what someone remembered on Friday afternoon.",
+          "We work with Salesforce, HubSpot, Microsoft Dynamics and other CRMs as they are configured today, including the custom fields and stage definitions your revenue operations team depends on. Nothing is migrated and no new system is forced on sellers. Agents write to the records your managers already report from, so dashboards and commission data stay trustworthy."
+        ]
+      },
+      {
+        "h2": "Proposals that reuse your best work",
+        "paras": [
+          "B2B proposals and RFP responses swallow presales time. Teams search old folders for the right case study, copy last quarter's security answers and rebuild pricing tables by hand. A proposal agent works from an approved content library, applies your pricing and discount rules, and drafts a complete response for the account executive, solution consultant and deal desk to refine."
+        ],
+        "bullets": [
+          "Security questionnaires and vendor forms",
+          "Statements of work and scope descriptions",
+          "Executive summaries tailored to the buyer",
+          "Compliance matrices for formal tenders"
+        ]
+      },
+      {
+        "h2": "AI Transformation for the whole revenue team",
+        "paras": [
+          "Sales AI fails when it is handed to reps without a reason to use it. Our AI Transformation programs build around the sales rhythm: territory planning, weekly pipeline reviews, quarterly business reviews and renewals. We train sellers, managers and revenue operations together, measure weekly use per team, and connect each use case to a measurable gain in selling time or pipeline quality."
+        ]
+      }
+    ],
+    "results_note": "Revenue teams work toward the typical results we report across our clients, with selling time and forecast quality as the gains each use case must show.",
+    "faq": [
+      {
+        "q": "How does AI for sales teams work in B2B selling?",
+        "a": "AI researches accounts, prepares meetings, drafts follow-ups and proposals, updates the CRM from emails and transcripts, and summarizes the pipeline before each review. TBC Twin builds these agents around your sales process and CRM, so sellers gain hours each week and managers get a forecast built on evidence."
+      },
+      {
+        "q": "Can AI keep our CRM up to date automatically?",
+        "a": "Largely, yes. AI reads emails, meetings and call notes, proposes stage, contact and next-step updates, and the seller confirms them. Missing fields and stale deals get flagged. TBC Twin configures this on your CRM's existing fields and rules, so revenue operations keeps control of the data model."
+      },
+      {
+        "q": "Can AI write sales proposals and RFP responses?",
+        "a": "Yes. AI drafts proposals, statements of work and RFP answers from your approved content, case material and pricing rules. The account executive and deal desk refine the final version. TBC Twin builds the content library and the proposal agent together, so answers stay current and consistent across the team."
+      },
+      {
+        "q": "Which CRM works best with AI for sales?",
+        "a": "AI can work with Salesforce, HubSpot, Microsoft Dynamics and most CRMs that offer an API. The bigger factor is how clean your stage definitions and fields are. TBC Twin connects to the CRM you already use and helps revenue operations tidy the data model where the agents depend on it."
+      },
+      {
+        "q": "How do you get sales reps to adopt AI tools?",
+        "a": "Reps adopt tools that save them time on tasks they dislike, such as call notes, CRM updates and proposal formatting. Build there first and keep confirmation fast. TBC Twin trains sellers on their own accounts, tracks weekly use per team and adjusts the agents until they become part of the sales routine."
+      }
+    ],
+    "related": [
+      "ai-for-marketing",
+      "ai-for-digital",
+      "ai-for-consulting-firms",
+      "ai-for-fmcg",
+      "ai-agents-development"
+    ],
+    "primary_keyword": "AI for sales teams",
+    "secondary_keywords": [
+      "AI for B2B sales",
+      "AI CRM automation",
+      "AI proposal writing for sales",
+      "AI sales assistant",
+      "AI account research",
+      "AI for revenue operations",
+      "AI pipeline management"
+    ]
+  },
+  {
+    "slug": "ai-for-government",
+    "kind": "domain",
+    "nav_label": "Government",
+    "title": "AI for Government: Arabic, English, On-Premise | TBC Twin",
+    "description": "AI for government: Arabic and English document work, policy search and service triage, on-premise or in-country, governed to ISO/IEC 42001 readiness.",
+    "kicker": "AI Transformation · Government",
+    "h1": "AI for government that keeps data at home and services moving",
+    "lead": "AI for government must meet a higher bar: data stays under national control, every answer is explainable, and citizens are served in Arabic and English. TBC Twin helps ministries, authorities and public entities apply AI to document-heavy work, with in-country cloud or on-premise deployment and governance aligned with recognized frameworks.",
+    "usecases_h2": "Public sector work suited to AI",
+    "usecases": [
+      {
+        "title": "Correspondence and memo drafting",
+        "text": "Drafts replies to official letters, internal memos and briefing notes in Arabic and English, following the entity's formats and approval chains."
+      },
+      {
+        "title": "Policy and regulation search",
+        "text": "Answers staff questions from laws, regulations, circulars and internal policies, citing the exact clause, so decisions rest on the current approved text."
+      },
+      {
+        "title": "Service request triage",
+        "text": "Reads applications, complaints and inquiries from portals, email and call centers, classifies them, extracts key data and routes each to the right department."
+      },
+      {
+        "title": "Application and document checking",
+        "text": "Checks submitted forms and supporting documents for completeness and consistency against service requirements, and lists what the applicant still needs to provide."
+      },
+      {
+        "title": "Procurement and tender support",
+        "text": "Drafts terms of reference and specifications from templates, and helps evaluation committees compare bids against stated criteria with a clear record."
+      },
+      {
+        "title": "Committee minutes and decision tracking",
+        "text": "Produces minutes from committee meetings, extracts decisions and assigned actions, and follows up with owners until each action is closed."
+      },
+      {
+        "title": "Executive briefing packs",
+        "text": "Summarizes performance indicators, project status and initiative progress into briefing packs for leadership, with a source for each figure."
+      },
+      {
+        "title": "Knowledge retention for staff",
+        "text": "Captures procedures and know-how from experienced employees into an internal assistant, so knowledge stays when people rotate or retire."
+      }
+    ],
+    "sections": [
+      {
+        "h2": "Data sovereignty and on-premise options come first",
+        "paras": [
+          "Public entities hold citizens' personal data, security-sensitive information and records that must stay inside national borders. That rules out many off-the-shelf AI services. We design for sovereignty from the start: in-country cloud regions, government cloud providers or fully on-premise deployments, with models and retrieval running inside the entity's own perimeter and access tied to existing identity systems.",
+          "Classification levels, retention rules and audit trails are part of the design, not added later. Every query and answer can be logged and reviewed, so internal audit and information security teams can see exactly how AI is used. Nothing reaches a model that the entity has not approved for that classification level."
+        ],
+        "bullets": [
+          "In-country cloud or on-premise deployment",
+          "Open-weight and commercial model options",
+          "Integration with existing identity and access controls",
+          "Full logging for audit and review",
+          "Arabic-first interfaces with English support"
+        ]
+      },
+      {
+        "h2": "AI for government document work, faster and on the record",
+        "paras": [
+          "Government work runs on documents: incoming correspondence, circulars, applications, committee minutes, contracts and reports. Employees spend hours searching for the latest version of a regulation or rewriting the same reply. AI reads, classifies, drafts and checks, while the responsible official approves and signs. Turnaround improves and every step leaves a record.",
+          "Arabic matters most here. Official Arabic has its own formulas, titles and structure, and citizens expect a clear reply in the language they wrote in. We build and test with Arabic-speaking staff, on real correspondence, before anything goes live. Dialect in citizen messages is understood, while replies stay in formal Arabic."
+        ]
+      },
+      {
+        "h2": "Governed AI Transformation for public entities",
+        "paras": [
+          "AI Transformation in government needs governance that leadership and auditors can stand behind. We help entities set up an AI management system aligned with ISO/IEC 42001, map risks using the NIST AI Risk Management Framework, and prepare for requirements such as the EU AI Act where it applies. TBC Twin prepares teams for audit; it is not a certification body. Each use case gets a risk rating, an owner and a review cycle."
+        ]
+      }
+    ],
+    "results_note": "Public entities can hold this work to the same typical results we report across our clients, with governance and audit trails built in from the first use case.",
+    "faq": [
+      {
+        "q": "How can government entities use AI safely?",
+        "a": "Start with document-heavy internal work, such as correspondence, policy search and request triage, deploy inside a controlled environment, keep a human approver on every decision and log all activity. TBC Twin helps public entities set this up with governance aligned with ISO/IEC 42001 and the NIST AI Risk Management Framework."
+      },
+      {
+        "q": "Can government AI run on-premise or in a national cloud?",
+        "a": "Yes. AI systems, including language models and document retrieval, can run fully on-premise or in in-country cloud regions, so data never leaves national control. TBC Twin designs and builds these deployments, working with cloud and hardware partners, and integrates them with the entity's existing identity and security controls."
+      },
+      {
+        "q": "Does AI for government work in Arabic?",
+        "a": "It must. Government AI should read and write official Arabic correctly, handle Arabic names and dates, and answer citizens in the language they used, with English where needed. TBC Twin builds Arabic-first government assistants and tests them with Arabic-speaking staff on real documents before going live."
+      },
+      {
+        "q": "What AI governance framework should a public entity follow?",
+        "a": "Many entities align with ISO/IEC 42001 for an AI management system and the NIST AI Risk Management Framework for risk assessment, alongside national AI policies and data protection laws. TBC Twin helps prepare the management system, risk register and controls, but is not a certification body and does not certify anyone."
+      },
+      {
+        "q": "Which government processes benefit most from AI?",
+        "a": "Processes with high document volume and clear rules benefit most: correspondence handling, application checking, service request routing, procurement documentation, meeting minutes and executive reporting. TBC Twin ranks candidate use cases by measurable gain, risk and data sensitivity, and delivers quick wins first through a governed AI portfolio."
+      }
+    ],
+    "related": [
+      "iso-42001-ai-governance",
+      "ai-for-legal",
+      "ai-center-of-excellence",
+      "ai-transformation-saudi-arabia",
+      "ai-transformation-uae"
+    ],
+    "primary_keyword": "AI for government",
+    "secondary_keywords": [
+      "AI for public sector",
+      "government AI on-premise",
+      "sovereign AI for government",
+      "Arabic AI for government",
+      "AI for ministries",
+      "public sector document automation",
+      "AI governance for government"
+    ]
+  }
+]
